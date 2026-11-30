@@ -21,6 +21,8 @@ jobs:
       - name: Check GMLI Python scripts
         run: |
           python -m compileall -q scripts
+      - name: Test Fiscal source transport retries offline
+        run: python scripts/test-fiscal-source-fetch.py
       - name: Validate documented prospective source URLs
         run: |
           python scripts/validate-prospective-money-sources.py --ids GB_M4,CA_M2,JP_M2,ASSET_ADJUSTED_PRICE_MIRROR
