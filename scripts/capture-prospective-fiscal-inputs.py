@@ -3,8 +3,12 @@ import argparse
 import csv
 import hashlib
 import io
+import http.client
 import json
 import pathlib
+import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -39,10 +43,27 @@ def fred_url(series_id):
 
 
 def fetch(url, timeout=30):
+    """Retry transient transport failures only; never replace or relax source validation."""
     req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'text/csv'})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        raw = r.read()
-        return raw, int(r.status), r.headers.get('Content-Type', '')
+    for attempt in range(1, 4):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                raw = r.read()
+                return raw, int(r.status), r.headers.get('Content-Type', '')
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (408, 429, 500, 502, 503, 504):
+                raise
+            failure = exc
+        except (TimeoutError, ConnectionError, http.client.IncompleteRead) as exc:
+            failure = exc
+        except urllib.error.URLError as exc:
+            if not isinstance(exc.reason, (TimeoutError, ConnectionError)):
+                raise
+            failure = exc
+        print(f'Fiscal source fetch attempt {attempt}/3 failed: {url}: {failure}', file=sys.stderr)
+        if attempt == 3:
+            raise RuntimeError(f'Fiscal source fetch exhausted after 3 attempts: {url}') from failure
+        time.sleep(2 ** attempt)
 
 
 def parse_latest(raw, series_id):
