@@ -3,7 +3,7 @@
   "candidate_version": "PBOC_OFFICIAL_M2_V2",
   "source_contract": "PBOC_OFFICIAL_HTML_MONEY_SUPPLY_TABLES",
   "evidence_tier": "RESEARCH_SOURCE_CANDIDATE",
-  "built_at": "2026-11-29T15:52:29Z",
+  "built_at": "2026-11-30T19:44:35Z",
   "core_modified": false,
   "legacy_exact_rerun": false,
   "start_month": "2014-01",
@@ -152,7 +152,7 @@
       "last_month": "2026-10",
       "overview_url": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2026ntjsj/hbtjgl/index.html",
       "supply_url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/11/2026111317321971322.htm",
-      "overview_sha256": "3c912a87867d34b8a7e5cc83b2453a7272f92ef9f9a5ef9668e651609507ac6e",
+      "overview_sha256": "fc1dd01d87dce69284654c7f93b5759aae8ede980d08e66e14d4b9c1b6c3979f",
       "supply_sha256": "435e52aac890a5f6068c297fe7143663bb758f74abb13060f45f47f6f7dd23b3"
     }
   ],
@@ -269,8 +269,8 @@
     },
     {
       "filename": "raw/2026-money-banking-overview.html",
-      "bytes": 31811,
-      "sha256": "3c912a87867d34b8a7e5cc83b2453a7272f92ef9f9a5ef9668e651609507ac6e"
+      "bytes": 31869,
+      "sha256": "fc1dd01d87dce69284654c7f93b5759aae8ede980d08e66e14d4b9c1b6c3979f"
     },
     {
       "filename": "raw/2026-money-supply.html",
