@@ -1,10 +1,10 @@
 {
   "status": "PASS_CFTC_POSITIONING_SOURCE_GUARDS",
   "source_contract": "CFTC_OFFICIAL_HISTORICAL_COMPRESSED_FUTURES_ONLY",
-  "refreshed_at": "2026-11-28T04:44:38.069172Z",
-  "window_start": "2023-10-28",
-  "latest_report_date": "2026-11-17",
-  "latest_report_age_days": 11,
+  "refreshed_at": "2026-12-05T04:23:53.800848Z",
+  "window_start": "2023-11-05",
+  "latest_report_date": "2026-12-01",
+  "latest_report_age_days": 4,
   "years": [
     2023,
     2024,
@@ -42,11 +42,11 @@
     {
       "kind": "tff",
       "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2026.zip",
-      "sha256": "8010e000c34c02584746296af98de12a267d8575e54f8513fbd6177fb05def9d",
-      "zip_bytes": 663055,
+      "sha256": "a22e9a82ecad520e50f988eeb7c6abe57bb2915309bbbf7f75d23952eaf38ab7",
+      "zip_bytes": 693624,
       "member": "FinFutYY.txt",
-      "member_bytes": 3187013,
-      "usable_rows": 4115
+      "member_bytes": 3333796,
+      "usable_rows": 4304
     },
     {
       "kind": "disagg",
@@ -78,11 +78,11 @@
     {
       "kind": "disagg",
       "url": "https://www.cftc.gov/files/dea/history/fut_disagg_txt_2026.zip",
-      "sha256": "b49dfdf17e26ab31b808988666cc61a65f426f580e0ad2ab410935dce754cff8",
-      "zip_bytes": 2226784,
+      "sha256": "01ba61f3ed632392a50dd1d68fdb7ef7bd6ce4f44cc13eb62db864ca569a2ad6",
+      "zip_bytes": 2322289,
       "member": "f_year.txt",
-      "member_bytes": 20317711,
-      "usable_rows": 12575
+      "member_bytes": 21246716,
+      "usable_rows": 13150
     }
   ],
   "core_mapping_guard": "PASS_SPY_QQQ_GLD_DBC",
