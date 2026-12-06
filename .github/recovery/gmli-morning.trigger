@@ -1,5 +1,5 @@
 # Managed by the ChatGPT morning watchdog.
-# Retry only the failed promoted Global Money V2 guard after official PBoC capture; Pages required for data recovery.
-targets=global,pages
-reason=2026-11-15-promoted-global-money-v2-failed-official-source-http-429-pboc-last-good-present-report-aging
-requested_at=2026-11-15T09:12:27Z
+# Recover all due stale data targets; include Pages for data publication; PBoC requires Global + Pages.
+targets=money,funding,pboc,global,fiscal,pages
+reason=2026-12-06-missed-daily-data-crons-and-stale-canonical-report-2026-11-30
+requested_at=2026-12-06T08:59:28Z
