@@ -1,3 +1,4 @@
+import { canonicalPagesResponse, IS_VERCEL } from '../lib/pages-mirror.js';
 import { buildOpportunity } from '../lib/opportunity-engine.js';
 import { buildDecision } from '../lib/decision-engine.js';
 import { buildFreshnessHealth } from '../lib/freshness-health.js';
@@ -18,13 +19,18 @@ function buckets(assets) {
 }
 
 export default async function handler(req, res) {
+  if (IS_VERCEL) return canonicalPagesResponse('report',res);
+   return buildReport(req, res); }
+
+// Snapshot injection is internal to the Pages builder, not part of HTTP input.
+export async function buildReport(req, res, {structuralMarket = null} = {}) {
   res.setHeader('Access-Control-Allow-Origin','*');
   res.setHeader('Cache-Control','public, max-age=0, must-revalidate');
   try {
     const generatedAt = new Date();
     const opportunity = await buildOpportunity();
     const [decision,currentMarket] = await Promise.all([
-      buildDecision(opportunity),
+      buildDecision(opportunity, {structuralMarket}),
       buildCurrentMarketConfirmation(opportunity)
     ]);
     const dataHealth = buildFreshnessHealth(decision, opportunity, generatedAt);

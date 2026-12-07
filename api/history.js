@@ -1,7 +1,10 @@
+import { canonicalPagesResponse, IS_VERCEL } from '../lib/pages-mirror.js';
 import { getMoneyHistory } from '../lib/money-history.js';
 import { FROZEN_STATE } from '../lib/state.js';
 
 export default async function handler(req, res) {
+  if (IS_VERCEL) return canonicalPagesResponse('history',res);
+  
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Cache-Control', 'public, max-age=0, must-revalidate');
   try {

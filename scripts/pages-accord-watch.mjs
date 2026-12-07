@@ -1,3 +1,4 @@
+import { resolveWednesdayPair } from './h41-wednesday-mirror.mjs';
 import { buildLiquidityContext } from './pages-liquidity-context.mjs';
 
 const H41_TOTAL_ASSETS_URL = 'https://www.federalreserve.gov/datadownload/Output.aspx?filetype=csv&from=&label=include&lastobs=&layout=seriescolumn&rel=H41&series=17398fbf71bc6a47df150bceebdea2bc&to=&type=package';
@@ -122,12 +123,10 @@ function parseH41Series(csv, wanted) {
 
 async function buildFedReserveBlock() {
   try {
-    const [assetsCsv, reservesCsv] = await Promise.all([
-      fetchText(H41_TOTAL_ASSETS_URL, 30000),
-      fetchText(H41_TABLE1_URL, 30000)
-    ]);
-    const assets = parseH41Series(assetsCsv, 'RESPPA_N.WW');
-    const reserves = parseH41Series(reservesCsv, 'RESH4R_N.WW');
+    const {assets,reserves,source}=await resolveWednesdayPair(async()=>{
+  const [assetsCsv,reservesCsv]=await Promise.all([fetchText(H41_TOTAL_ASSETS_URL,30000),fetchText(H41_TABLE1_URL,30000)]);
+  return {assets:parseH41Series(assetsCsv,'RESPPA_N.WW'),reserves:parseH41Series(reservesCsv,'RESH4R_N.WW')};
+},fetchText);
     const latestDate = [assets.at(-1)?.date, reserves.at(-1)?.date].filter(Boolean).sort().at(0);
     if (!latestDate) throw new Error('No aligned H.4.1 latest date');
     const target = dateMinusDays(latestDate, 91);
@@ -149,7 +148,7 @@ async function buildFedReserveBlock() {
     return {
       status: 'AVAILABLE',
       label: 'Fed / reserve support',
-      source: 'Federal Reserve H.4.1 Data Download Program',
+      source,
       total_assets_series: 'RESPPA_N.WW',
       reserve_balances_series: 'RESH4R_N.WW',
       latest_date: latestDate,

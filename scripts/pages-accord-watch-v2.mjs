@@ -1,3 +1,4 @@
+import { resolveWednesdayPair } from './h41-wednesday-mirror.mjs';
 const H41_TOTAL_ASSETS_URL = 'https://www.federalreserve.gov/datadownload/Output.aspx?filetype=csv&from=&label=include&lastobs=&layout=seriescolumn&rel=H41&series=17398fbf71bc6a47df150bceebdea2bc&to=&type=package';
 const H41_TABLE1_URL = 'https://www.federalreserve.gov/datadownload/Output.aspx?filetype=csv&from=&label=include&lastobs=&layout=seriescolumn&rel=H41&series=bf254044496631c2a1c54617dd265a95&to=&type=package';
 const FRED_BANK_ASSETS_URL = 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=TLAACBW027SBOG';
@@ -295,7 +296,7 @@ function fedReserveBlock(raw, cutoffDate) {
 
     return {
       status: 'AVAILABLE',
-      source: 'Federal Reserve H.4.1 Data Download Program',
+      source: raw.h41Source,
       latest_date: latestDate,
       total_assets_13w_pct: round(asset13w),
       reserve_balances_13w_pct: round(reserve13w),
@@ -490,17 +491,20 @@ function trendArrow(delta) {
 }
 
 async function fetchRawInputs() {
-  const [assetsCsv, reservesCsv, bankCsv, treasuryRows, realYields, termCsv] = await Promise.all([
-    fetchText(H41_TOTAL_ASSETS_URL),
-    fetchText(H41_TABLE1_URL),
+  const [h41, bankCsv, treasuryRows, realYields, termCsv] = await Promise.all([
+    resolveWednesdayPair(async()=>{
+  const [assetsCsv,reservesCsv]=await Promise.all([fetchText(H41_TOTAL_ASSETS_URL,30000),fetchText(H41_TABLE1_URL,30000)]);
+  return {assets:parseH41Series(assetsCsv,'RESPPA_N.WW'),reserves:parseH41Series(reservesCsv,'RESH4R_N.WW')};
+},fetchText),
     fetchText(FRED_BANK_ASSETS_URL),
     fetchTreasuryRows(),
     fetchRealYieldRows(),
     fetchText(FED_TERM_PREMIUM_URL)
   ]);
   return {
-    fedAssets: parseH41Series(assetsCsv, 'RESPPA_N.WW'),
-    reserves: parseH41Series(reservesCsv, 'RESH4R_N.WW'),
+    fedAssets: h41.assets,
+    reserves: h41.reserves,
+    h41Source: h41.source,
     bankAssets: parseFredSeries(bankCsv),
     treasuryRows,
     realYields,

@@ -1,4 +1,4 @@
-import reportHandler from './report.js';
+import { buildReport } from './report.js';
 
 const ASSETS = ['SPY','QQQ','GLD','DBC'];
 
@@ -12,7 +12,7 @@ async function buildCanonicalReport() {
     send(value) { body = value; return this; },
     end(value) { if (value !== undefined) body = value; return this; }
   };
-  await reportHandler({ method: 'GET', query: {}, headers: {} }, res);
+  await buildReport({ method: 'GET', query: {}, headers: {} }, res);
   if (statusCode < 200 || statusCode >= 300 || body?.error) {
     throw new Error(`Canonical report failed: HTTP ${statusCode} ${body?.error || ''}`.trim());
   }

@@ -23,6 +23,9 @@ jobs:
         with:
           node-version: '24'
 
+      - name: Verify the selected commit is public on GitHub Pages
+        run: node scripts/verify-gmli-mirror.mjs
+
       - name: Require explicit Vercel credential
         shell: bash
         env:
@@ -51,10 +54,36 @@ jobs:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
         run: vercel build --prod --token="$VERCEL_TOKEN"
 
-      - name: Deploy mirror artifact
+      - name: Stage production mirror without changing domains
+        id: candidate
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
-        run: vercel deploy --prebuilt --prod --token="$VERCEL_TOKEN"
+        run: |
+          set -euo pipefail
+          deployment="$(vercel deploy --prebuilt --prod --skip-domain --token="$VERCEL_TOKEN")"
+          [[ "$deployment" =~ ^https://gmli-fred-dashboard-[a-z0-9-]+\.vercel\.app/?$ ]]
+          echo "url=$deployment" >> "$GITHUB_OUTPUT"
+
+      - name: Verify protected candidate against public Pages
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          GMLI_CANDIDATE_URL: ${{ steps.candidate.outputs.url }}
+        run: node scripts/verify-gmli-mirror.mjs --candidate
+
+      - name: Promote exactly the verified candidate
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          GMLI_CANDIDATE_URL: ${{ steps.candidate.outputs.url }}
+        run: vercel promote "$GMLI_CANDIDATE_URL" --yes --token="$VERCEL_TOKEN"
+
+      - name: Verify public Vercel routes against Pages bytes
+        shell: bash
+        run: |
+          for i in 1 2 3; do
+            node scripts/verify-gmli-mirror.mjs --production && exit 0
+            sleep 15
+          done
+          exit 1
 
       - name: Note production policy
-        run: echo "Vercel is a manually invoked mirror only. GitHub Pages is the normal GMLI production/read path."
+        run: echo "Routing is updated manually. After deployment, canonical dashboard datasets mirror the verified public Pages snapshot."

@@ -1,0 +1,73 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/api/report.json",
+      "destination": "https://garrincha077.github.io/NUEVO/api/report.json"
+    },
+    {
+      "source": "/api/radar.json",
+      "destination": "https://garrincha077.github.io/NUEVO/api/radar.json"
+    },
+    {
+      "source": "/api/history.json",
+      "destination": "https://garrincha077.github.io/NUEVO/api/history.json"
+    },
+    {
+      "source": "/api/status.json",
+      "destination": "https://garrincha077.github.io/NUEVO/api/status.json"
+    },
+    {
+      "source": "/api/decision.json",
+      "destination": "https://garrincha077.github.io/NUEVO/api/decision.json"
+    },
+    {
+      "source": "/api/current-market.json",
+      "destination": "https://garrincha077.github.io/NUEVO/api/current-market.json"
+    },
+    {
+      "source": "/api/opportunity.json",
+      "destination": "https://garrincha077.github.io/NUEVO/api/opportunity.json"
+    },
+    {
+      "source": "/api/positioning.json",
+      "destination": "https://garrincha077.github.io/NUEVO/api/positioning.json"
+    },
+    {
+      "source": "/api/money-nowcast.json",
+      "destination": "https://garrincha077.github.io/NUEVO/api/money-nowcast.json"
+    },
+    {
+      "source": "/api/context-history.json",
+      "destination": "https://garrincha077.github.io/NUEVO/api/context-history.json"
+    },
+    {
+      "source": "/api/refresh-status.json",
+      "destination": "https://garrincha077.github.io/NUEVO/api/refresh-status.json"
+    },
+    {
+      "source": "/api/money-extremes.json",
+      "destination": "https://garrincha077.github.io/NUEVO/api/money-extremes.json"
+    },
+    {
+      "source": "/api/decision-delta.json",
+      "destination": "https://garrincha077.github.io/NUEVO/api/decision-delta.json"
+    },
+    {
+      "source": "/api/liquidity-context.json",
+      "destination": "https://garrincha077.github.io/NUEVO/api/liquidity-context.json"
+    },
+    {
+      "source": "/api/accord-watch.json",
+      "destination": "https://garrincha077.github.io/NUEVO/api/accord-watch.json"
+    },
+    {
+      "source": "/api/accord-watch-v2.json",
+      "destination": "https://garrincha077.github.io/NUEVO/api/accord-watch-v2.json"
+    },
+    {
+      "source": "/api/accord-watch-history.json",
+      "destination": "https://garrincha077.github.io/NUEVO/api/accord-watch-history.json"
+    }
+  ]
+}
