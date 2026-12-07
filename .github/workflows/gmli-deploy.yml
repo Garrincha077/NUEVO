@@ -54,10 +54,27 @@ jobs:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
         run: vercel build --prod --token="$VERCEL_TOKEN"
 
-      - name: Deploy mirror artifact
+      - name: Stage production mirror without changing domains
+        id: candidate
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
-        run: vercel deploy --prebuilt --prod --token="$VERCEL_TOKEN"
+        run: |
+          set -euo pipefail
+          deployment="$(vercel deploy --prebuilt --prod --skip-domain --token="$VERCEL_TOKEN")"
+          [[ "$deployment" =~ ^https://gmli-fred-dashboard-[a-z0-9-]+\.vercel\.app/?$ ]]
+          echo "url=$deployment" >> "$GITHUB_OUTPUT"
+
+      - name: Verify protected candidate against public Pages
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          GMLI_CANDIDATE_URL: ${{ steps.candidate.outputs.url }}
+        run: node scripts/verify-gmli-mirror.mjs --candidate
+
+      - name: Promote exactly the verified candidate
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          GMLI_CANDIDATE_URL: ${{ steps.candidate.outputs.url }}
+        run: vercel promote "$GMLI_CANDIDATE_URL" --yes --token="$VERCEL_TOKEN"
 
       - name: Verify public Vercel routes against Pages bytes
         shell: bash

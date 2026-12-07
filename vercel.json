@@ -68,18 +68,6 @@
     {
       "source": "/api/accord-watch-history.json",
       "destination": "https://garrincha077.github.io/NUEVO/api/accord-watch-history.json"
-    },
-    {
-      "source": "/api/report",
-      "destination": "https://garrincha077.github.io/NUEVO/api/report.json"
-    },
-    {
-      "source": "/api/radar",
-      "destination": "https://garrincha077.github.io/NUEVO/api/radar.json"
-    },
-    {
-      "source": "/api/history",
-      "destination": "https://garrincha077.github.io/NUEVO/api/history.json"
     }
   ]
 }

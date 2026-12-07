@@ -56,3 +56,13 @@ test('rejects mismatched months and archive captured before target month complet
 test('source error explicitly preserves last approved publication',async()=>{
   await assert.rejects(loadMarketSnapshot('/definitely-not-an-archive',{now:new Date('2026-12-07'),fetcher:async()=>({ok:false,status:429})}),/retain last published report.*HTTP 429/);
 });
+
+import { H41_FRED_URL, parseWednesdayMirror, resolveWednesdayPair } from './h41-wednesday-mirror.mjs';
+test('H.4.1 falls back only to the same aligned Wednesday-level series',async()=>{
+  const csv=['observation_date,WALCL,WRBWFRBL',...Array.from({length:105},(_,i)=>new Date(Date.UTC(2024,11,4+7*i)).toISOString().slice(0,10)+',6737773,2911233')].join('\n');
+  const pair=await resolveWednesdayPair(async()=>{throw new Error('H.4.1 header not found');},async url=>{assert.equal(url,H41_FRED_URL);return csv;});
+  assert.equal(pair.reserves.at(-1).value,2911233);
+  assert.match(pair.source,/Wednesday levels/);
+  assert.throws(()=>parseWednesdayMirror(csv.replace('WRBWFRBL','WRESBAL')),/Unverified/);
+  assert.throws(()=>parseWednesdayMirror(csv.replace('2024-12-04','2024-12-05')),/Invalid H.4.1 Wednesday date/);
+});
