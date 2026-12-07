@@ -23,6 +23,9 @@ jobs:
         with:
           node-version: '24'
 
+      - name: Verify the selected commit is public on GitHub Pages
+        run: node scripts/verify-gmli-mirror.mjs
+
       - name: Require explicit Vercel credential
         shell: bash
         env:
@@ -56,5 +59,14 @@ jobs:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
         run: vercel deploy --prebuilt --prod --token="$VERCEL_TOKEN"
 
+      - name: Verify public Vercel routes against Pages bytes
+        shell: bash
+        run: |
+          for i in 1 2 3; do
+            node scripts/verify-gmli-mirror.mjs --production && exit 0
+            sleep 15
+          done
+          exit 1
+
       - name: Note production policy
-        run: echo "Vercel is a manually invoked mirror only. GitHub Pages is the normal GMLI production/read path."
+        run: echo "Routing is updated manually. After deployment, canonical dashboard datasets mirror the verified public Pages snapshot."

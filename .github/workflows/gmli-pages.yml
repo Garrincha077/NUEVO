@@ -14,6 +14,9 @@ on:
       - 'scripts/pages-liquidity-context.mjs'
       - 'scripts/refresh-pages-inputs.py'
       - 'scripts/pages-context-history.mjs'
+      - 'scripts/context-history-core.mjs'
+      - 'scripts/market-snapshot.mjs'
+      - 'scripts/test-market-snapshot.mjs'
       - 'scripts/pages-money-ui.mjs'
       - 'scripts/pages-mobile-info.mjs'
       - 'scripts/pages-signal-role-ui.mjs'
@@ -37,6 +40,9 @@ on:
       - 'scripts/pages-liquidity-context.mjs'
       - 'scripts/refresh-pages-inputs.py'
       - 'scripts/pages-context-history.mjs'
+      - 'scripts/context-history-core.mjs'
+      - 'scripts/market-snapshot.mjs'
+      - 'scripts/test-market-snapshot.mjs'
       - 'scripts/pages-money-ui.mjs'
       - 'scripts/pages-mobile-info.mjs'
       - 'scripts/pages-signal-role-ui.mjs'
@@ -86,6 +92,9 @@ jobs:
 
       - name: Validate fetch-first orchestrator
         run: python -m py_compile scripts/refresh-pages-inputs.py
+
+      - name: Test completed-month provenance and market parity
+        run: node --test scripts/test-market-snapshot.mjs
 
       - name: Fetch and guarded-refresh Pages inputs
         if: github.event_name != 'pull_request'

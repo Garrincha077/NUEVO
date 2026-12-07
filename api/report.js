@@ -17,14 +17,17 @@ function buckets(assets) {
   return { accumulate, watch, dont_chase, limited };
 }
 
-export default async function handler(req, res) {
+export default async function handler(req, res) { return buildReport(req, res); }
+
+// Snapshot injection is internal to the Pages builder, not part of HTTP input.
+export async function buildReport(req, res, {structuralMarket = null} = {}) {
   res.setHeader('Access-Control-Allow-Origin','*');
   res.setHeader('Cache-Control','public, max-age=0, must-revalidate');
   try {
     const generatedAt = new Date();
     const opportunity = await buildOpportunity();
     const [decision,currentMarket] = await Promise.all([
-      buildDecision(opportunity),
+      buildDecision(opportunity, {structuralMarket}),
       buildCurrentMarketConfirmation(opportunity)
     ]);
     const dataHealth = buildFreshnessHealth(decision, opportunity, generatedAt);

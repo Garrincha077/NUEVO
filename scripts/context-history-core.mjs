@@ -104,12 +104,18 @@ export function buildContextHistoryFromInputs(report, inputs) {
 
   const allFundingRows = fundingRows(inputs?.funding_csv);
   const allFiscalRows = fiscalRows(inputs?.fiscal_csv);
-  const prices = Object.fromEntries(CONTEXT_ASSETS.map(asset => [asset, archivedMonthlyPrice(inputs?.price_json?.[asset], asset)]));
+  const snapshot = inputs?.market_snapshot;
+  const prices = Object.fromEntries(CONTEXT_ASSETS.map(asset => {
+    if (!snapshot) return [asset, archivedMonthlyPrice(inputs?.price_json?.[asset],asset)];
+    const {months,values}=snapshot.prices[asset];
+    return [asset,Object.fromEntries(months.map((month,i)=>[month,values[i]]))];
+  }));
 
   const fundingFiltered = allFundingRows.filter(r => r.available_date <= fundingCutoff);
   const fiscalFiltered = allFiscalRows.filter(r => r.available_date <= fiscalCutoff);
   const marketHealth = report?.data_health?.items?.find(x => x.key === 'market_structure');
   const marketCutoff = String(marketHealth?.available_date || '').slice(0, 7) || null;
+  if (snapshot && marketCutoff !== snapshot.month) throw new Error('Market health date differs from verified input');
   const marketRows = buildMarketRows(prices, marketCutoff);
 
   return {
@@ -150,7 +156,9 @@ export function buildContextHistoryFromInputs(report, inputs) {
     market_confirmation: {
       evidence_tier: 'RESEARCH',
       role: roles?.market_confirmation?.role || 'REACTIVE_CONFIRMATION',
-      source_files: CONTEXT_ASSETS.map(a => `research/global-money-v2/transfer/latest/raw/${a}-yahoo-monthly.json`),
+      source: snapshot?.source || 'LEGACY_ARCHIVED_MONTHLY',
+      input_sha256: snapshot?.input_sha256 || null,
+      source_files: snapshot?.source === 'VERIFIED_BUILD_YAHOO_ADJUSTED_CLOSE' ? [] : CONTEXT_ASSETS.map(a => `research/global-money-v2/transfer/latest/raw/${a}-yahoo-monthly.json`),
       methodology: 'Completed-month positive turn per asset = adjusted close above 10M average OR positive 3M return; score 2 for 3-4 positive assets, 1 for 2, else 0. Same fixed definition used by the Funding/Market overlap diagnostic.',
       cutoff_month: marketCutoff,
       rows: marketRows

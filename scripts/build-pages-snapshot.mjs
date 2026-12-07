@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { enhancePagesHtml } from './pages-money-ui.mjs';
 import { enhanceMobileInfo } from './pages-mobile-info.mjs';
 import { enhanceSignalRoleUi } from './pages-signal-role-ui.mjs';
+import { ASSETS, loadMarketSnapshot, snapshotConfirmation } from './market-snapshot.mjs';
 import { buildContextHistory } from './pages-context-history.mjs';
 import { buildMoneyExtremes, enhanceExtremesGuide } from './pages-extremes-guide.mjs';
 
@@ -13,9 +14,9 @@ const OUT = path.join(ROOT, '.pages');
 const API_OUT = path.join(OUT, 'api');
 const MIN_PROMOTED_MONEY_DATE = '2026-07-31';
 
-async function invoke(modulePath) {
+async function invoke(modulePath, options) {
   const mod = await import(path.join(ROOT, modulePath));
-  const handler = mod.default;
+  const handler = options ? mod.buildReport : mod.default;
   if (typeof handler !== 'function') throw new Error(`${modulePath} has no default handler`);
   let statusCode = 200;
   let body;
@@ -26,7 +27,7 @@ async function invoke(modulePath) {
     send(value) { body = value; return this; },
     end(value) { if (value !== undefined) body = value; return this; }
   };
-  await handler({ method: 'GET', query: {}, headers: {} }, res);
+  await handler({ method: 'GET', query: {}, headers: {} }, res, options);
   if (statusCode < 200 || statusCode >= 300) {
     throw new Error(`${modulePath} returned HTTP ${statusCode}: ${JSON.stringify(body)}`);
   }
@@ -72,14 +73,18 @@ async function main() {
   await fs.mkdir(API_OUT, { recursive: true });
 
   const refreshStatus = await readRefreshStatus();
+  const marketSnapshot = await loadMarketSnapshot(ROOT);
   const [report, radar, history, status, moneyNowcast] = await Promise.all([
-    invoke('api/report.js'),
+    invoke('api/report.js', {structuralMarket: snapshotConfirmation(marketSnapshot)}),
     invoke('api/radar.js'),
     invoke('api/history.js'),
     invoke('api/status.js'),
     invoke('api/money-nowcast.js')
   ]);
 
+  const sourceCommit = process.env.GITHUB_SHA ?? null;
+  if (process.env.GITHUB_ACTIONS === 'true' && !/^[a-f0-9]{40}$/.test(sourceCommit || '')) throw new Error('Missing publication commit');
+  report.meta.publication = { source_commit: sourceCommit, market_structure_month: marketSnapshot.month, market_structure_sha256: marketSnapshot.input_sha256 };
   const core = report?.regime?.engine_fact?.money;
   const funding = report?.regime?.current_research_inference?.funding;
   const fiscal = report?.regime?.current_research_inference?.fiscal;
@@ -130,7 +135,7 @@ async function main() {
   assertClose(latestMoneyExtreme.usd_level.value_pct, core.usd_yoy_pct, 'Money extremes USD level');
   assertClose(latestMoneyExtreme.fx_neutral_level.value_pct, core.fx_neutral_yoy_pct, 'Money extremes FX-neutral level');
 
-  const contextHistory = await buildContextHistory(ROOT, report);
+  const contextHistory = await buildContextHistory(ROOT, report, marketSnapshot);
   const latestFundingHistory = contextHistory?.funding?.rows?.at(-1);
   const latestFiscalHistory = contextHistory?.fiscal?.rows?.at(-1);
   const latestMarketHistory = contextHistory?.market_confirmation?.rows?.at(-1);
@@ -147,6 +152,12 @@ async function main() {
   }
   if (latestMarketHistory.positive !== structuralMarket?.positive || latestMarketHistory.score_0_2 !== structuralMarket?.score_0_2) {
     throw new Error(`Market context history latest mismatch: ${latestMarketHistory.positive}/${latestMarketHistory.score_0_2} vs ${structuralMarket?.positive}/${structuralMarket?.score_0_2}`);
+  }
+
+  if (latestMarketHistory.month !== structuralMarket.as_of || structuralMarket.total !== ASSETS.length ||
+      latestMarketHistory.total !== ASSETS.length || contextHistory.market_confirmation.input_sha256 !== structuralMarket.input_sha256 ||
+      ASSETS.some(a => latestMarketHistory.assets_positive[a] !== structuralMarket.assets_positive[a])) {
+    throw new Error('Market structural report and history must share verified month, inputs and asset coverage');
   }
 
   const decisionSnapshot = {
@@ -240,6 +251,7 @@ async function main() {
     context_fiscal_history_rows: contextHistory.fiscal.rows.length,
     context_market_history_rows: contextHistory.market_confirmation.rows.length,
     context_market_latest_month: latestMarketHistory.month,
+    context_market_input_sha256: marketSnapshot.input_sha256,
     report_schema: report.schema_version,
     static_api_files: 12,
     pages_context_ui: true,
