@@ -13,6 +13,8 @@ on:
       - 'scripts/apply-liquidity-context.mjs'
       - 'scripts/pages-liquidity-context.mjs'
       - 'scripts/refresh-pages-inputs.py'
+      - 'scripts/build-global-money-v2.py'
+      - 'scripts/test-money-source-retries.py'
       - 'scripts/pages-context-history.mjs'
       - 'scripts/context-history-core.mjs'
       - 'scripts/market-snapshot.mjs'
@@ -42,6 +44,8 @@ on:
       - 'scripts/apply-liquidity-context.mjs'
       - 'scripts/pages-liquidity-context.mjs'
       - 'scripts/refresh-pages-inputs.py'
+      - 'scripts/build-global-money-v2.py'
+      - 'scripts/test-money-source-retries.py'
       - 'scripts/pages-context-history.mjs'
       - 'scripts/context-history-core.mjs'
       - 'scripts/market-snapshot.mjs'
@@ -98,6 +102,9 @@ jobs:
 
       - name: Validate fetch-first orchestrator
         run: python -m py_compile scripts/refresh-pages-inputs.py
+
+      - name: Test official Money source transport without network
+        run: python scripts/test-money-source-retries.py
 
       - name: Test completed-month provenance and market parity
         run: node --test scripts/test-market-snapshot.mjs
