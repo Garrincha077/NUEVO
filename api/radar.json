@@ -1,0 +1,1544 @@
+{
+  "schema_version": "gmli-radar-v1.2",
+  "engine_version": "GMLI 2.4.2 Radar Research Overlay",
+  "as_of": "2026-12-12T12:22:12.338Z",
+  "status": "RESEARCH_OVERLAY_NOT_CORE",
+  "purpose": "Find asymmetric contrarian setups and early 3–12M trend turns across a compact cross-asset universe without retuning the frozen Money Core.",
+  "universe": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "SLV",
+    "DBC",
+    "USO",
+    "CPER",
+    "DBA",
+    "TLT",
+    "IEF",
+    "FXY",
+    "HYG",
+    "VNQ",
+    "EEM",
+    "VEA",
+    "BTC"
+  ],
+  "regime_context": {
+    "label": "NEUTRAL",
+    "tilt": "NEUTRAL",
+    "conviction": "5/10",
+    "funding": "RESTRICTIVE",
+    "money": {
+      "status": "CORE",
+      "role": "ACTIVE_PROMOTED_MONEY_CORE_V2",
+      "version": "GMLI_GLOBAL_MONEY_V2_PBOC_OFFICIAL",
+      "methodology_status": "FROZEN_V2_SPEC",
+      "data_vintage_status": "VALIDATED_CORE_ACTIVE",
+      "observation_month": "2026-09",
+      "usd_yoy_pct": 7.842664,
+      "usd_score": 54.7,
+      "usd_regime": "NEUTRAL",
+      "fx_neutral_yoy_pct": 5.561987,
+      "fx_neutral_score": 42.3,
+      "fx_neutral_regime": "NEUTRAL",
+      "agreement": "AGREE",
+      "available_date": "2026-10-31",
+      "freshness": "AGING",
+      "age_days": 42,
+      "promotion_status": "PASS_MONEY_V2_PRODUCTION_PROMOTION"
+    },
+    "money_candidate": null,
+    "money_nowcast": {
+      "status": "RESEARCH",
+      "tilt": "NEUTRAL_TO_SUPPORTIVE",
+      "coverage": "4/4",
+      "accelerating": "2/4",
+      "expanding_yoy": "4/4",
+      "blocks": {
+        "us": "2026-10",
+        "euro_area": "2026-10",
+        "japan": "2026-11",
+        "china": "2026-10"
+      },
+      "details": "/api/money-nowcast",
+      "current_research_inference": "NEUTRAL_TO_SUPPORTIVE: verified monthly snapshots are US 2026-10, EA 2026-10, JP 2026-11, CN 2026-10. Request-time live parsing is disabled; scheduled validated refresh is the intended path."
+    }
+  },
+  "buckets": {
+    "early_longs": [
+      {
+        "asset": "FXY",
+        "asset_class": "JAPANESE YEN",
+        "asymmetry": "MEDIUM",
+        "preferred_side": "LONG",
+        "conflicts": [
+          "Long case conflicts with crowded positioning."
+        ],
+        "why": [
+          "Money/transmission context supports the long side.",
+          "Contrarian long dislocation threshold is met.",
+          "CFTC positioning is crowded in the upper quartile."
+        ]
+      }
+    ],
+    "early_shorts": [],
+    "setup_longs": [
+      {
+        "asset": "TLT",
+        "asset_class": "US LONG DURATION",
+        "asymmetry": "MEDIUM",
+        "preferred_side": "LONG",
+        "conflicts": [],
+        "why": [
+          "Money/transmission context supports the long side.",
+          "Contrarian long dislocation threshold is met.",
+          "Relative strength versus SPY is improving."
+        ]
+      },
+      {
+        "asset": "IEF",
+        "asset_class": "US INTERMEDIATE TREASURIES",
+        "asymmetry": "MEDIUM",
+        "preferred_side": "LONG",
+        "conflicts": [],
+        "why": [
+          "Money/transmission context supports the long side.",
+          "Contrarian long dislocation threshold is met.",
+          "Relative strength versus SPY is improving."
+        ]
+      },
+      {
+        "asset": "VNQ",
+        "asset_class": "US REITS",
+        "asymmetry": "MEDIUM",
+        "preferred_side": "LONG",
+        "conflicts": [],
+        "why": [
+          "Money/transmission context supports the long side.",
+          "Contrarian long dislocation threshold is met.",
+          "Price is in an early downside turn rather than a mature confirmed trend."
+        ]
+      }
+    ],
+    "setup_shorts": [],
+    "confirmed_longs": [
+      {
+        "asset": "USO",
+        "asset_class": "WTI CRUDE OIL",
+        "asymmetry": "MEDIUM",
+        "preferred_side": "LONG",
+        "conflicts": [
+          "Long contrarian evidence conflicts with an expensive/stretched price dislocation."
+        ],
+        "why": [
+          "Money/transmission context supports the long side.",
+          "Opposite-side dislocation is stretched enough to support a contrarian short watch.",
+          "CFTC positioning is in the contrarian-friendly lower quartile."
+        ]
+      }
+    ],
+    "confirmed_shorts": [],
+    "mature_dont_chase": [
+      {
+        "asset": "SLV",
+        "phase": "MATURE_SHORT_DONT_CHASE",
+        "conflicts": []
+      }
+    ]
+  },
+  "assets": {
+    "SPY": {
+      "asset_class": "US EQUITY",
+      "evidence_tier": "RESEARCH_RADAR_OVERLAY",
+      "core_transmission": true,
+      "phase": "WATCH",
+      "preferred_side": "NONE",
+      "best_asymmetry": "LOW",
+      "long_asymmetry": {
+        "label": "LOW",
+        "evidence": "1/3",
+        "adverse_cap": true,
+        "components": {
+          "macro": true,
+          "contrarian": false,
+          "turn": false,
+          "relative_strength": null
+        }
+      },
+      "short_asymmetry": {
+        "label": "MEDIUM",
+        "evidence": "2/3",
+        "adverse_cap": false,
+        "components": {
+          "macro": false,
+          "contrarian": true,
+          "turn": true,
+          "relative_strength": null
+        }
+      },
+      "macro": {
+        "long_support": true,
+        "short_support": false,
+        "basis": "USD Money",
+        "score": 54.7,
+        "freshness_turn": "NEUTRAL_TO_SUPPORTIVE"
+      },
+      "contrarian": {
+        "cheap_long": false,
+        "expensive_short": true,
+        "positioning_washed": false,
+        "positioning_crowded": true,
+        "dislocation_z": 1.44,
+        "positioning_percentile": 100
+      },
+      "trend": {
+        "stage": "EARLY_DOWN",
+        "price": 732.92,
+        "ma10": 730.196,
+        "ma10_slope_3m_pct": 3,
+        "return_3m_pct": -4.2,
+        "return_6m_pct": -2.6,
+        "relative_strength_vs_spy": {
+          "available": false,
+          "pass": false,
+          "benchmark": "SELF",
+          "note": "SPY is the radar reference for relative strength."
+        }
+      },
+      "conflicts": [],
+      "mechanical_reasons": [
+        "Money/transmission context supports the long side.",
+        "Opposite-side dislocation is stretched enough to support a contrarian short watch.",
+        "CFTC positioning is crowded in the upper quartile.",
+        "Price is in an early downside turn rather than a mature confirmed trend."
+      ],
+      "invalidation": [
+        "USD Money deteriorates materially.",
+        "Positioning remains or becomes crowded while price loses confirmation."
+      ],
+      "freshness": {
+        "price": "2026-11",
+        "positioning": "2026-12-08",
+        "money": "2026-10-31"
+      }
+    },
+    "QQQ": {
+      "asset_class": "US GROWTH",
+      "evidence_tier": "RESEARCH_RADAR_OVERLAY",
+      "core_transmission": true,
+      "phase": "WATCH",
+      "preferred_side": "NONE",
+      "best_asymmetry": "LOW",
+      "long_asymmetry": {
+        "label": "LOW",
+        "evidence": "1/4",
+        "adverse_cap": true,
+        "components": {
+          "macro": true,
+          "contrarian": false,
+          "turn": false,
+          "relative_strength": false
+        }
+      },
+      "short_asymmetry": {
+        "label": "MEDIUM",
+        "evidence": "3/4",
+        "adverse_cap": false,
+        "components": {
+          "macro": false,
+          "contrarian": true,
+          "turn": true,
+          "relative_strength": true
+        }
+      },
+      "macro": {
+        "long_support": true,
+        "short_support": false,
+        "basis": "USD Money",
+        "score": 54.7,
+        "freshness_turn": "NEUTRAL_TO_SUPPORTIVE"
+      },
+      "contrarian": {
+        "cheap_long": false,
+        "expensive_short": true,
+        "positioning_washed": false,
+        "positioning_crowded": true,
+        "dislocation_z": 1.3,
+        "positioning_percentile": 84.5
+      },
+      "trend": {
+        "stage": "EARLY_DOWN",
+        "price": 658.15,
+        "ma10": 681.1551,
+        "ma10_slope_3m_pct": 3.7,
+        "return_3m_pct": -8.1,
+        "return_6m_pct": -10.7,
+        "relative_strength_vs_spy": {
+          "available": true,
+          "pass": false,
+          "stage": "EARLY_DOWN",
+          "price": 0.898,
+          "ma10": 0.9317,
+          "ma10_slope_3m_pct": 0.7,
+          "return_3m_pct": -4,
+          "return_6m_pct": -8.3,
+          "as_of": "2026-11",
+          "rule": "relative price versus SPY > 10M MA OR 3M return > 0; stage also uses 3M return and 10M-MA 3M slope",
+          "benchmark": "SPY"
+        }
+      },
+      "conflicts": [],
+      "mechanical_reasons": [
+        "Money/transmission context supports the long side.",
+        "Opposite-side dislocation is stretched enough to support a contrarian short watch.",
+        "CFTC positioning is crowded in the upper quartile.",
+        "Price is in an early downside turn rather than a mature confirmed trend.",
+        "Relative strength versus SPY is weakening."
+      ],
+      "invalidation": [
+        "USD Money deteriorates materially.",
+        "Positioning remains or becomes crowded while price loses confirmation."
+      ],
+      "freshness": {
+        "price": "2026-11",
+        "positioning": "2026-12-08",
+        "money": "2026-10-31"
+      }
+    },
+    "IWM": {
+      "asset_class": "US SMALL CAPS",
+      "evidence_tier": "RESEARCH_RADAR_OVERLAY",
+      "core_transmission": false,
+      "phase": "WATCH",
+      "preferred_side": "NONE",
+      "best_asymmetry": "LOW",
+      "long_asymmetry": {
+        "label": "LOW",
+        "evidence": "1/4",
+        "adverse_cap": true,
+        "components": {
+          "macro": true,
+          "contrarian": false,
+          "turn": false,
+          "relative_strength": false
+        }
+      },
+      "short_asymmetry": {
+        "label": "MEDIUM",
+        "evidence": "3/4",
+        "adverse_cap": false,
+        "components": {
+          "macro": false,
+          "contrarian": true,
+          "turn": true,
+          "relative_strength": true
+        }
+      },
+      "macro": {
+        "long_support": true,
+        "short_support": false,
+        "basis": "Broad Money context only",
+        "score": null,
+        "freshness_turn": "NEUTRAL_TO_SUPPORTIVE"
+      },
+      "contrarian": {
+        "cheap_long": false,
+        "expensive_short": false,
+        "positioning_washed": false,
+        "positioning_crowded": true,
+        "dislocation_z": -0.82,
+        "positioning_percentile": 95
+      },
+      "trend": {
+        "stage": "EARLY_DOWN",
+        "price": 273.6,
+        "ma10": 278.6083,
+        "ma10_slope_3m_pct": 3,
+        "return_3m_pct": -6.7,
+        "return_6m_pct": -5.3,
+        "relative_strength_vs_spy": {
+          "available": true,
+          "pass": false,
+          "stage": "EARLY_DOWN",
+          "price": 0.3733,
+          "ma10": 0.3816,
+          "ma10_slope_3m_pct": 0.2,
+          "return_3m_pct": -2.6,
+          "return_6m_pct": -2.8,
+          "as_of": "2026-11",
+          "rule": "relative price versus SPY > 10M MA OR 3M return > 0; stage also uses 3M return and 10M-MA 3M slope",
+          "benchmark": "SPY"
+        }
+      },
+      "conflicts": [],
+      "mechanical_reasons": [
+        "Money/transmission context supports the long side.",
+        "CFTC positioning is crowded in the upper quartile.",
+        "Price is in an early downside turn rather than a mature confirmed trend.",
+        "Relative strength versus SPY is weakening."
+      ],
+      "invalidation": [
+        "Broad Money freshness deteriorates across several major blocks.",
+        "Positioning remains or becomes crowded while price loses confirmation."
+      ],
+      "freshness": {
+        "price": "2026-11",
+        "positioning": "2026-12-08",
+        "money": "2026-10-31"
+      }
+    },
+    "GLD": {
+      "asset_class": "GOLD",
+      "evidence_tier": "RESEARCH_RADAR_OVERLAY",
+      "core_transmission": true,
+      "phase": "TREND_DOWN_NO_CONTRARIAN_EDGE",
+      "preferred_side": "NONE",
+      "best_asymmetry": "LOW",
+      "long_asymmetry": {
+        "label": "LOW",
+        "evidence": "0/4",
+        "adverse_cap": true,
+        "components": {
+          "macro": false,
+          "contrarian": false,
+          "turn": false,
+          "relative_strength": false
+        }
+      },
+      "short_asymmetry": {
+        "label": "MEDIUM",
+        "evidence": "3/4",
+        "adverse_cap": false,
+        "components": {
+          "macro": true,
+          "contrarian": false,
+          "turn": true,
+          "relative_strength": true
+        }
+      },
+      "macro": {
+        "long_support": false,
+        "short_support": true,
+        "basis": "FX-neutral Money",
+        "score": 42.3,
+        "freshness_turn": "NEUTRAL_TO_SUPPORTIVE"
+      },
+      "contrarian": {
+        "cheap_long": false,
+        "expensive_short": false,
+        "positioning_washed": false,
+        "positioning_crowded": false,
+        "dislocation_z": 0.86,
+        "positioning_percentile": 37.9
+      },
+      "trend": {
+        "stage": "CONFIRMED_DOWN",
+        "price": 332.15,
+        "ma10": 397.193,
+        "ma10_slope_3m_pct": -3.9,
+        "return_3m_pct": -18.7,
+        "return_6m_pct": -20.4,
+        "relative_strength_vs_spy": {
+          "available": true,
+          "pass": false,
+          "stage": "CONFIRMED_DOWN",
+          "price": 0.4532,
+          "ma10": 0.5473,
+          "ma10_slope_3m_pct": -6.6,
+          "return_3m_pct": -15.1,
+          "return_6m_pct": -18.2,
+          "as_of": "2026-11",
+          "rule": "relative price versus SPY > 10M MA OR 3M return > 0; stage also uses 3M return and 10M-MA 3M slope",
+          "benchmark": "SPY"
+        }
+      },
+      "conflicts": [],
+      "mechanical_reasons": [
+        "Money/transmission context is not supportive and can support the short side.",
+        "Relative strength versus SPY is weakening."
+      ],
+      "invalidation": [
+        "FX-neutral Money deteriorates materially."
+      ],
+      "freshness": {
+        "price": "2026-11",
+        "positioning": "2026-12-08",
+        "money": "2026-10-31"
+      }
+    },
+    "SLV": {
+      "asset_class": "SILVER",
+      "evidence_tier": "RESEARCH_RADAR_OVERLAY",
+      "core_transmission": false,
+      "phase": "MATURE_SHORT_DONT_CHASE",
+      "preferred_side": "NONE",
+      "best_asymmetry": "LOW",
+      "long_asymmetry": {
+        "label": "LOW",
+        "evidence": "1/4",
+        "adverse_cap": true,
+        "components": {
+          "macro": false,
+          "contrarian": true,
+          "turn": false,
+          "relative_strength": false
+        }
+      },
+      "short_asymmetry": {
+        "label": "MEDIUM",
+        "evidence": "3/4",
+        "adverse_cap": true,
+        "components": {
+          "macro": true,
+          "contrarian": false,
+          "turn": true,
+          "relative_strength": true
+        }
+      },
+      "macro": {
+        "long_support": false,
+        "short_support": true,
+        "basis": "FX-neutral Money",
+        "score": 42.3,
+        "freshness_turn": "NEUTRAL_TO_SUPPORTIVE"
+      },
+      "contrarian": {
+        "cheap_long": false,
+        "expensive_short": false,
+        "positioning_washed": true,
+        "positioning_crowded": false,
+        "dislocation_z": 0.55,
+        "positioning_percentile": 1.9
+      },
+      "trend": {
+        "stage": "CONFIRMED_DOWN",
+        "price": 38.8,
+        "ma10": 59.199,
+        "ma10_slope_3m_pct": -8.2,
+        "return_3m_pct": -35.5,
+        "return_6m_pct": -43.2,
+        "relative_strength_vs_spy": {
+          "available": true,
+          "pass": false,
+          "stage": "CONFIRMED_DOWN",
+          "price": 0.0529,
+          "ma10": 0.0818,
+          "ma10_slope_3m_pct": -10.6,
+          "return_3m_pct": -32.6,
+          "return_6m_pct": -41.7,
+          "as_of": "2026-11",
+          "rule": "relative price versus SPY > 10M MA OR 3M return > 0; stage also uses 3M return and 10M-MA 3M slope",
+          "benchmark": "SPY"
+        }
+      },
+      "conflicts": [],
+      "mechanical_reasons": [
+        "Money/transmission context is not supportive and can support the short side.",
+        "CFTC positioning is in the contrarian-friendly lower quartile.",
+        "Relative strength versus SPY is weakening."
+      ],
+      "invalidation": [
+        "Broad Money freshness deteriorates across several major blocks."
+      ],
+      "freshness": {
+        "price": "2026-11",
+        "positioning": "2026-12-08",
+        "money": "2026-10-31"
+      }
+    },
+    "DBC": {
+      "asset_class": "BROAD COMMODITIES",
+      "evidence_tier": "RESEARCH_RADAR_OVERLAY",
+      "core_transmission": true,
+      "phase": "WATCH",
+      "preferred_side": "NONE",
+      "best_asymmetry": "LOW",
+      "long_asymmetry": {
+        "label": "LOW",
+        "evidence": "1/4",
+        "adverse_cap": true,
+        "components": {
+          "macro": true,
+          "contrarian": false,
+          "turn": false,
+          "relative_strength": false
+        }
+      },
+      "short_asymmetry": {
+        "label": "MEDIUM",
+        "evidence": "3/4",
+        "adverse_cap": false,
+        "components": {
+          "macro": false,
+          "contrarian": true,
+          "turn": true,
+          "relative_strength": true
+        }
+      },
+      "macro": {
+        "long_support": true,
+        "short_support": false,
+        "basis": "USD Money",
+        "score": 54.7,
+        "freshness_turn": "NEUTRAL_TO_SUPPORTIVE"
+      },
+      "contrarian": {
+        "cheap_long": false,
+        "expensive_short": true,
+        "positioning_washed": false,
+        "positioning_crowded": false,
+        "dislocation_z": 1.55,
+        "positioning_percentile": 33.5
+      },
+      "trend": {
+        "stage": "EARLY_DOWN",
+        "price": 29.37,
+        "ma10": 29.734,
+        "ma10_slope_3m_pct": 9.7,
+        "return_3m_pct": -6.2,
+        "return_6m_pct": -0.4,
+        "relative_strength_vs_spy": {
+          "available": true,
+          "pass": false,
+          "stage": "EARLY_DOWN",
+          "price": 0.0401,
+          "ma10": 0.0407,
+          "ma10_slope_3m_pct": 6.6,
+          "return_3m_pct": -2,
+          "return_6m_pct": 2.3,
+          "as_of": "2026-11",
+          "rule": "relative price versus SPY > 10M MA OR 3M return > 0; stage also uses 3M return and 10M-MA 3M slope",
+          "benchmark": "SPY"
+        }
+      },
+      "conflicts": [],
+      "mechanical_reasons": [
+        "Money/transmission context supports the long side.",
+        "Opposite-side dislocation is stretched enough to support a contrarian short watch.",
+        "Price is in an early downside turn rather than a mature confirmed trend.",
+        "Relative strength versus SPY is weakening."
+      ],
+      "invalidation": [
+        "USD Money deteriorates materially."
+      ],
+      "freshness": {
+        "price": "2026-11",
+        "positioning": "2026-12-08",
+        "money": "2026-10-31"
+      }
+    },
+    "USO": {
+      "asset_class": "WTI CRUDE OIL",
+      "evidence_tier": "RESEARCH_RADAR_OVERLAY",
+      "core_transmission": false,
+      "phase": "CONFIRMED_LONG",
+      "preferred_side": "LONG",
+      "best_asymmetry": "MEDIUM",
+      "long_asymmetry": {
+        "label": "MEDIUM",
+        "evidence": "4/4",
+        "adverse_cap": true,
+        "components": {
+          "macro": true,
+          "contrarian": true,
+          "turn": true,
+          "relative_strength": true
+        }
+      },
+      "short_asymmetry": {
+        "label": "LOW",
+        "evidence": "1/4",
+        "adverse_cap": true,
+        "components": {
+          "macro": false,
+          "contrarian": true,
+          "turn": false,
+          "relative_strength": false
+        }
+      },
+      "macro": {
+        "long_support": true,
+        "short_support": false,
+        "basis": "USD Money",
+        "score": 54.7,
+        "freshness_turn": "NEUTRAL_TO_SUPPORTIVE"
+      },
+      "contrarian": {
+        "cheap_long": false,
+        "expensive_short": true,
+        "positioning_washed": true,
+        "positioning_crowded": false,
+        "dislocation_z": 2.14,
+        "positioning_percentile": 6.2
+      },
+      "trend": {
+        "stage": "CONFIRMED_UP",
+        "price": 137.47,
+        "ma10": 130.665,
+        "ma10_slope_3m_pct": 21.6,
+        "return_3m_pct": 2.8,
+        "return_6m_pct": 6.5,
+        "relative_strength_vs_spy": {
+          "available": true,
+          "pass": true,
+          "stage": "CONFIRMED_UP",
+          "price": 0.1876,
+          "ma10": 0.1787,
+          "ma10_slope_3m_pct": 18.5,
+          "return_3m_pct": 7.3,
+          "return_6m_pct": 9.4,
+          "as_of": "2026-11",
+          "rule": "relative price versus SPY > 10M MA OR 3M return > 0; stage also uses 3M return and 10M-MA 3M slope",
+          "benchmark": "SPY"
+        }
+      },
+      "conflicts": [
+        "Long contrarian evidence conflicts with an expensive/stretched price dislocation."
+      ],
+      "mechanical_reasons": [
+        "Money/transmission context supports the long side.",
+        "Opposite-side dislocation is stretched enough to support a contrarian short watch.",
+        "CFTC positioning is in the contrarian-friendly lower quartile.",
+        "Relative strength versus SPY is improving."
+      ],
+      "invalidation": [
+        "Broad Money freshness deteriorates across several major blocks.",
+        "Completed-month price turn rolls over."
+      ],
+      "freshness": {
+        "price": "2026-11",
+        "positioning": "2026-12-08",
+        "money": "2026-10-31"
+      }
+    },
+    "CPER": {
+      "asset_class": "COPPER",
+      "evidence_tier": "RESEARCH_RADAR_OVERLAY",
+      "core_transmission": false,
+      "phase": "WATCH",
+      "preferred_side": "NONE",
+      "best_asymmetry": "LOW",
+      "long_asymmetry": {
+        "label": "LOW",
+        "evidence": "1/4",
+        "adverse_cap": true,
+        "components": {
+          "macro": true,
+          "contrarian": false,
+          "turn": false,
+          "relative_strength": false
+        }
+      },
+      "short_asymmetry": {
+        "label": "MEDIUM",
+        "evidence": "2/4",
+        "adverse_cap": false,
+        "components": {
+          "macro": false,
+          "contrarian": false,
+          "turn": true,
+          "relative_strength": true
+        }
+      },
+      "macro": {
+        "long_support": true,
+        "short_support": false,
+        "basis": "USD Money",
+        "score": 54.7,
+        "freshness_turn": "NEUTRAL_TO_SUPPORTIVE"
+      },
+      "contrarian": {
+        "cheap_long": false,
+        "expensive_short": false,
+        "positioning_washed": false,
+        "positioning_crowded": false,
+        "dislocation_z": 0.62,
+        "positioning_percentile": 29.8
+      },
+      "trend": {
+        "stage": "EARLY_DOWN",
+        "price": 32.98,
+        "ma10": 37.574,
+        "ma10_slope_3m_pct": 2.2,
+        "return_3m_pct": -17.6,
+        "return_6m_pct": -15.1,
+        "relative_strength_vs_spy": {
+          "available": true,
+          "pass": false,
+          "stage": "CONFIRMED_DOWN",
+          "price": 0.045,
+          "ma10": 0.0515,
+          "ma10_slope_3m_pct": -0.7,
+          "return_3m_pct": -13.9,
+          "return_6m_pct": -12.8,
+          "as_of": "2026-11",
+          "rule": "relative price versus SPY > 10M MA OR 3M return > 0; stage also uses 3M return and 10M-MA 3M slope",
+          "benchmark": "SPY"
+        }
+      },
+      "conflicts": [],
+      "mechanical_reasons": [
+        "Money/transmission context supports the long side.",
+        "Price is in an early downside turn rather than a mature confirmed trend.",
+        "Relative strength versus SPY is weakening."
+      ],
+      "invalidation": [
+        "Broad Money freshness deteriorates across several major blocks."
+      ],
+      "freshness": {
+        "price": "2026-11",
+        "positioning": "2026-12-08",
+        "money": "2026-10-31"
+      }
+    },
+    "DBA": {
+      "asset_class": "AGRICULTURE",
+      "evidence_tier": "RESEARCH_RADAR_OVERLAY",
+      "core_transmission": false,
+      "phase": "WATCH",
+      "preferred_side": "NONE",
+      "best_asymmetry": "LOW",
+      "long_asymmetry": {
+        "label": "LOW",
+        "evidence": "1/4",
+        "adverse_cap": true,
+        "components": {
+          "macro": true,
+          "contrarian": false,
+          "turn": false,
+          "relative_strength": false
+        }
+      },
+      "short_asymmetry": {
+        "label": "MEDIUM",
+        "evidence": "2/4",
+        "adverse_cap": false,
+        "components": {
+          "macro": false,
+          "contrarian": false,
+          "turn": true,
+          "relative_strength": true
+        }
+      },
+      "macro": {
+        "long_support": true,
+        "short_support": false,
+        "basis": "USD Money",
+        "score": 54.7,
+        "freshness_turn": "NEUTRAL_TO_SUPPORTIVE"
+      },
+      "contrarian": {
+        "cheap_long": false,
+        "expensive_short": false,
+        "positioning_washed": false,
+        "positioning_crowded": false,
+        "dislocation_z": 0.81,
+        "positioning_percentile": 53.2
+      },
+      "trend": {
+        "stage": "EARLY_DOWN",
+        "price": 26.47,
+        "ma10": 27.362,
+        "ma10_slope_3m_pct": 1.8,
+        "return_3m_pct": -9.7,
+        "return_6m_pct": -2.9,
+        "relative_strength_vs_spy": {
+          "available": true,
+          "pass": false,
+          "stage": "CONFIRMED_DOWN",
+          "price": 0.0361,
+          "ma10": 0.0375,
+          "ma10_slope_3m_pct": -1.1,
+          "return_3m_pct": -5.8,
+          "return_6m_pct": -0.2,
+          "as_of": "2026-11",
+          "rule": "relative price versus SPY > 10M MA OR 3M return > 0; stage also uses 3M return and 10M-MA 3M slope",
+          "benchmark": "SPY"
+        }
+      },
+      "conflicts": [],
+      "mechanical_reasons": [
+        "Money/transmission context supports the long side.",
+        "Price is in an early downside turn rather than a mature confirmed trend.",
+        "Relative strength versus SPY is weakening."
+      ],
+      "invalidation": [
+        "Broad Money freshness deteriorates across several major blocks."
+      ],
+      "freshness": {
+        "price": "2026-11",
+        "positioning": "2026-12-08",
+        "money": "2026-10-31"
+      }
+    },
+    "TLT": {
+      "asset_class": "US LONG DURATION",
+      "evidence_tier": "RESEARCH_RADAR_OVERLAY",
+      "core_transmission": false,
+      "phase": "SETUP_LONG",
+      "preferred_side": "LONG",
+      "best_asymmetry": "MEDIUM",
+      "long_asymmetry": {
+        "label": "MEDIUM",
+        "evidence": "3/4",
+        "adverse_cap": false,
+        "components": {
+          "macro": true,
+          "contrarian": true,
+          "turn": false,
+          "relative_strength": true
+        }
+      },
+      "short_asymmetry": {
+        "label": "LOW",
+        "evidence": "1/4",
+        "adverse_cap": true,
+        "components": {
+          "macro": false,
+          "contrarian": false,
+          "turn": true,
+          "relative_strength": false
+        }
+      },
+      "macro": {
+        "long_support": true,
+        "short_support": false,
+        "basis": "Broad Money context only",
+        "score": null,
+        "freshness_turn": "NEUTRAL_TO_SUPPORTIVE"
+      },
+      "contrarian": {
+        "cheap_long": true,
+        "expensive_short": false,
+        "positioning_washed": false,
+        "positioning_crowded": false,
+        "dislocation_z": 1.38,
+        "positioning_percentile": null
+      },
+      "trend": {
+        "stage": "CONFIRMED_DOWN",
+        "price": 81.185,
+        "ma10": 82.286,
+        "ma10_slope_3m_pct": -1.6,
+        "return_3m_pct": 0,
+        "return_6m_pct": -2.7,
+        "relative_strength_vs_spy": {
+          "available": true,
+          "pass": true,
+          "stage": "EARLY_UP",
+          "price": 0.1108,
+          "ma10": 0.1131,
+          "ma10_slope_3m_pct": -4.5,
+          "return_3m_pct": 4.4,
+          "return_6m_pct": -0.1,
+          "as_of": "2026-11",
+          "rule": "relative price versus SPY > 10M MA OR 3M return > 0; stage also uses 3M return and 10M-MA 3M slope",
+          "benchmark": "SPY"
+        }
+      },
+      "conflicts": [],
+      "mechanical_reasons": [
+        "Money/transmission context supports the long side.",
+        "Contrarian long dislocation threshold is met.",
+        "Relative strength versus SPY is improving."
+      ],
+      "invalidation": [
+        "Broad Money freshness deteriorates across several major blocks."
+      ],
+      "freshness": {
+        "price": "2026-11",
+        "positioning": null,
+        "money": "2026-10-31"
+      }
+    },
+    "IEF": {
+      "asset_class": "US INTERMEDIATE TREASURIES",
+      "evidence_tier": "RESEARCH_RADAR_OVERLAY",
+      "core_transmission": false,
+      "phase": "SETUP_LONG",
+      "preferred_side": "LONG",
+      "best_asymmetry": "MEDIUM",
+      "long_asymmetry": {
+        "label": "MEDIUM",
+        "evidence": "3/4",
+        "adverse_cap": false,
+        "components": {
+          "macro": true,
+          "contrarian": true,
+          "turn": false,
+          "relative_strength": true
+        }
+      },
+      "short_asymmetry": {
+        "label": "LOW",
+        "evidence": "1/4",
+        "adverse_cap": true,
+        "components": {
+          "macro": false,
+          "contrarian": false,
+          "turn": true,
+          "relative_strength": false
+        }
+      },
+      "macro": {
+        "long_support": true,
+        "short_support": false,
+        "basis": "Broad Money context only",
+        "score": null,
+        "freshness_turn": "NEUTRAL_TO_SUPPORTIVE"
+      },
+      "contrarian": {
+        "cheap_long": true,
+        "expensive_short": false,
+        "positioning_washed": false,
+        "positioning_crowded": false,
+        "dislocation_z": 1.29,
+        "positioning_percentile": null
+      },
+      "trend": {
+        "stage": "CONFIRMED_DOWN",
+        "price": 91.324,
+        "ma10": 91.857,
+        "ma10_slope_3m_pct": -0.8,
+        "return_3m_pct": -0.2,
+        "return_6m_pct": -1.2,
+        "relative_strength_vs_spy": {
+          "available": true,
+          "pass": true,
+          "stage": "EARLY_UP",
+          "price": 0.1246,
+          "ma10": 0.1262,
+          "ma10_slope_3m_pct": -3.7,
+          "return_3m_pct": 4.2,
+          "return_6m_pct": 1.5,
+          "as_of": "2026-11",
+          "rule": "relative price versus SPY > 10M MA OR 3M return > 0; stage also uses 3M return and 10M-MA 3M slope",
+          "benchmark": "SPY"
+        }
+      },
+      "conflicts": [],
+      "mechanical_reasons": [
+        "Money/transmission context supports the long side.",
+        "Contrarian long dislocation threshold is met.",
+        "Relative strength versus SPY is improving."
+      ],
+      "invalidation": [
+        "Broad Money freshness deteriorates across several major blocks."
+      ],
+      "freshness": {
+        "price": "2026-11",
+        "positioning": null,
+        "money": "2026-10-31"
+      }
+    },
+    "FXY": {
+      "asset_class": "JAPANESE YEN",
+      "evidence_tier": "RESEARCH_RADAR_OVERLAY",
+      "core_transmission": false,
+      "phase": "EARLY_LONG",
+      "preferred_side": "LONG",
+      "best_asymmetry": "MEDIUM",
+      "long_asymmetry": {
+        "label": "MEDIUM",
+        "evidence": "4/4",
+        "adverse_cap": true,
+        "components": {
+          "macro": true,
+          "contrarian": true,
+          "turn": true,
+          "relative_strength": true
+        }
+      },
+      "short_asymmetry": {
+        "label": "LOW",
+        "evidence": "1/4",
+        "adverse_cap": true,
+        "components": {
+          "macro": false,
+          "contrarian": true,
+          "turn": false,
+          "relative_strength": false
+        }
+      },
+      "macro": {
+        "long_support": true,
+        "short_support": false,
+        "basis": "Broad Money context only",
+        "score": null,
+        "freshness_turn": "NEUTRAL_TO_SUPPORTIVE"
+      },
+      "contrarian": {
+        "cheap_long": true,
+        "expensive_short": false,
+        "positioning_washed": false,
+        "positioning_crowded": true,
+        "dislocation_z": -1.13,
+        "positioning_percentile": 85.7
+      },
+      "trend": {
+        "stage": "EARLY_UP",
+        "price": 57.44,
+        "ma10": 57.832,
+        "ma10_slope_3m_pct": -0.5,
+        "return_3m_pct": 0.1,
+        "return_6m_pct": -0.3,
+        "relative_strength_vs_spy": {
+          "available": true,
+          "pass": true,
+          "stage": "EARLY_UP",
+          "price": 0.0784,
+          "ma10": 0.0794,
+          "ma10_slope_3m_pct": -3.5,
+          "return_3m_pct": 4.5,
+          "return_6m_pct": 2.4,
+          "as_of": "2026-11",
+          "rule": "relative price versus SPY > 10M MA OR 3M return > 0; stage also uses 3M return and 10M-MA 3M slope",
+          "benchmark": "SPY"
+        }
+      },
+      "conflicts": [
+        "Long case conflicts with crowded positioning."
+      ],
+      "mechanical_reasons": [
+        "Money/transmission context supports the long side.",
+        "Contrarian long dislocation threshold is met.",
+        "CFTC positioning is crowded in the upper quartile.",
+        "Price is in an early upside turn rather than a mature confirmed trend.",
+        "Relative strength versus SPY is improving."
+      ],
+      "invalidation": [
+        "Broad Money freshness deteriorates across several major blocks.",
+        "Positioning remains or becomes crowded while price loses confirmation."
+      ],
+      "freshness": {
+        "price": "2026-11",
+        "positioning": "2026-12-08",
+        "money": "2026-10-31"
+      }
+    },
+    "HYG": {
+      "asset_class": "HIGH YIELD CREDIT",
+      "evidence_tier": "RESEARCH_RADAR_OVERLAY",
+      "core_transmission": false,
+      "phase": "TREND_DOWN_NO_CONTRARIAN_EDGE",
+      "preferred_side": "NONE",
+      "best_asymmetry": "LOW",
+      "long_asymmetry": {
+        "label": "MEDIUM",
+        "evidence": "2/4",
+        "adverse_cap": false,
+        "components": {
+          "macro": true,
+          "contrarian": false,
+          "turn": false,
+          "relative_strength": true
+        }
+      },
+      "short_asymmetry": {
+        "label": "LOW",
+        "evidence": "1/4",
+        "adverse_cap": true,
+        "components": {
+          "macro": false,
+          "contrarian": false,
+          "turn": true,
+          "relative_strength": false
+        }
+      },
+      "macro": {
+        "long_support": true,
+        "short_support": false,
+        "basis": "Broad Money context only",
+        "score": null,
+        "freshness_turn": "NEUTRAL_TO_SUPPORTIVE"
+      },
+      "contrarian": {
+        "cheap_long": false,
+        "expensive_short": false,
+        "positioning_washed": false,
+        "positioning_crowded": false,
+        "dislocation_z": null,
+        "positioning_percentile": null
+      },
+      "trend": {
+        "stage": "CONFIRMED_DOWN",
+        "price": 76.225,
+        "ma10": 76.9927,
+        "ma10_slope_3m_pct": 0,
+        "return_3m_pct": -2.5,
+        "return_6m_pct": -1.7,
+        "relative_strength_vs_spy": {
+          "available": true,
+          "pass": true,
+          "stage": "EARLY_UP",
+          "price": 0.104,
+          "ma10": 0.1057,
+          "ma10_slope_3m_pct": -2.9,
+          "return_3m_pct": 1.7,
+          "return_6m_pct": 0.9,
+          "as_of": "2026-11",
+          "rule": "relative price versus SPY > 10M MA OR 3M return > 0; stage also uses 3M return and 10M-MA 3M slope",
+          "benchmark": "SPY"
+        }
+      },
+      "conflicts": [],
+      "mechanical_reasons": [
+        "Money/transmission context supports the long side.",
+        "Relative strength versus SPY is improving."
+      ],
+      "invalidation": [
+        "Broad Money freshness deteriorates across several major blocks."
+      ],
+      "freshness": {
+        "price": "2026-11",
+        "positioning": null,
+        "money": "2026-10-31"
+      }
+    },
+    "VNQ": {
+      "asset_class": "US REITS",
+      "evidence_tier": "RESEARCH_RADAR_OVERLAY",
+      "core_transmission": false,
+      "phase": "SETUP_LONG",
+      "preferred_side": "LONG",
+      "best_asymmetry": "MEDIUM",
+      "long_asymmetry": {
+        "label": "MEDIUM",
+        "evidence": "3/4",
+        "adverse_cap": false,
+        "components": {
+          "macro": true,
+          "contrarian": true,
+          "turn": false,
+          "relative_strength": true
+        }
+      },
+      "short_asymmetry": {
+        "label": "LOW",
+        "evidence": "1/4",
+        "adverse_cap": true,
+        "components": {
+          "macro": false,
+          "contrarian": false,
+          "turn": true,
+          "relative_strength": false
+        }
+      },
+      "macro": {
+        "long_support": true,
+        "short_support": false,
+        "basis": "Broad Money context only",
+        "score": null,
+        "freshness_turn": "NEUTRAL_TO_SUPPORTIVE"
+      },
+      "contrarian": {
+        "cheap_long": true,
+        "expensive_short": false,
+        "positioning_washed": false,
+        "positioning_crowded": false,
+        "dislocation_z": -1.15,
+        "positioning_percentile": null
+      },
+      "trend": {
+        "stage": "EARLY_DOWN",
+        "price": 95.15,
+        "ma10": 93.6959,
+        "ma10_slope_3m_pct": 1.8,
+        "return_3m_pct": -0.5,
+        "return_6m_pct": 1.2,
+        "relative_strength_vs_spy": {
+          "available": true,
+          "pass": true,
+          "stage": "EARLY_UP",
+          "price": 0.1298,
+          "ma10": 0.1285,
+          "ma10_slope_3m_pct": -1.1,
+          "return_3m_pct": 3.9,
+          "return_6m_pct": 3.9,
+          "as_of": "2026-11",
+          "rule": "relative price versus SPY > 10M MA OR 3M return > 0; stage also uses 3M return and 10M-MA 3M slope",
+          "benchmark": "SPY"
+        }
+      },
+      "conflicts": [],
+      "mechanical_reasons": [
+        "Money/transmission context supports the long side.",
+        "Contrarian long dislocation threshold is met.",
+        "Price is in an early downside turn rather than a mature confirmed trend.",
+        "Relative strength versus SPY is improving."
+      ],
+      "invalidation": [
+        "Broad Money freshness deteriorates across several major blocks.",
+        "Completed-month price turn rolls over."
+      ],
+      "freshness": {
+        "price": "2026-11",
+        "positioning": null,
+        "money": "2026-10-31"
+      }
+    },
+    "EEM": {
+      "asset_class": "EM EQUITY",
+      "evidence_tier": "RESEARCH_RADAR_OVERLAY",
+      "core_transmission": false,
+      "phase": "WATCH",
+      "preferred_side": "NONE",
+      "best_asymmetry": "LOW",
+      "long_asymmetry": {
+        "label": "LOW",
+        "evidence": "1/4",
+        "adverse_cap": true,
+        "components": {
+          "macro": true,
+          "contrarian": false,
+          "turn": false,
+          "relative_strength": false
+        }
+      },
+      "short_asymmetry": {
+        "label": "MEDIUM",
+        "evidence": "2/4",
+        "adverse_cap": false,
+        "components": {
+          "macro": false,
+          "contrarian": false,
+          "turn": true,
+          "relative_strength": true
+        }
+      },
+      "macro": {
+        "long_support": true,
+        "short_support": false,
+        "basis": "Broad Money context only",
+        "score": null,
+        "freshness_turn": "NEUTRAL_TO_SUPPORTIVE"
+      },
+      "contrarian": {
+        "cheap_long": false,
+        "expensive_short": false,
+        "positioning_washed": false,
+        "positioning_crowded": false,
+        "dislocation_z": -0.38,
+        "positioning_percentile": null
+      },
+      "trend": {
+        "stage": "EARLY_DOWN",
+        "price": 59.76,
+        "ma10": 63.7767,
+        "ma10_slope_3m_pct": 3.4,
+        "return_3m_pct": -10.8,
+        "return_6m_pct": -12.4,
+        "relative_strength_vs_spy": {
+          "available": true,
+          "pass": false,
+          "stage": "EARLY_DOWN",
+          "price": 0.0815,
+          "ma10": 0.0874,
+          "ma10_slope_3m_pct": 0.6,
+          "return_3m_pct": -6.9,
+          "return_6m_pct": -10.1,
+          "as_of": "2026-11",
+          "rule": "relative price versus SPY > 10M MA OR 3M return > 0; stage also uses 3M return and 10M-MA 3M slope",
+          "benchmark": "SPY"
+        }
+      },
+      "conflicts": [],
+      "mechanical_reasons": [
+        "Money/transmission context supports the long side.",
+        "Price is in an early downside turn rather than a mature confirmed trend.",
+        "Relative strength versus SPY is weakening."
+      ],
+      "invalidation": [
+        "Broad Money freshness deteriorates across several major blocks."
+      ],
+      "freshness": {
+        "price": "2026-11",
+        "positioning": null,
+        "money": "2026-10-31"
+      }
+    },
+    "VEA": {
+      "asset_class": "DEVELOPED EX-US",
+      "evidence_tier": "RESEARCH_RADAR_OVERLAY",
+      "core_transmission": false,
+      "phase": "WATCH",
+      "preferred_side": "NONE",
+      "best_asymmetry": "LOW",
+      "long_asymmetry": {
+        "label": "LOW",
+        "evidence": "1/4",
+        "adverse_cap": true,
+        "components": {
+          "macro": true,
+          "contrarian": false,
+          "turn": false,
+          "relative_strength": false
+        }
+      },
+      "short_asymmetry": {
+        "label": "MEDIUM",
+        "evidence": "2/4",
+        "adverse_cap": false,
+        "components": {
+          "macro": false,
+          "contrarian": false,
+          "turn": true,
+          "relative_strength": true
+        }
+      },
+      "macro": {
+        "long_support": true,
+        "short_support": false,
+        "basis": "Broad Money context only",
+        "score": null,
+        "freshness_turn": "NEUTRAL_TO_SUPPORTIVE"
+      },
+      "contrarian": {
+        "cheap_long": false,
+        "expensive_short": false,
+        "positioning_washed": false,
+        "positioning_crowded": false,
+        "dislocation_z": -0.44,
+        "positioning_percentile": null
+      },
+      "trend": {
+        "stage": "EARLY_DOWN",
+        "price": 67.03,
+        "ma10": 69.3998,
+        "ma10_slope_3m_pct": 2.9,
+        "return_3m_pct": -7.9,
+        "return_6m_pct": -5.9,
+        "relative_strength_vs_spy": {
+          "available": true,
+          "pass": false,
+          "stage": "EARLY_DOWN",
+          "price": 0.0915,
+          "ma10": 0.0952,
+          "ma10_slope_3m_pct": 0,
+          "return_3m_pct": -3.8,
+          "return_6m_pct": -3.3,
+          "as_of": "2026-11",
+          "rule": "relative price versus SPY > 10M MA OR 3M return > 0; stage also uses 3M return and 10M-MA 3M slope",
+          "benchmark": "SPY"
+        }
+      },
+      "conflicts": [],
+      "mechanical_reasons": [
+        "Money/transmission context supports the long side.",
+        "Price is in an early downside turn rather than a mature confirmed trend.",
+        "Relative strength versus SPY is weakening."
+      ],
+      "invalidation": [
+        "Broad Money freshness deteriorates across several major blocks."
+      ],
+      "freshness": {
+        "price": "2026-11",
+        "positioning": null,
+        "money": "2026-10-31"
+      }
+    },
+    "BTC": {
+      "asset_class": "BITCOIN",
+      "evidence_tier": "RESEARCH_RADAR_OVERLAY",
+      "core_transmission": false,
+      "phase": "TREND_DOWN_NO_CONTRARIAN_EDGE",
+      "preferred_side": "NONE",
+      "best_asymmetry": "LOW",
+      "long_asymmetry": {
+        "label": "LOW",
+        "evidence": "1/4",
+        "adverse_cap": true,
+        "components": {
+          "macro": true,
+          "contrarian": false,
+          "turn": false,
+          "relative_strength": false
+        }
+      },
+      "short_asymmetry": {
+        "label": "MEDIUM",
+        "evidence": "2/4",
+        "adverse_cap": false,
+        "components": {
+          "macro": false,
+          "contrarian": false,
+          "turn": true,
+          "relative_strength": true
+        }
+      },
+      "macro": {
+        "long_support": true,
+        "short_support": false,
+        "basis": "Broad Money context only",
+        "score": null,
+        "freshness_turn": "NEUTRAL_TO_SUPPORTIVE"
+      },
+      "contrarian": {
+        "cheap_long": false,
+        "expensive_short": false,
+        "positioning_washed": false,
+        "positioning_crowded": false,
+        "dislocation_z": null,
+        "positioning_percentile": null
+      },
+      "trend": {
+        "stage": "CONFIRMED_DOWN",
+        "price": 59535.6602,
+        "ma10": 70555.868,
+        "ma10_slope_3m_pct": -4.9,
+        "return_3m_pct": -24.2,
+        "return_6m_pct": -19.1,
+        "relative_strength_vs_spy": {
+          "available": true,
+          "pass": false,
+          "stage": "CONFIRMED_DOWN",
+          "price": 81.2308,
+          "ma10": 96.7167,
+          "ma10_slope_3m_pct": -8,
+          "return_3m_pct": -20.9,
+          "return_6m_pct": -16.9,
+          "as_of": "2026-11",
+          "rule": "relative price versus SPY > 10M MA OR 3M return > 0; stage also uses 3M return and 10M-MA 3M slope",
+          "benchmark": "SPY"
+        }
+      },
+      "conflicts": [],
+      "mechanical_reasons": [
+        "Money/transmission context supports the long side.",
+        "Relative strength versus SPY is weakening."
+      ],
+      "invalidation": [
+        "Broad Money freshness deteriorates across several major blocks."
+      ],
+      "freshness": {
+        "price": "2026-11",
+        "positioning": null,
+        "money": "2026-10-31"
+      }
+    }
+  },
+  "research_design": {
+    "principles": [
+      "Liquidity/Money is a prior, not a standalone trade signal.",
+      "Contrarian dislocation and positioning create asymmetry; trend/relative-strength confirmation reduces the risk of fighting a persistent move.",
+      "Early turn is distinct from confirmed trend so the radar can surface candidates before a mature move.",
+      "Conflicting stretch or relative-strength evidence caps asymmetry rather than being averaged away.",
+      "New IWM/SLV/USO/CPER/DBA/IEF/FXY relationships are RESEARCH proxies, never promoted transmission.",
+      "Missing or unsupported data never count as a pass.",
+      "No new parameter search, FDR sweep or Core retuning is performed by this radar."
+    ]
+  },
+  "copilot_contract": {
+    "mechanical_radar_is_not_final_opinion": true,
+    "current_research_required": true,
+    "instruction": "After reading /api/radar, independently check current macro/policy changes, asset-specific catalysts, market structure and material divergences. State the resulting COPILOT VIEW separately from ENGINE FACT and RADAR FACT. The Copilot may disagree with a mechanical ranking, but must explain the conflict and may not silently promote RESEARCH/OVERLAY to CORE.",
+    "default_output": [
+      "EARLY LONG",
+      "EARLY SHORT",
+      "SETUP WATCH",
+      "MATURE / DO NOT CHASE",
+      "COPILOT VIEW",
+      "WHAT WOULD INVALIDATE IT"
+    ]
+  }
+}
