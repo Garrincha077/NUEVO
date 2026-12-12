@@ -2,22 +2,22 @@
   "status": "PASS_ACTIVE_FISCAL_V2_REFRESH_GUARDS",
   "version": "GMLI_FISCAL_V2_DEFICIT_IMPULSE",
   "candidate_version": "GMLI_FISCAL_V2_CANDIDATE_1",
-  "built_at": "2026-10-31T09:00:20Z",
-  "as_of": "2026-10-31",
-  "previous_available_date": "2026-09-30",
+  "built_at": "2026-12-12T00:41:14Z",
+  "as_of": "2026-12-12",
+  "previous_available_date": "2026-10-31",
   "latest_eligible": {
-    "observation_month": "2026-09",
-    "available_date": "2026-10-31",
-    "ttm_deficit_billions": 1992.52816755546,
+    "observation_month": "2026-10",
+    "available_date": "2026-11-30",
+    "ttm_deficit_billions": 2112.24166465025,
     "gdp_observation_month": "2026-07",
     "gdp_available_date": "2026-10-31",
-    "gdp_billions_saar": 33010.036,
-    "deficit_pct_gdp": 6.036128429412982,
-    "fiscal_impulse_pp": 0.3411849234660753,
-    "deficit_level_z": -0.1567630713390304,
-    "fiscal_impulse_z": 0.012813908716739153,
-    "composite_z": -0.07197458131114562,
-    "score": 48.80042364481424,
+    "gdp_billions_saar": 33056.203,
+    "deficit_pct_gdp": 6.389849628677105,
+    "fiscal_impulse_pp": 0.6086351725213923,
+    "deficit_level_z": -0.06655437007233812,
+    "fiscal_impulse_z": 0.07328775768315199,
+    "composite_z": 0.0033666938054069326,
+    "score": 50.05611156342345,
     "regime": "NEUTRAL"
   },
   "candidate_construction_gate": "PASS_FIXED_CONSTRUCTION_SANITY",
@@ -31,18 +31,18 @@
   "sources": {
     "MTSDS133FMS": {
       "file": "research/fiscal-prospective/latest/MTSDS133FMS.csv",
-      "raw_sha256": "7a761020cfa85730dc0245583a1f22bd727ed9684777c62358e1b4fe3d37a622",
-      "bytes": 4225,
-      "latest_observation_date": "2026-09-01",
-      "retrieved_at": "2026-10-31T09:00:19Z",
+      "raw_sha256": "f292a65a5bf42444b8f839ae256afef09999900931eb4110403e245156f78eff",
+      "bytes": 4281,
+      "latest_observation_date": "2026-11-01",
+      "retrieved_at": "2026-12-12T00:41:12Z",
       "role": "monthly_federal_surplus_deficit"
     },
     "GDP": {
       "file": "research/fiscal-prospective/latest/GDP.csv",
-      "raw_sha256": "56e0718d6bf8d72420433250ed4e5956d917a79d916c68366c8ec4cd909ba4de",
+      "raw_sha256": "6a0e02963362a614b1f14f6a1ded467f87981b4a1622fae45ff318e2a9f85366",
       "bytes": 1092,
       "latest_observation_date": "2026-07-01",
-      "retrieved_at": "2026-10-31T09:00:19Z",
+      "retrieved_at": "2026-12-12T00:41:12Z",
       "role": "nominal_gdp"
     },
     "GFDEBTN": {
@@ -50,7 +50,7 @@
       "raw_sha256": "4b0ada484c9a1dbb531473e25b96d9ad3ba97a6d7b51df0393eb1204c53fb2f4",
       "bytes": 1525,
       "latest_observation_date": "2026-04-01",
-      "retrieved_at": "2026-10-31T09:00:19Z",
+      "retrieved_at": "2026-12-12T00:41:12Z",
       "role": "federal_debt_total"
     },
     "A091RC1Q027SBEA": {
@@ -58,35 +58,35 @@
       "raw_sha256": "155716afd85c67debafce5072115df7ba7e13286535fdb0d9dcaeed46ca5ac86",
       "bytes": 1014,
       "latest_observation_date": "2026-07-01",
-      "retrieved_at": "2026-10-31T09:00:19Z",
+      "retrieved_at": "2026-12-12T00:41:12Z",
       "role": "federal_interest_payments"
     },
     "FGRECPT": {
       "file": "research/fiscal-prospective/latest/FGRECPT.csv",
-      "raw_sha256": "c6e96af7f4872b9f618b7a68d08353a6c511eaac615bc7cc3d2cd9d5e73893dc",
-      "bytes": 1025,
-      "latest_observation_date": "2026-04-01",
-      "retrieved_at": "2026-10-31T09:00:19Z",
+      "raw_sha256": "a94e9156c0b124313aa72a6200a947b13347a39ae2a83550f3ab9a1d52c02d55",
+      "bytes": 1045,
+      "latest_observation_date": "2026-07-01",
+      "retrieved_at": "2026-12-12T00:41:12Z",
       "role": "federal_government_current_receipts"
     },
     "FGEXPND": {
       "file": "research/fiscal-prospective/latest/FGEXPND.csv",
-      "raw_sha256": "35b48021e18c8221b3d8a64529d23252dbd3f6c689b2c6c6b14affdf1f5a97fc",
+      "raw_sha256": "e93546cb60084064cf959016b5f9200471dbde7665508b10b4ea91b5cadea69a",
       "bytes": 1045,
       "latest_observation_date": "2026-07-01",
-      "retrieved_at": "2026-10-31T09:00:19Z",
+      "retrieved_at": "2026-12-12T00:41:12Z",
       "role": "federal_government_current_expenditures"
     }
   },
   "raw_archive": {
     "MTSDS133FMS": {
       "file": "raw/MTSDS133FMS.csv",
-      "sha256": "7a761020cfa85730dc0245583a1f22bd727ed9684777c62358e1b4fe3d37a622",
-      "bytes": 4225
+      "sha256": "f292a65a5bf42444b8f839ae256afef09999900931eb4110403e245156f78eff",
+      "bytes": 4281
     },
     "GDP": {
       "file": "raw/GDP.csv",
-      "sha256": "56e0718d6bf8d72420433250ed4e5956d917a79d916c68366c8ec4cd909ba4de",
+      "sha256": "6a0e02963362a614b1f14f6a1ded467f87981b4a1622fae45ff318e2a9f85366",
       "bytes": 1092
     },
     "GFDEBTN": {
@@ -101,17 +101,17 @@
     },
     "FGRECPT": {
       "file": "raw/FGRECPT.csv",
-      "sha256": "c6e96af7f4872b9f618b7a68d08353a6c511eaac615bc7cc3d2cd9d5e73893dc",
-      "bytes": 1025
+      "sha256": "a94e9156c0b124313aa72a6200a947b13347a39ae2a83550f3ab9a1d52c02d55",
+      "bytes": 1045
     },
     "FGEXPND": {
       "file": "raw/FGEXPND.csv",
-      "sha256": "35b48021e18c8221b3d8a64529d23252dbd3f6c689b2c6c6b14affdf1f5a97fc",
+      "sha256": "e93546cb60084064cf959016b5f9200471dbde7665508b10b4ea91b5cadea69a",
       "bytes": 1045
     }
   },
-  "history_rows": 107,
+  "history_rows": 109,
   "history_start": "2017-11",
-  "history_end": "2026-09",
+  "history_end": "2026-11",
   "guardrail": "Fiscal V2 is an OVERLAY. Fixed SPY 12M usefulness passed, but automatic global conviction weight remains zero pending a separately versioned decision-engine test."
 }

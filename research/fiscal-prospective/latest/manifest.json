@@ -4,7 +4,7 @@
   "guardrail": "This capture does not compute, backfill or advance the production Fiscal score. Current revised history is not an exact substitute for the missing historical strict-release runner/vintages.",
   "production_state_modified": false,
   "purpose": "Preserve future source bytes prospectively so release/vintage provenance is not lost again.",
-  "retrieved_at": "2026-11-27T17:34:09Z",
+  "retrieved_at": "2026-12-12T00:41:12Z",
   "series": {
     "A091RC1Q027SBEA": {
       "content_type": "application/csv",
@@ -15,7 +15,7 @@
       "observation_count": 51,
       "raw_bytes": 1014,
       "raw_sha256": "155716afd85c67debafce5072115df7ba7e13286535fdb0d9dcaeed46ca5ac86",
-      "retrieved_at": "2026-11-27T17:34:09Z",
+      "retrieved_at": "2026-12-12T00:41:12Z",
       "role": "federal_interest_payments",
       "source": "Federal Reserve Bank of St. Louis / FRED",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A091RC1Q027SBEA&cosd=2014-01-01"
@@ -29,7 +29,7 @@
       "observation_count": 51,
       "raw_bytes": 1045,
       "raw_sha256": "e93546cb60084064cf959016b5f9200471dbde7665508b10b4ea91b5cadea69a",
-      "retrieved_at": "2026-11-27T17:34:09Z",
+      "retrieved_at": "2026-12-12T00:41:12Z",
       "role": "federal_government_current_expenditures",
       "source": "Federal Reserve Bank of St. Louis / FRED",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FGEXPND&cosd=2014-01-01"
@@ -43,7 +43,7 @@
       "observation_count": 51,
       "raw_bytes": 1045,
       "raw_sha256": "a94e9156c0b124313aa72a6200a947b13347a39ae2a83550f3ab9a1d52c02d55",
-      "retrieved_at": "2026-11-27T17:34:09Z",
+      "retrieved_at": "2026-12-12T00:41:12Z",
       "role": "federal_government_current_receipts",
       "source": "Federal Reserve Bank of St. Louis / FRED",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FGRECPT&cosd=2014-01-01"
@@ -57,7 +57,7 @@
       "observation_count": 51,
       "raw_bytes": 1092,
       "raw_sha256": "6a0e02963362a614b1f14f6a1ded467f87981b4a1622fae45ff318e2a9f85366",
-      "retrieved_at": "2026-11-27T17:34:09Z",
+      "retrieved_at": "2026-12-12T00:41:12Z",
       "role": "nominal_gdp",
       "source": "Federal Reserve Bank of St. Louis / FRED",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDP&cosd=2014-01-01"
@@ -71,21 +71,21 @@
       "observation_count": 50,
       "raw_bytes": 1525,
       "raw_sha256": "4b0ada484c9a1dbb531473e25b96d9ad3ba97a6d7b51df0393eb1204c53fb2f4",
-      "retrieved_at": "2026-11-27T17:34:09Z",
+      "retrieved_at": "2026-12-12T00:41:12Z",
       "role": "federal_debt_total",
       "source": "Federal Reserve Bank of St. Louis / FRED",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GFDEBTN&cosd=2014-01-01"
     },
     "MTSDS133FMS": {
       "content_type": "application/csv",
-      "first_observed_at": "2026-11-13T15:32:38Z",
+      "first_observed_at": "2026-12-12T00:41:12Z",
       "http_status": 200,
-      "latest_observation_date": "2026-10-01",
-      "latest_value": -404063.54787759,
-      "observation_count": 154,
-      "raw_bytes": 4253,
-      "raw_sha256": "530e0b479cffd6a6c4c0a37d86e84ebeec080957a15a4886e8b25a9161670412",
-      "retrieved_at": "2026-11-27T17:34:09Z",
+      "latest_observation_date": "2026-11-01",
+      "latest_value": -182577.69847692,
+      "observation_count": 155,
+      "raw_bytes": 4281,
+      "raw_sha256": "f292a65a5bf42444b8f839ae256afef09999900931eb4110403e245156f78eff",
+      "retrieved_at": "2026-12-12T00:41:12Z",
       "role": "monthly_federal_surplus_deficit",
       "source": "Federal Reserve Bank of St. Louis / FRED",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MTSDS133FMS&cosd=2014-01-01"
