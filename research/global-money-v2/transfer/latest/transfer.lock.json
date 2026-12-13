@@ -2,7 +2,7 @@
   "status": "PASS_FIXED_TRANSMISSION_DIRECTION_TRANSFER",
   "candidate_version": "GMLI_GLOBAL_MONEY_V2_PBOC_OFFICIAL",
   "evidence_tier": "RESEARCH_PROMOTION_CANDIDATE",
-  "built_at": "2026-12-12T23:06:10Z",
+  "built_at": "2026-12-13T22:51:39Z",
   "core_modified": false,
   "parameter_search": false,
   "lag_search": false,
@@ -30,8 +30,8 @@
     "DBC": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/DBC?range=max&interval=1mo&events=history&includeAdjustedClose=true",
       "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/DBC?range=max&interval=1mo&events=history&includeAdjustedClose=true",
-      "sha256": "345cd6215104da8dfed4b19e6aa9853ca3ba6dc380e60668c55ac62a8c2536c4",
-      "bytes": 28815,
+      "sha256": "74189065a08786e21f14e0affa41c5d5ff2ee10f13a2cd677a744da470ae5886",
+      "bytes": 28824,
       "months": 250,
       "first_month": "2006-03",
       "last_month": "2026-12"
@@ -39,7 +39,7 @@
     "GLD": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=max&interval=1mo&events=history&includeAdjustedClose=true",
       "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=max&interval=1mo&events=history&includeAdjustedClose=true",
-      "sha256": "90d9a4a09f7c9a0bdce67f48088cf976afe7e24db70d4807240fb95e4eb512ef",
+      "sha256": "65275036909fff98712d8aa305eab92018c7ae5edaf1b5dc837dab15f4632a63",
       "bytes": 30622,
       "months": 265,
       "first_month": "2004-12",
@@ -48,8 +48,8 @@
     "QQQ": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=max&interval=1mo&events=history&includeAdjustedClose=true",
       "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=max&interval=1mo&events=history&includeAdjustedClose=true",
-      "sha256": "8a393b5c9fab135b12f03d248b3d4674952e1dc196d232b512b8545c510b06a7",
-      "bytes": 37170,
+      "sha256": "26204e7132f3d50da0ed71779af67e4417654295b3dcd9f43074b01b1995d7d9",
+      "bytes": 37189,
       "months": 333,
       "first_month": "1999-04",
       "last_month": "2026-12"
@@ -57,8 +57,8 @@
     "SPY": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=max&interval=1mo&events=history&includeAdjustedClose=true",
       "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=max&interval=1mo&events=history&includeAdjustedClose=true",
-      "sha256": "5f711adfe34076be0e3ff7b2ae5ba94f91b8519158d5c60013ac74d467369f6d",
-      "bytes": 42864,
+      "sha256": "7165449ed1a3a870397187fedc10dfc6bc15b8280e03ff5d5587f5fbae5b8f85",
+      "bytes": 42857,
       "months": 407,
       "first_month": "1993-02",
       "last_month": "2026-12"
@@ -86,7 +86,7 @@
         "n": 35,
         "first_signal_month": "2023-01",
         "last_signal_month": "2025-11",
-        "pearson_r": 0.395833,
+        "pearson_r": 0.395832,
         "spearman_rho": 0.430252
       },
       "direction_transfer_pass": true,
@@ -108,7 +108,7 @@
         "n": 93,
         "first_signal_month": "2015-04",
         "last_signal_month": "2022-12",
-        "pearson_r": 0.390377,
+        "pearson_r": 0.390378,
         "spearman_rho": 0.330653
       },
       "oos": {
@@ -224,7 +224,7 @@
         "n": 96,
         "first_signal_month": "2015-01",
         "last_signal_month": "2022-12",
-        "pearson_r": 0.628345,
+        "pearson_r": 0.628344,
         "spearman_rho": 0.618584
       },
       "oos": {
