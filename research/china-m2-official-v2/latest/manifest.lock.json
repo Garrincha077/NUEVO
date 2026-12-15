@@ -3,20 +3,20 @@
   "candidate_version": "PBOC_OFFICIAL_M2_V2",
   "source_contract": "PBOC_OFFICIAL_HTML_MONEY_SUPPLY_TABLES",
   "evidence_tier": "RESEARCH_SOURCE_CANDIDATE",
-  "built_at": "2026-12-13T22:17:11Z",
+  "built_at": "2026-12-15T02:44:18Z",
   "core_modified": false,
   "legacy_exact_rerun": false,
   "start_month": "2014-01",
-  "end_month": "2026-10",
-  "months": 154,
+  "end_month": "2026-11",
+  "months": 155,
   "missing_months": [],
   "latest": {
-    "month": "2026-10",
-    "m2_100m": 3590550.61,
-    "derived_yoy_pct": 7.138645,
+    "month": "2026-11",
+    "m2_100m": 3610439.85,
+    "derived_yoy_pct": 7.138194,
     "source_type": "PBOC_OFFICIAL_MONEY_SUPPLY_HTML",
-    "source_url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/11/2026111317321971322.htm",
-    "raw_sha256": "435e52aac890a5f6068c297fe7143663bb758f74abb13060f45f47f6f7dd23b3"
+    "source_url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/12/2026121418015268427.htm",
+    "raw_sha256": "c2ea14e617b58624f0b31e243642ad80ce457d387164ef7fbf1bd1a4feae03be"
   },
   "current_report_cross_check_diff_100m": -22.76,
   "statistics_index": {
@@ -147,13 +147,13 @@
     },
     {
       "year": 2026,
-      "months": 10,
+      "months": 11,
       "first_month": "2026-01",
-      "last_month": "2026-10",
+      "last_month": "2026-11",
       "overview_url": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2026ntjsj/hbtjgl/index.html",
-      "supply_url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/11/2026111317321971322.htm",
-      "overview_sha256": "26a38da44ec26997fe12a53ff0e2beb1fc071755dd2276731f0ac12978e1c1f9",
-      "supply_sha256": "435e52aac890a5f6068c297fe7143663bb758f74abb13060f45f47f6f7dd23b3"
+      "supply_url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/12/2026121418015268427.htm",
+      "overview_sha256": "f23ec7c6ef269b79dde9b0336ca9afb4774dcb12ab65a1386ac515e11efbb684",
+      "supply_sha256": "c2ea14e617b58624f0b31e243642ad80ce457d387164ef7fbf1bd1a4feae03be"
     }
   ],
   "raw_source_files": [
@@ -270,12 +270,12 @@
     {
       "filename": "raw/2026-money-banking-overview.html",
       "bytes": 31869,
-      "sha256": "26a38da44ec26997fe12a53ff0e2beb1fc071755dd2276731f0ac12978e1c1f9"
+      "sha256": "f23ec7c6ef269b79dde9b0336ca9afb4774dcb12ab65a1386ac515e11efbb684"
     },
     {
       "filename": "raw/2026-money-supply.html",
-      "bytes": 47532,
-      "sha256": "435e52aac890a5f6068c297fe7143663bb758f74abb13060f45f47f6f7dd23b3"
+      "bytes": 47259,
+      "sha256": "c2ea14e617b58624f0b31e243642ad80ce457d387164ef7fbf1bd1a4feae03be"
     },
     {
       "filename": "raw/statistics-index.html",
