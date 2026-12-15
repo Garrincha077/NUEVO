@@ -2,7 +2,7 @@
   "status": "PASS_GLOBAL_MONEY_V2_HEADLINE",
   "candidate_version": "GMLI_GLOBAL_MONEY_V2_PBOC_OFFICIAL",
   "evidence_tier": "RESEARCH_PROMOTION_CANDIDATE",
-  "built_at": "2026-12-13T22:51:39Z",
+  "built_at": "2026-12-15T03:38:10Z",
   "core_modified": false,
   "legacy_exact_rerun": false,
   "methodology": {
@@ -304,8 +304,8 @@
     },
     {
       "filename": "raw/cn-pboc-v2.csv",
-      "bytes": 33007,
-      "sha256": "3a84fb22640f23c0d37a37a76426218387b15778539dc510dd0bb90850333b00",
+      "bytes": 33214,
+      "sha256": "425725be26893c5ee2df51be74c233f9f4b47bfbc77dcb073385fc40dd28dec2",
       "source_url": "research/china-m2-official-v2/latest/china_m2_100m.csv"
     },
     {
@@ -317,7 +317,7 @@
     {
       "filename": "raw/jp-boj-m2.json",
       "bytes": 2942,
-      "sha256": "ccddaf411f8b779972d23e66c95e73e8f0763af29373db4045a3d4f97ee7621b",
+      "sha256": "b801ad3a802bccd11a14ab905af76c41d662b961b82c79decbc5ff4e11188370",
       "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=MD02&startDate=201401&code=MAM1NAM2M2MO"
     },
     {
