@@ -20,6 +20,7 @@ The historical v1.8b exact-rerun blocker remains a separate fact.
 import argparse
 import csv
 import hashlib
+import http.client
 import io
 import json
 import math
@@ -27,6 +28,8 @@ import pathlib
 import re
 import statistics
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -59,13 +62,35 @@ def sha256(raw):
     return hashlib.sha256(raw).hexdigest()
 
 
+RETRYABLE_SOURCE_STATUS = {408, 429, 500, 502, 503, 504}
+SOURCE_RETRY_DELAYS = (1, 3)
+
+
 def fetch(url, accept='*/*', timeout=45):
     req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': accept})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        raw = r.read()
-        if len(raw) < 50:
-            raise ValueError(f'Implausibly small response: {len(raw)} bytes from {url}')
-        return raw, {'url': url, 'final_url': r.geturl(), 'bytes': len(raw), 'sha256': sha256(raw), 'content_type': r.headers.get('Content-Type')}
+    source = urllib.parse.urlsplit(url)
+    label = source.netloc + source.path
+    for attempt in range(len(SOURCE_RETRY_DELAYS) + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                raw = r.read()
+                if len(raw) < 50:
+                    raise ValueError(f'Implausibly small response: {len(raw)} bytes from {label}')
+                return raw, {'url': url, 'final_url': r.geturl(), 'bytes': len(raw), 'sha256': sha256(raw), 'content_type': r.headers.get('Content-Type')}
+        except urllib.error.HTTPError as error:
+            if error.code not in RETRYABLE_SOURCE_STATUS:
+                raise RuntimeError(f'Official Money source {label}: HTTP {error.code}') from error
+            reason = f'HTTP {error.code}'
+        except (TimeoutError, ConnectionResetError, http.client.IncompleteRead) as error:
+            reason = type(error).__name__
+        except urllib.error.URLError as error:
+            if not isinstance(error.reason, (TimeoutError, ConnectionResetError)):
+                raise RuntimeError(f'Official Money source {label}: {type(error.reason).__name__}') from error
+            reason = type(error.reason).__name__
+        if attempt == len(SOURCE_RETRY_DELAYS):
+            raise RuntimeError(f'Official Money source {label}: {reason} after {attempt + 1} attempts')
+        print(f'Official Money source {label}: {reason}; retrying', file=sys.stderr)
+        time.sleep(SOURCE_RETRY_DELAYS[attempt])
 
 
 def decode(raw):
