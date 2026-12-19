@@ -1,0 +1,44 @@
+{
+  "schema_version": "gmli-liquidity-context-v1",
+  "version": "GMLI_LIQUIDITY_CONTEXT_V1",
+  "generated_at": "2026-12-19T12:21:31.165Z",
+  "evidence_tier": "RESEARCH_DIAGNOSTIC",
+  "scoring_effect": "NONE",
+  "automatic_weight_change": 0,
+  "methodology_effect": "NONE",
+  "purpose": "Informational context for bank balance-sheet expansion and U.S. Treasury maturity composition. It cannot override Money Core, Funding, Fiscal, Market Confirmation or the frozen 10-point conviction rubric.",
+  "bank_balance_sheet_impulse": {
+    "status": "UNAVAILABLE",
+    "label": "Bank balance-sheet impulse",
+    "source": "Federal Reserve H.8 via FRED",
+    "series_id": "TLAACBW027SBOG",
+    "error": "HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=TLAACBW027SBOG",
+    "interpretation": "Informational diagnostic only; source failure never changes GMLI scoring."
+  },
+  "treasury_duration_mix": {
+    "status": "AVAILABLE",
+    "label": "Treasury duration mix proxy",
+    "source": "U.S. Treasury Fiscal Data — Monthly Statement of the Public Debt, Table 1",
+    "latest_date": "2026-11-30",
+    "comparison_date": "2026-07-31",
+    "basis": "Debt held by the public; standard marketable classes only",
+    "latest": {
+      "date": "2026-11-30",
+      "bills_mil": 7608236,
+      "notes_mil": 16416707,
+      "bonds_mil": 5579598,
+      "tips_mil": 2189952,
+      "frns_mil": 682718,
+      "proxy_marketable_mil": 32477211,
+      "bills_share_pct": 23.43,
+      "frns_share_pct": 2.1,
+      "short_or_floating_share_pct": 25.53,
+      "fixed_duration_share_pct": 74.47
+    },
+    "short_or_floating_share_change_3m_pp": 1.22,
+    "direction": "MORE_SHORT_OR_FLOATING",
+    "interpretation": "Short/floating proxy = Bills + FRNs; fixed-duration proxy = Notes + Bonds + TIPS. This is a face-value composition proxy, not DV01, weighted-average maturity or an issuance-flow model. No GMLI score impact.",
+    "coverage_note": "Federal Financing Bank securities are excluded from this proxy."
+  },
+  "guardrail": "Display-only research diagnostic. Any future scoring use requires a separately frozen, versioned candidate and promotion gate."
+}
