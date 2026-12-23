@@ -2,7 +2,7 @@
   "status": "PASS_GLOBAL_MONEY_V2_HEADLINE",
   "candidate_version": "GMLI_GLOBAL_MONEY_V2_PBOC_OFFICIAL",
   "evidence_tier": "RESEARCH_PROMOTION_CANDIDATE",
-  "built_at": "2026-12-18T13:53:20Z",
+  "built_at": "2026-12-23T14:54:16Z",
   "core_modified": false,
   "legacy_exact_rerun": false,
   "methodology": {
@@ -23,8 +23,8 @@
   },
   "history": {
     "start_month": "2015-01",
-    "end_month": "2026-09",
-    "full_coverage_months": 141
+    "end_month": "2026-10",
+    "full_coverage_months": 142
   },
   "may_2026_bridge_regression": {
     "status": "PASS",
@@ -32,17 +32,17 @@
     "checks": [
       {
         "label": "weight_US_pct",
-        "actual": 21.453638,
+        "actual": 21.453652,
         "expected": 20.99,
-        "delta": 0.463638,
+        "delta": 0.463652,
         "tolerance": 1.5,
         "pass": true
       },
       {
         "label": "local_US_yoy_pct",
-        "actual": 5.373977,
+        "actual": 5.373519,
         "expected": 5.58,
-        "delta": -0.206023,
+        "delta": -0.206481,
         "tolerance": 0.65,
         "pass": true
       },
@@ -56,9 +56,9 @@
       },
       {
         "label": "weight_CN_pct",
-        "actual": 44.408494,
+        "actual": 44.408522,
         "expected": 43.4,
-        "delta": 1.008494,
+        "delta": 1.008522,
         "tolerance": 1.5,
         "pass": true
       },
@@ -80,9 +80,9 @@
       },
       {
         "label": "weight_EA_pct",
-        "actual": 17.440313,
+        "actual": 17.440324,
         "expected": 18.32,
-        "delta": -0.879687,
+        "delta": -0.879676,
         "tolerance": 1.5,
         "pass": true
       },
@@ -104,9 +104,9 @@
       },
       {
         "label": "weight_JP_pct",
-        "actual": 8.603242,
+        "actual": 8.603247,
         "expected": 8.41,
-        "delta": 0.193242,
+        "delta": 0.193247,
         "tolerance": 1.5,
         "pass": true
       },
@@ -128,9 +128,9 @@
       },
       {
         "label": "weight_GB_pct",
-        "actual": 4.134034,
+        "actual": 4.134036,
         "expected": 4.04,
-        "delta": 0.094034,
+        "delta": 0.094036,
         "tolerance": 1.5,
         "pass": true
       },
@@ -152,9 +152,9 @@
       },
       {
         "label": "weight_CA_pct",
-        "actual": 1.925372,
+        "actual": 1.925374,
         "expected": 2.66,
-        "delta": -0.734628,
+        "delta": -0.734626,
         "tolerance": 1.5,
         "pass": true
       },
@@ -176,9 +176,9 @@
       },
       {
         "label": "weight_AU_pct",
-        "actual": 2.034907,
+        "actual": 2.034845,
         "expected": 2.18,
-        "delta": -0.145093,
+        "delta": -0.145155,
         "tolerance": 1.5,
         "pass": true
       },
@@ -200,96 +200,96 @@
       },
       {
         "label": "gbm_usd_yoy_pct",
-        "actual": 9.298908,
+        "actual": 9.298802,
         "expected": 9.3258,
-        "delta": -0.026892,
+        "delta": -0.026998,
         "tolerance": 1.0,
         "pass": true
       },
       {
         "label": "gbm_fxn_yoy_pct",
-        "actual": 6.109666,
+        "actual": 6.109567,
         "expected": 6.1275,
-        "delta": -0.017834,
+        "delta": -0.017933,
         "tolerance": 0.7,
         "pass": true
       }
     ]
   },
   "latest_eligible": {
-    "month": "2026-09",
-    "available_date": "2026-10-31",
-    "gbm_usd_yoy_pct": 7.842664,
-    "gbm_fxn_yoy_pct": 5.561987,
-    "fx_effect_pp": 2.280677,
-    "usd_z": 0.282907,
-    "usd_score": 54.7151,
-    "fxn_z": -0.459012,
-    "fxn_score": 42.3498,
+    "month": "2026-10",
+    "available_date": "2026-11-30",
+    "gbm_usd_yoy_pct": 7.72168,
+    "gbm_fxn_yoy_pct": 5.509156,
+    "fx_effect_pp": 2.212523,
+    "usd_z": 0.258322,
+    "usd_score": 54.3054,
+    "fxn_z": -0.471787,
+    "fxn_score": 42.1369,
     "weights_pct": {
-      "US": 21.1253,
-      "CN": 44.9039,
-      "EA": 17.6891,
-      "JP": 8.1974,
-      "GB": 4.1125,
-      "CA": 1.8884,
-      "AU": 2.0835
+      "US": 21.2408,
+      "CN": 44.9885,
+      "EA": 17.7002,
+      "JP": 8.0212,
+      "GB": 4.0707,
+      "CA": 1.8927,
+      "AU": 2.0858
     },
     "local_yoy_pct": {
-      "US": 5.7117,
-      "CN": 7.2312,
-      "EA": 3.3189,
-      "JP": 1.8935,
-      "GB": 3.6524,
-      "CA": 4.5851,
-      "AU": 6.2
+      "US": 5.8903,
+      "CN": 7.1386,
+      "EA": 3.1332,
+      "JP": 1.6541,
+      "GB": 3.9626,
+      "CA": 4.0626,
+      "AU": 5.8
     },
     "fx_yoy_pct": {
       "US": 0.0,
-      "CN": 6.1878,
-      "EA": -1.9934,
-      "JP": -5.4688,
-      "GB": -0.7404,
-      "CA": -0.9877,
-      "AU": 7.8357
+      "CN": 6.5167,
+      "EA": -3.8055,
+      "JP": -4.1907,
+      "GB": -0.4791,
+      "CA": -1.04,
+      "AU": 6.7359
     }
   },
   "latest_source_preview": {
-    "month": "2026-09",
-    "available_date": "2026-10-31",
-    "gbm_usd_yoy_pct": 7.842664,
-    "gbm_fxn_yoy_pct": 5.561987,
-    "fx_effect_pp": 2.280677,
-    "usd_z": 0.282907,
-    "usd_score": 54.7151,
-    "fxn_z": -0.459012,
-    "fxn_score": 42.3498,
+    "month": "2026-10",
+    "available_date": "2026-11-30",
+    "gbm_usd_yoy_pct": 7.72168,
+    "gbm_fxn_yoy_pct": 5.509156,
+    "fx_effect_pp": 2.212523,
+    "usd_z": 0.258322,
+    "usd_score": 54.3054,
+    "fxn_z": -0.471787,
+    "fxn_score": 42.1369,
     "weights_pct": {
-      "US": 21.1253,
-      "CN": 44.9039,
-      "EA": 17.6891,
-      "JP": 8.1974,
-      "GB": 4.1125,
-      "CA": 1.8884,
-      "AU": 2.0835
+      "US": 21.2408,
+      "CN": 44.9885,
+      "EA": 17.7002,
+      "JP": 8.0212,
+      "GB": 4.0707,
+      "CA": 1.8927,
+      "AU": 2.0858
     },
     "local_yoy_pct": {
-      "US": 5.7117,
-      "CN": 7.2312,
-      "EA": 3.3189,
-      "JP": 1.8935,
-      "GB": 3.6524,
-      "CA": 4.5851,
-      "AU": 6.2
+      "US": 5.8903,
+      "CN": 7.1386,
+      "EA": 3.1332,
+      "JP": 1.6541,
+      "GB": 3.9626,
+      "CA": 4.0626,
+      "AU": 5.8
     },
     "fx_yoy_pct": {
       "US": 0.0,
-      "CN": 6.1878,
-      "EA": -1.9934,
-      "JP": -5.4688,
-      "GB": -0.7404,
-      "CA": -0.9877,
-      "AU": 7.8357
+      "CN": 6.5167,
+      "EA": -3.8055,
+      "JP": -4.1907,
+      "GB": -0.4791,
+      "CA": -1.04,
+      "AU": 6.7359
     }
   },
   "promotion_allowed": false,
@@ -298,8 +298,8 @@
   "raw_sources": [
     {
       "filename": "raw/us-m2sl.csv",
-      "bytes": 2948,
-      "sha256": "07f0aa1bcecc2cb22fb052cf3d55c6b3b9b2a4dfc9b5aec9e4316f4758c1fa97",
+      "bytes": 2967,
+      "sha256": "b740eab8f061770110bfc095a9164e95c30647f761e3585ab3e02b9c1bbfeebd",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL&cosd=2014-01-01"
     },
     {
@@ -317,7 +317,7 @@
     {
       "filename": "raw/jp-boj-m2.json",
       "bytes": 2942,
-      "sha256": "b999e9b4cdc4cd93356b54092845169a1703e3ced8d8d1d2c72f05ebc8a37bf9",
+      "sha256": "a57fceccd7b9f8303d4d0cf31f79ca0e602aa44f4e1fe4f6bfdcb9bf7a24619d",
       "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=MD02&startDate=201401&code=MAM1NAM2M2MO"
     },
     {
@@ -328,56 +328,56 @@
     },
     {
       "filename": "raw/ca-boc-m2.csv",
-      "bytes": 3913,
-      "sha256": "708df39aa5c5a36a043918354e5e8d9edb9ca9c69b3ced4b69c4547660b258db",
+      "bytes": 3937,
+      "sha256": "6309973d96e79c9cd892094b767a679137d50e6d10e7fa7423058d9d0b89d4cd",
       "source_url": "https://www.bankofcanada.ca/valet/observations/V41552796/csv?start_date=2014-01-01"
     },
     {
       "filename": "raw/au-rba-d3.csv",
-      "bytes": 60894,
-      "sha256": "d87de096be414ea3146fabd5056fe7979de085e5fba4c3bbf90095be6092b697",
+      "bytes": 60995,
+      "sha256": "a4cccf4bb5eeb58abd319e108feced5420c7b63a657c057b13f742df42f4755f",
       "source_url": "https://www.rba.gov.au/statistics/tables/csv/d3-data.csv"
     },
     {
       "filename": "raw/au-rba-d1.csv",
-      "bytes": 59538,
-      "sha256": "cc08f2b2de1b2d4dae47e63bbcbc60afc6fafadd10d47b13a0c7ffadf09bcc8d",
+      "bytes": 59635,
+      "sha256": "a2eddcecba55383de64502d6aebe33ddf49e901ded1abb8ca1b4220b113d1b01",
       "source_url": "https://www.rba.gov.au/statistics/tables/csv/d1-data.csv"
     },
     {
       "filename": "raw/fx-1.csv",
       "bytes": 2814,
-      "sha256": "135f754fc337e200eda4e1ef454c5700cd38930cc19b0bb1e237cc10014543f9",
+      "sha256": "658ba38ef354c2727703a15580994ca865ddc0c96f74bfbd511ff2a368a67da5",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=EXCHUS&cosd=2014-01-01"
     },
     {
       "filename": "raw/fx-2.csv",
       "bytes": 2814,
-      "sha256": "41d7929442fbd88e846cf48f07449cd913c66454f2ba95fb8041b6be639f7156",
+      "sha256": "c3f74f4040311d84692d45888da88270feb637ecceffe59fa852aa79b85a1254",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=EXUSEU&cosd=2014-01-01"
     },
     {
       "filename": "raw/fx-3.csv",
       "bytes": 3124,
-      "sha256": "707547dfa8f6f47cb5e073f278bb8b71de4c6cb5f19d1010464f7f4be2b65b5f",
+      "sha256": "33aed1493cf4074564bf2ac8c7168622896a2a4d03848aae2683da2c41cf963e",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=EXJPUS&cosd=2014-01-01"
     },
     {
       "filename": "raw/fx-4.csv",
       "bytes": 2814,
-      "sha256": "19c4928812dd74bbe7e49dda1ac4caba414a5390598d9cd06b32c96b616981af",
+      "sha256": "d9c68d0a44fac8d9649fc39e868ceae38b942647b80a96eb9289063ab4ced808",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=EXUSUK&cosd=2014-01-01"
     },
     {
       "filename": "raw/fx-5.csv",
       "bytes": 2814,
-      "sha256": "5849235f408ce24e97b3e3939c68c359d7359a01ca2232d48ffe7c6c9950ae5d",
+      "sha256": "c2fcce22b5776a9342706a8552a43b58e0e4c72911a85c3ce58f54d0061baac4",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=EXCAUS&cosd=2014-01-01"
     },
     {
       "filename": "raw/fx-6.csv",
       "bytes": 2814,
-      "sha256": "9dcee9d5da5006de50068a0526046ed882f3be1b08cd7497d1ff3ca6253ac3f2",
+      "sha256": "f0e72a88e313ba9b09b42c52a14b093cfc1f5b1d7ab0594ad4027f0fba78e1de",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=EXUSAL&cosd=2014-01-01"
     }
   ]
