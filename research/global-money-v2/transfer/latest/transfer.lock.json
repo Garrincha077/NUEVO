@@ -2,7 +2,7 @@
   "status": "PASS_FIXED_TRANSMISSION_DIRECTION_TRANSFER",
   "candidate_version": "GMLI_GLOBAL_MONEY_V2_PBOC_OFFICIAL",
   "evidence_tier": "RESEARCH_PROMOTION_CANDIDATE",
-  "built_at": "2026-12-24T14:51:54Z",
+  "built_at": "2026-12-25T14:47:33Z",
   "core_modified": false,
   "parameter_search": false,
   "lag_search": false,
@@ -30,8 +30,8 @@
     "DBC": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/DBC?range=max&interval=1mo&events=history&includeAdjustedClose=true",
       "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/DBC?range=max&interval=1mo&events=history&includeAdjustedClose=true",
-      "sha256": "b33b5f59db377c5fcf9b76ae2e53fd7c1d753d0502fcec279eb246820f8db910",
-      "bytes": 28828,
+      "sha256": "abd22ffc1ca5d3000ed2fa6971aeb320af5b9756f56bd58c97cdf20082aa1701",
+      "bytes": 28825,
       "months": 250,
       "first_month": "2006-03",
       "last_month": "2026-12"
@@ -39,8 +39,8 @@
     "GLD": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=max&interval=1mo&events=history&includeAdjustedClose=true",
       "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=max&interval=1mo&events=history&includeAdjustedClose=true",
-      "sha256": "9bb816f84088602ad2eef1de282805da8f12d9f547137f0bf62611e0bf85a3d3",
-      "bytes": 30615,
+      "sha256": "b10bbdc61695e45e1c956db7f7f7c333c40ffdd174ed590327f46a3106a5d202",
+      "bytes": 30617,
       "months": 265,
       "first_month": "2004-12",
       "last_month": "2026-12"
@@ -48,8 +48,8 @@
     "QQQ": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=max&interval=1mo&events=history&includeAdjustedClose=true",
       "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=max&interval=1mo&events=history&includeAdjustedClose=true",
-      "sha256": "2b26c8fa4c4233939962995e891e3492f2efbf18142cecfc7d1d960f1d65019e",
-      "bytes": 37171,
+      "sha256": "a86e98ce21db9309ba1f83daaea971c6f2d8133e50d04066f143000a8bc0476a",
+      "bytes": 37192,
       "months": 333,
       "first_month": "1999-04",
       "last_month": "2026-12"
@@ -57,8 +57,8 @@
     "SPY": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=max&interval=1mo&events=history&includeAdjustedClose=true",
       "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=max&interval=1mo&events=history&includeAdjustedClose=true",
-      "sha256": "e8f2953db7fef2ec49a123746f10bc6b58eac9a89ce9643e61b1469deaa93c28",
-      "bytes": 42832,
+      "sha256": "6d07a056bb764edae091452ee9009aa5d948514cc9015fe1b2123c1881f7b818",
+      "bytes": 42837,
       "months": 407,
       "first_month": "1993-02",
       "last_month": "2026-12"
@@ -86,7 +86,7 @@
         "n": 35,
         "first_signal_month": "2023-01",
         "last_signal_month": "2025-11",
-        "pearson_r": 0.413939,
+        "pearson_r": 0.414546,
         "spearman_rho": 0.437535
       },
       "direction_transfer_pass": true,
@@ -115,7 +115,7 @@
         "n": 35,
         "first_signal_month": "2023-01",
         "last_signal_month": "2025-11",
-        "pearson_r": 0.591064,
+        "pearson_r": 0.590576,
         "spearman_rho": 0.603361
       },
       "direction_transfer_pass": true,
@@ -144,7 +144,7 @@
         "n": 35,
         "first_signal_month": "2023-01",
         "last_signal_month": "2025-11",
-        "pearson_r": 0.381172,
+        "pearson_r": 0.381023,
         "spearman_rho": 0.462465
       },
       "direction_transfer_pass": true,
@@ -173,7 +173,7 @@
         "n": 41,
         "first_signal_month": "2023-01",
         "last_signal_month": "2026-05",
-        "pearson_r": 0.544441,
+        "pearson_r": 0.543999,
         "spearman_rho": 0.536585
       },
       "direction_transfer_pass": true,
@@ -202,7 +202,7 @@
         "n": 35,
         "first_signal_month": "2023-01",
         "last_signal_month": "2025-11",
-        "pearson_r": 0.691883,
+        "pearson_r": 0.691651,
         "spearman_rho": 0.663025
       },
       "direction_transfer_pass": true,
@@ -231,7 +231,7 @@
         "n": 41,
         "first_signal_month": "2023-01",
         "last_signal_month": "2026-05",
-        "pearson_r": 0.629908,
+        "pearson_r": 0.629439,
         "spearman_rho": 0.633449
       },
       "direction_transfer_pass": true,
