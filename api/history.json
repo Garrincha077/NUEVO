@@ -1,0 +1,1293 @@
+{
+  "schema_version": "gmli-money-history-v1.0",
+  "engine_version": "GMLI_GLOBAL_MONEY_V2_PBOC_OFFICIAL",
+  "evidence_tier": "CORE_HISTORY",
+  "frequency": "monthly",
+  "source_of_truth": "research/global-money-v2/latest/global_money_v2.csv",
+  "source_note": "Same promoted official-source Global Money V2 pipeline used by the active Money Core; no separate database is required.",
+  "score_note": "Score is a normalized historical position, not a percentage return or forecast. Bands: 0-25 strong risk-off, 25-40 risk-off, 40-60 neutral, 60-75 risk-on, 75-100 strong risk-on.",
+  "yoy_note": "YoY is annual global broad-money growth. USD-translated includes currency translation; FX-neutral isolates underlying local-currency money growth as defined by the frozen V2 methodology.",
+  "start_month": "2015-01",
+  "latest_month": "2026-10",
+  "latest_available_date": "2026-11-30",
+  "rows": [
+    {
+      "month": "2015-01",
+      "available_date": "2015-02-28",
+      "usd_yoy_pct": -0.923758382527462,
+      "fx_neutral_yoy_pct": 6.247663142645966,
+      "fx_effect_pp": -7.171421525173429,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2015-02",
+      "available_date": "2015-03-31",
+      "usd_yoy_pct": -1.2786344353494834,
+      "fx_neutral_yoy_pct": 6.847768007452718,
+      "fx_effect_pp": -8.1264024428022,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2015-03",
+      "available_date": "2015-04-30",
+      "usd_yoy_pct": -2.32968239584433,
+      "fx_neutral_yoy_pct": 6.726151887470842,
+      "fx_effect_pp": -9.055834283315171,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2015-04",
+      "available_date": "2015-05-31",
+      "usd_yoy_pct": -2.0905513498174475,
+      "fx_neutral_yoy_pct": 6.389454217217559,
+      "fx_effect_pp": -8.480005567035008,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2015-05",
+      "available_date": "2015-06-30",
+      "usd_yoy_pct": -1.1115867764976297,
+      "fx_neutral_yoy_pct": 6.619926954282755,
+      "fx_effect_pp": -7.731513730780384,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2015-06",
+      "available_date": "2015-07-31",
+      "usd_yoy_pct": -0.9037834815762483,
+      "fx_neutral_yoy_pct": 6.883059805322156,
+      "fx_effect_pp": -7.786843286898404,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2015-07",
+      "available_date": "2015-08-31",
+      "usd_yoy_pct": -1.03717942837859,
+      "fx_neutral_yoy_pct": 7.510939818028153,
+      "fx_effect_pp": -8.548119246406744,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2015-08",
+      "available_date": "2015-09-30",
+      "usd_yoy_pct": -1.1764873268763367,
+      "fx_neutral_yoy_pct": 7.49682559169642,
+      "fx_effect_pp": -8.673312918572757,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2015-09",
+      "available_date": "2015-10-31",
+      "usd_yoy_pct": 0.26678563953317236,
+      "fx_neutral_yoy_pct": 7.41135034928856,
+      "fx_effect_pp": -7.144564709755388,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2015-10",
+      "available_date": "2015-11-30",
+      "usd_yoy_pct": 1.187594917371055,
+      "fx_neutral_yoy_pct": 7.6343762415389005,
+      "fx_effect_pp": -6.446781324167846,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2015-11",
+      "available_date": "2015-12-31",
+      "usd_yoy_pct": 1.5266906524961996,
+      "fx_neutral_yoy_pct": 7.827553452898443,
+      "fx_effect_pp": -6.300862800402244,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2015-12",
+      "available_date": "2016-01-31",
+      "usd_yoy_pct": 2.3030015272716042,
+      "fx_neutral_yoy_pct": 7.651732413922947,
+      "fx_effect_pp": -5.348730886651342,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2016-01",
+      "available_date": "2016-02-29",
+      "usd_yoy_pct": 3.6179858695413523,
+      "fx_neutral_yoy_pct": 8.114116031835445,
+      "fx_effect_pp": -4.496130162294094,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2016-02",
+      "available_date": "2016-03-31",
+      "usd_yoy_pct": 5.26842730041712,
+      "fx_neutral_yoy_pct": 7.893006202611995,
+      "fx_effect_pp": -2.6245789021948758,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2016-03",
+      "available_date": "2016-04-30",
+      "usd_yoy_pct": 7.3762964420220065,
+      "fx_neutral_yoy_pct": 8.008445377199813,
+      "fx_effect_pp": -0.6321489351778062,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2016-04",
+      "available_date": "2016-05-31",
+      "usd_yoy_pct": 7.979913987284515,
+      "fx_neutral_yoy_pct": 7.854641406518476,
+      "fx_effect_pp": 0.12527258076603953,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2016-05",
+      "available_date": "2016-06-30",
+      "usd_yoy_pct": 6.632609726192113,
+      "fx_neutral_yoy_pct": 7.574118755497249,
+      "fx_effect_pp": -0.941509029305136,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2016-06",
+      "available_date": "2016-07-31",
+      "usd_yoy_pct": 6.8738882028454995,
+      "fx_neutral_yoy_pct": 7.702732667802231,
+      "fx_effect_pp": -0.8288444649567319,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2016-07",
+      "available_date": "2016-08-31",
+      "usd_yoy_pct": 5.875096848449929,
+      "fx_neutral_yoy_pct": 7.17679950876515,
+      "fx_effect_pp": -1.3017026603152209,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2016-08",
+      "available_date": "2016-09-30",
+      "usd_yoy_pct": 7.927189442189225,
+      "fx_neutral_yoy_pct": 7.688039313264919,
+      "fx_effect_pp": 0.23915012892430632,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2016-09",
+      "available_date": "2016-10-31",
+      "usd_yoy_pct": 7.713087330584374,
+      "fx_neutral_yoy_pct": 7.804800124443547,
+      "fx_effect_pp": -0.0917127938591733,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2016-10",
+      "available_date": "2016-11-30",
+      "usd_yoy_pct": 6.196655186630922,
+      "fx_neutral_yoy_pct": 7.860361554092827,
+      "fx_effect_pp": -1.6637063674619048,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2016-11",
+      "available_date": "2016-12-31",
+      "usd_yoy_pct": 5.855078511602114,
+      "fx_neutral_yoy_pct": 7.8438581268697485,
+      "fx_effect_pp": -1.9887796152676342,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2016-12",
+      "available_date": "2017-01-31",
+      "usd_yoy_pct": 4.062610080558288,
+      "fx_neutral_yoy_pct": 7.726186863438189,
+      "fx_effect_pp": -3.6635767828799004,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2017-01",
+      "available_date": "2017-02-28",
+      "usd_yoy_pct": 5.453279170206089,
+      "fx_neutral_yoy_pct": 7.847569485566788,
+      "fx_effect_pp": -2.3942903153606983,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2017-02",
+      "available_date": "2017-03-31",
+      "usd_yoy_pct": 4.758954970309806,
+      "fx_neutral_yoy_pct": 7.667302320681727,
+      "fx_effect_pp": -2.908347350371921,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2017-03",
+      "available_date": "2017-04-30",
+      "usd_yoy_pct": 3.843297754380493,
+      "fx_neutral_yoy_pct": 7.687355502235761,
+      "fx_effect_pp": -3.8440577478552678,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2017-04",
+      "available_date": "2017-05-31",
+      "usd_yoy_pct": 3.178324210656631,
+      "fx_neutral_yoy_pct": 7.583872922743458,
+      "fx_effect_pp": -4.405548712086826,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2017-05",
+      "available_date": "2017-06-30",
+      "usd_yoy_pct": 3.4876797635961507,
+      "fx_neutral_yoy_pct": 7.15405748241897,
+      "fx_effect_pp": -3.6663777188228197,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2017-06",
+      "available_date": "2017-07-31",
+      "usd_yoy_pct": 4.467421042846325,
+      "fx_neutral_yoy_pct": 7.0306672954471745,
+      "fx_effect_pp": -2.56324625260085,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2017-07",
+      "available_date": "2017-08-31",
+      "usd_yoy_pct": 6.062152629208926,
+      "fx_neutral_yoy_pct": 6.775923059260941,
+      "fx_effect_pp": -0.7137704300520147,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2017-08",
+      "available_date": "2017-09-30",
+      "usd_yoy_pct": 6.511124834004938,
+      "fx_neutral_yoy_pct": 6.66816831608834,
+      "fx_effect_pp": -0.15704348208340235,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2017-09",
+      "available_date": "2017-10-31",
+      "usd_yoy_pct": 7.700950658847441,
+      "fx_neutral_yoy_pct": 6.766439430985988,
+      "fx_effect_pp": 0.9345112278614529,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2017-10",
+      "available_date": "2017-11-30",
+      "usd_yoy_pct": 7.874650977291625,
+      "fx_neutral_yoy_pct": 6.633490565672883,
+      "fx_effect_pp": 1.2411604116187425,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2017-11",
+      "available_date": "2017-12-31",
+      "usd_yoy_pct": 9.533857562082147,
+      "fx_neutral_yoy_pct": 6.602764261339396,
+      "fx_effect_pp": 2.9310933007427513,
+      "usd_score": null,
+      "fx_neutral_score": null
+    },
+    {
+      "month": "2017-12",
+      "available_date": "2018-01-31",
+      "usd_yoy_pct": 11.639787768958184,
+      "fx_neutral_yoy_pct": 6.309924304833193,
+      "fx_effect_pp": 5.329863464124991,
+      "usd_score": 84.83851779990468,
+      "fx_neutral_score": 19.24917560091501
+    },
+    {
+      "month": "2018-01",
+      "available_date": "2018-02-28",
+      "usd_yoy_pct": 13.23577786090217,
+      "fx_neutral_yoy_pct": 6.052068227516533,
+      "fx_effect_pp": 7.183709633385637,
+      "usd_score": 88.37117955837886,
+      "fx_neutral_score": 14.364020152780206
+    },
+    {
+      "month": "2018-02",
+      "available_date": "2018-03-31",
+      "usd_yoy_pct": 13.893589845787382,
+      "fx_neutral_yoy_pct": 5.911874588265103,
+      "fx_effect_pp": 7.9817152575222785,
+      "usd_score": 87.71979506481219,
+      "fx_neutral_score": 13.449148969101508
+    },
+    {
+      "month": "2018-03",
+      "available_date": "2018-04-30",
+      "usd_yoy_pct": 13.784691669999464,
+      "fx_neutral_yoy_pct": 5.470331201477726,
+      "fx_effect_pp": 8.314360468521738,
+      "usd_score": 84.64539047764671,
+      "fx_neutral_score": 6.468617005944793
+    },
+    {
+      "month": "2018-04",
+      "available_date": "2018-05-31",
+      "usd_yoy_pct": 12.98181504355054,
+      "fx_neutral_yoy_pct": 5.380304440340513,
+      "fx_effect_pp": 7.601510603210027,
+      "usd_score": 79.8594570523493,
+      "fx_neutral_score": 8.52069350521019
+    },
+    {
+      "month": "2018-05",
+      "available_date": "2018-06-30",
+      "usd_yoy_pct": 10.75654286336164,
+      "fx_neutral_yoy_pct": 5.464541384793511,
+      "fx_effect_pp": 5.292001478568128,
+      "usd_score": 70.89330951829459,
+      "fx_neutral_score": 13.40577698362123
+    },
+    {
+      "month": "2018-06",
+      "available_date": "2018-07-31",
+      "usd_yoy_pct": 8.61829443746368,
+      "fx_neutral_yoy_pct": 5.401523884903888,
+      "fx_effect_pp": 3.216770552559792,
+      "usd_score": 62.751898072669896,
+      "fx_neutral_score": 14.586392297000359
+    },
+    {
+      "month": "2018-07",
+      "available_date": "2018-08-31",
+      "usd_yoy_pct": 6.092866022456386,
+      "fx_neutral_yoy_pct": 5.524800891904158,
+      "fx_effect_pp": 0.5680651305522284,
+      "usd_score": 53.34227998394842,
+      "fx_neutral_score": 18.95556080806762
+    },
+    {
+      "month": "2018-08",
+      "available_date": "2018-09-30",
+      "usd_yoy_pct": 3.3509441436035483,
+      "fx_neutral_yoy_pct": 5.289730725536025,
+      "fx_effect_pp": -1.9387865819324763,
+      "usd_score": 43.14815039064266,
+      "fx_neutral_score": 16.260284571438866
+    },
+    {
+      "month": "2018-09",
+      "available_date": "2018-10-31",
+      "usd_yoy_pct": 2.535637860431507,
+      "fx_neutral_yoy_pct": 5.274953837941924,
+      "fx_effect_pp": -2.739315977510417,
+      "usd_score": 40.209728846574514,
+      "fx_neutral_score": 17.806361324595585
+    },
+    {
+      "month": "2018-10",
+      "available_date": "2018-11-30",
+      "usd_yoy_pct": 2.5973667012291615,
+      "fx_neutral_yoy_pct": 5.10826813306314,
+      "fx_effect_pp": -2.5109014318339784,
+      "usd_score": 40.583256257453286,
+      "fx_neutral_score": 16.598192343780106
+    },
+    {
+      "month": "2018-11",
+      "available_date": "2018-12-31",
+      "usd_yoy_pct": 2.1439886313568293,
+      "fx_neutral_yoy_pct": 5.024050983545227,
+      "fx_effect_pp": -2.880062352188398,
+      "usd_score": 39.012169972537976,
+      "fx_neutral_score": 16.928569942390524
+    },
+    {
+      "month": "2018-12",
+      "available_date": "2019-01-31",
+      "usd_yoy_pct": 2.3127395470363026,
+      "fx_neutral_yoy_pct": 5.2572444288853895,
+      "fx_effect_pp": -2.944504881849087,
+      "usd_score": 39.81368033550726,
+      "fx_neutral_score": 22.253934279139806
+    },
+    {
+      "month": "2019-01",
+      "available_date": "2019-02-28",
+      "usd_yoy_pct": 1.3552947147408556,
+      "fx_neutral_yoy_pct": 5.362409108434505,
+      "fx_effect_pp": -4.00711439369365,
+      "usd_score": 36.326528772516184,
+      "fx_neutral_score": 24.97122865281722
+    },
+    {
+      "month": "2019-02",
+      "available_date": "2019-03-31",
+      "usd_yoy_pct": 0.16000670202565298,
+      "fx_neutral_yoy_pct": 5.346668595960624,
+      "fx_effect_pp": -5.186661893934971,
+      "usd_score": 32.05917853250426,
+      "fx_neutral_score": 25.511535304955316
+    },
+    {
+      "month": "2019-03",
+      "available_date": "2019-04-30",
+      "usd_yoy_pct": 0.3543838766899383,
+      "fx_neutral_yoy_pct": 5.726916463236826,
+      "fx_effect_pp": -5.372532586546887,
+      "usd_score": 33.160690774800585,
+      "fx_neutral_score": 32.377627166955364
+    },
+    {
+      "month": "2019-04",
+      "available_date": "2019-05-31",
+      "usd_yoy_pct": 0.3232030771057586,
+      "fx_neutral_yoy_pct": 5.802150579516506,
+      "fx_effect_pp": -5.4789475024107475,
+      "usd_score": 33.36788358882431,
+      "fx_neutral_score": 33.964992217751366
+    },
+    {
+      "month": "2019-05",
+      "available_date": "2019-06-30",
+      "usd_yoy_pct": 1.2761864671396015,
+      "fx_neutral_yoy_pct": 5.854465133205323,
+      "fx_effect_pp": -4.578278666065721,
+      "usd_score": 37.27470403602004,
+      "fx_neutral_score": 35.11590934140648
+    },
+    {
+      "month": "2019-06",
+      "available_date": "2019-07-31",
+      "usd_yoy_pct": 2.368090618742529,
+      "fx_neutral_yoy_pct": 5.852928675040453,
+      "fx_effect_pp": -3.4848380562979244,
+      "usd_score": 41.6434113797,
+      "fx_neutral_score": 35.33663570483479
+    },
+    {
+      "month": "2019-07",
+      "available_date": "2019-08-31",
+      "usd_yoy_pct": 4.048908028727645,
+      "fx_neutral_yoy_pct": 5.830593286887877,
+      "fx_effect_pp": -1.7816852581602323,
+      "usd_score": 48.27867092128135,
+      "fx_neutral_score": 35.201036811836275
+    },
+    {
+      "month": "2019-08",
+      "available_date": "2019-09-30",
+      "usd_yoy_pct": 4.239336706257628,
+      "fx_neutral_yoy_pct": 6.110281416974015,
+      "fx_effect_pp": -1.8709447107163868,
+      "usd_score": 49.04411434699968,
+      "fx_neutral_score": 40.11769207479126
+    },
+    {
+      "month": "2019-09",
+      "available_date": "2019-10-31",
+      "usd_yoy_pct": 3.7408196759875505,
+      "fx_neutral_yoy_pct": 6.252189779606297,
+      "fx_effect_pp": -2.511370103618747,
+      "usd_score": 47.07197949040799,
+      "fx_neutral_score": 42.64318250515425
+    },
+    {
+      "month": "2019-10",
+      "available_date": "2019-11-30",
+      "usd_yoy_pct": 4.930437745097119,
+      "fx_neutral_yoy_pct": 6.421979999474292,
+      "fx_effect_pp": -1.4915422543771735,
+      "usd_score": 51.86673015832893,
+      "fx_neutral_score": 45.632823605252916
+    },
+    {
+      "month": "2019-11",
+      "available_date": "2019-12-31",
+      "usd_yoy_pct": 5.888874846039476,
+      "fx_neutral_yoy_pct": 6.539366450330502,
+      "fx_effect_pp": -0.6504916042910258,
+      "usd_score": 55.72145008438456,
+      "fx_neutral_score": 47.70815743230355
+    },
+    {
+      "month": "2019-12",
+      "available_date": "2020-01-31",
+      "usd_yoy_pct": 5.79863797497505,
+      "fx_neutral_yoy_pct": 6.55651557273453,
+      "fx_effect_pp": -0.7578775977594798,
+      "usd_score": 55.30124261441932,
+      "fx_neutral_score": 48.02782344666995
+    },
+    {
+      "month": "2020-01",
+      "available_date": "2020-02-29",
+      "usd_yoy_pct": 5.080573834520518,
+      "fx_neutral_yoy_pct": 6.487550847116486,
+      "fx_effect_pp": -1.4069770125959682,
+      "usd_score": 52.30806027531837,
+      "fx_neutral_score": 46.827340509715484
+    },
+    {
+      "month": "2020-02",
+      "available_date": "2020-03-31",
+      "usd_yoy_pct": 4.213200430856124,
+      "fx_neutral_yoy_pct": 6.702440890165119,
+      "fx_effect_pp": -2.489240459308995,
+      "usd_score": 48.69755052096066,
+      "fx_neutral_score": 50.678067147104386
+    },
+    {
+      "month": "2020-03",
+      "available_date": "2020-04-30",
+      "usd_yoy_pct": 5.976514259564762,
+      "fx_neutral_yoy_pct": 8.56622859640103,
+      "fx_effect_pp": -2.589714336836269,
+      "usd_score": 56.063715312777504,
+      "fx_neutral_score": 83.02471610744831
+    },
+    {
+      "month": "2020-04",
+      "available_date": "2020-05-31",
+      "usd_yoy_pct": 7.765492889394006,
+      "fx_neutral_yoy_pct": 10.72456899160143,
+      "fx_effect_pp": -2.9590761022074243,
+      "usd_score": 63.468137758064984,
+      "fx_neutral_score": 112.25863970241423
+    },
+    {
+      "month": "2020-05",
+      "available_date": "2020-06-30",
+      "usd_yoy_pct": 10.102995222781527,
+      "fx_neutral_yoy_pct": 12.209505371771124,
+      "fx_effect_pp": -2.1065101489895977,
+      "usd_score": 72.87602023414973,
+      "fx_neutral_score": 121.61780451788474
+    },
+    {
+      "month": "2020-06",
+      "available_date": "2020-07-31",
+      "usd_yoy_pct": 11.62247782773466,
+      "fx_neutral_yoy_pct": 12.859891408886734,
+      "fx_effect_pp": -1.2374135811520741,
+      "usd_score": 78.4070019192738,
+      "fx_neutral_score": 118.5394885438997
+    },
+    {
+      "month": "2020-07",
+      "available_date": "2020-08-31",
+      "usd_yoy_pct": 13.056578933325714,
+      "fx_neutral_yoy_pct": 13.054111979397415,
+      "fx_effect_pp": 0.00246695392829821,
+      "usd_score": 83.07522149096044,
+      "fx_neutral_score": 112.36051085766178
+    },
+    {
+      "month": "2020-08",
+      "available_date": "2020-09-30",
+      "usd_yoy_pct": 15.605075395819805,
+      "fx_neutral_yoy_pct": 12.90009330098839,
+      "fx_effect_pp": 2.704982094831415,
+      "usd_score": 91.09854729273067,
+      "fx_neutral_score": 105.1671968694606
+    },
+    {
+      "month": "2020-09",
+      "available_date": "2020-10-31",
+      "usd_yoy_pct": 17.3877965507707,
+      "fx_neutral_yoy_pct": 13.392975744048956,
+      "fx_effect_pp": 3.994820806721746,
+      "usd_score": 95.06433637490315,
+      "fx_neutral_score": 104.54752688650746
+    },
+    {
+      "month": "2020-10",
+      "available_date": "2020-11-30",
+      "usd_yoy_pct": 17.581998593673514,
+      "fx_neutral_yoy_pct": 13.274541272908385,
+      "fx_effect_pp": 4.307457320765129,
+      "usd_score": 93.18840127020768,
+      "fx_neutral_score": 99.59501038542075
+    },
+    {
+      "month": "2020-11",
+      "available_date": "2020-12-31",
+      "usd_yoy_pct": 18.695130886907876,
+      "fx_neutral_yoy_pct": 13.62351873912955,
+      "fx_effect_pp": 5.0716121477783265,
+      "usd_score": 94.37513881152637,
+      "fx_neutral_score": 98.817456860911
+    },
+    {
+      "month": "2020-12",
+      "available_date": "2021-01-31",
+      "usd_yoy_pct": 19.83547858284154,
+      "fx_neutral_yoy_pct": 13.617456894711147,
+      "fx_effect_pp": 6.218021688130392,
+      "usd_score": 95.34029992967908,
+      "fx_neutral_score": 95.78420417090405
+    },
+    {
+      "month": "2021-01",
+      "available_date": "2021-02-28",
+      "usd_yoy_pct": 19.998922834696785,
+      "fx_neutral_yoy_pct": 13.650247485513423,
+      "fx_effect_pp": 6.348675349183361,
+      "usd_score": 93.35939231253101,
+      "fx_neutral_score": 93.4960848954132
+    },
+    {
+      "month": "2021-02",
+      "available_date": "2021-03-31",
+      "usd_yoy_pct": 21.561955680131614,
+      "fx_neutral_yoy_pct": 14.269668613813772,
+      "fx_effect_pp": 7.292287066317842,
+      "usd_score": 95.37817693567216,
+      "fx_neutral_score": 95.13385552567976
+    },
+    {
+      "month": "2021-03",
+      "available_date": "2021-04-30",
+      "usd_yoy_pct": 18.928618225223893,
+      "fx_neutral_yoy_pct": 12.815617233438777,
+      "fx_effect_pp": 6.113000991785116,
+      "usd_score": 86.1369286642452,
+      "fx_neutral_score": 84.00057402992991
+    },
+    {
+      "month": "2021-04",
+      "available_date": "2021-05-31",
+      "usd_yoy_pct": 17.396980833455682,
+      "fx_neutral_yoy_pct": 10.780314010400957,
+      "fx_effect_pp": 6.616666823054725,
+      "usd_score": 80.79117257002247,
+      "fx_neutral_score": 70.11563041760658
+    },
+    {
+      "month": "2021-05",
+      "available_date": "2021-06-30",
+      "usd_yoy_pct": 17.29034607368917,
+      "fx_neutral_yoy_pct": 9.6421831122455,
+      "fx_effect_pp": 7.648162961443672,
+      "usd_score": 79.65300411362323,
+      "fx_neutral_score": 62.43405194615778
+    },
+    {
+      "month": "2021-06",
+      "available_date": "2021-07-31",
+      "usd_yoy_pct": 15.328105157976992,
+      "fx_neutral_yoy_pct": 9.039930292490753,
+      "fx_effect_pp": 6.288174865486239,
+      "usd_score": 73.70369217142299,
+      "fx_neutral_score": 58.35748697077973
+    },
+    {
+      "month": "2021-07",
+      "available_date": "2021-08-31",
+      "usd_yoy_pct": 12.855087738456517,
+      "fx_neutral_yoy_pct": 8.717549014093256,
+      "fx_effect_pp": 4.13753872436326,
+      "usd_score": 66.63492717591122,
+      "fx_neutral_score": 56.15653398195542
+    },
+    {
+      "month": "2021-08",
+      "available_date": "2021-09-30",
+      "usd_yoy_pct": 11.438165763429568,
+      "fx_neutral_yoy_pct": 8.836339239988323,
+      "fx_effect_pp": 2.601826523441245,
+      "usd_score": 62.582522975042394,
+      "fx_neutral_score": 56.90429806394753
+    },
+    {
+      "month": "2021-09",
+      "available_date": "2021-10-31",
+      "usd_yoy_pct": 10.749924755454993,
+      "fx_neutral_yoy_pct": 8.684782075577852,
+      "fx_effect_pp": 2.065142679877141,
+      "usd_score": 60.577124778552715,
+      "fx_neutral_score": 55.838844364165546
+    },
+    {
+      "month": "2021-10",
+      "available_date": "2021-11-30",
+      "usd_yoy_pct": 9.979260017950695,
+      "fx_neutral_yoy_pct": 8.738982464891963,
+      "fx_effect_pp": 1.240277553058732,
+      "usd_score": 58.362981324603005,
+      "fx_neutral_score": 56.164075404329274
+    },
+    {
+      "month": "2021-11",
+      "available_date": "2021-12-31",
+      "usd_yoy_pct": 8.208279074615035,
+      "fx_neutral_yoy_pct": 8.427308922809967,
+      "fx_effect_pp": -0.219029848194932,
+      "usd_score": 53.379224817580834,
+      "fx_neutral_score": 54.00855945950853
+    },
+    {
+      "month": "2021-12",
+      "available_date": "2022-01-31",
+      "usd_yoy_pct": 6.916589616151213,
+      "fx_neutral_yoy_pct": 8.562984334014622,
+      "fx_effect_pp": -1.6463947178634095,
+      "usd_score": 49.740328291361344,
+      "fx_neutral_score": 54.90889616181423
+    },
+    {
+      "month": "2022-01",
+      "available_date": "2022-02-28",
+      "usd_yoy_pct": 6.615436910299704,
+      "fx_neutral_yoy_pct": 8.715113599435542,
+      "fx_effect_pp": -2.099676689135838,
+      "usd_score": 48.893071232770986,
+      "fx_neutral_score": 55.92048890402964
+    },
+    {
+      "month": "2022-02",
+      "available_date": "2022-03-31",
+      "usd_yoy_pct": 6.394269377570474,
+      "fx_neutral_yoy_pct": 8.220321444164808,
+      "fx_effect_pp": -1.8260520665943343,
+      "usd_score": 48.272533529478245,
+      "fx_neutral_score": 52.468984101011976
+    },
+    {
+      "month": "2022-03",
+      "available_date": "2022-04-30",
+      "usd_yoy_pct": 6.4474062617101895,
+      "fx_neutral_yoy_pct": 8.161850395761865,
+      "fx_effect_pp": -1.7144441340516758,
+      "usd_score": 48.434119920878004,
+      "fx_neutral_score": 52.04847321185825
+    },
+    {
+      "month": "2022-04",
+      "available_date": "2022-05-31",
+      "usd_yoy_pct": 4.51637694001629,
+      "fx_neutral_yoy_pct": 7.97944210081163,
+      "fx_effect_pp": -3.46306516079534,
+      "usd_score": 42.91101218044204,
+      "fx_neutral_score": 50.762590439046335
+    },
+    {
+      "month": "2022-05",
+      "available_date": "2022-06-30",
+      "usd_yoy_pct": 0.6918526442146989,
+      "fx_neutral_yoy_pct": 7.724104794366939,
+      "fx_effect_pp": -7.03225215015224,
+      "usd_score": 32.047229891334844,
+      "fx_neutral_score": 48.96435890388966
+    },
+    {
+      "month": "2022-06",
+      "available_date": "2022-07-31",
+      "usd_yoy_pct": 0.5813429772041472,
+      "fx_neutral_yoy_pct": 7.729560163226744,
+      "fx_effect_pp": -7.148217186022597,
+      "usd_score": 31.94916457558741,
+      "fx_neutral_score": 49.00869551228575
+    },
+    {
+      "month": "2022-07",
+      "available_date": "2022-08-31",
+      "usd_yoy_pct": 0.14750741249355948,
+      "fx_neutral_yoy_pct": 7.732050362393492,
+      "fx_effect_pp": -7.584542949899933,
+      "usd_score": 30.94057698206539,
+      "fx_neutral_score": 49.031870332672575
+    },
+    {
+      "month": "2022-08",
+      "available_date": "2022-09-30",
+      "usd_yoy_pct": -0.2764273315734093,
+      "fx_neutral_yoy_pct": 7.537718853132982,
+      "fx_effect_pp": -7.8141461847063916,
+      "usd_score": 29.987446461555095,
+      "fx_neutral_score": 47.64881123711885
+    },
+    {
+      "month": "2022-09",
+      "available_date": "2022-10-31",
+      "usd_yoy_pct": -3.280376924714925,
+      "fx_neutral_yoy_pct": 7.158709323461977,
+      "fx_effect_pp": -10.439086248176903,
+      "usd_score": 21.932730991845865,
+      "fx_neutral_score": 44.94111297075035
+    },
+    {
+      "month": "2022-10",
+      "available_date": "2022-11-30",
+      "usd_yoy_pct": -4.873698607258555,
+      "fx_neutral_yoy_pct": 6.69556116918428,
+      "fx_effect_pp": -11.569259776442834,
+      "usd_score": 18.20526129543675,
+      "fx_neutral_score": 41.635508135842954
+    },
+    {
+      "month": "2022-11",
+      "available_date": "2022-12-31",
+      "usd_yoy_pct": -3.697919640847195,
+      "fx_neutral_yoy_pct": 6.437663376578047,
+      "fx_effect_pp": -10.135583017425242,
+      "usd_score": 22.085084929076686,
+      "fx_neutral_score": 39.83027030055873
+    },
+    {
+      "month": "2022-12",
+      "available_date": "2023-01-31",
+      "usd_yoy_pct": -1.7124096645518918,
+      "fx_neutral_yoy_pct": 5.687398074590079,
+      "fx_effect_pp": -7.399807739141971,
+      "usd_score": 27.932108627254504,
+      "fx_neutral_score": 34.497242100638765
+    },
+    {
+      "month": "2023-01",
+      "available_date": "2023-02-28",
+      "usd_yoy_pct": 0.06663498245797449,
+      "fx_neutral_yoy_pct": 5.795401715100036,
+      "fx_effect_pp": -5.728766732642062,
+      "usd_score": 33.041956929113276,
+      "fx_neutral_score": 35.421949309847996
+    },
+    {
+      "month": "2023-02",
+      "available_date": "2023-03-31",
+      "usd_yoy_pct": -0.9393121180360068,
+      "fx_neutral_yoy_pct": 5.521446468138844,
+      "fx_effect_pp": -6.460758586174851,
+      "usd_score": 30.49566748709784,
+      "fx_neutral_score": 33.58269107339109
+    },
+    {
+      "month": "2023-03",
+      "available_date": "2023-04-30",
+      "usd_yoy_pct": -1.0714267629488579,
+      "fx_neutral_yoy_pct": 4.999150747325263,
+      "fx_effect_pp": -6.070577510274121,
+      "usd_score": 30.37143882566537,
+      "fx_neutral_score": 30.00720709964161
+    },
+    {
+      "month": "2023-04",
+      "available_date": "2023-05-31",
+      "usd_yoy_pct": 0.6982034368986152,
+      "fx_neutral_yoy_pct": 4.5635336560023925,
+      "fx_effect_pp": -3.865330219103777,
+      "usd_score": 35.38455745773594,
+      "fx_neutral_score": 27.159183333896863
+    },
+    {
+      "month": "2023-05",
+      "available_date": "2023-06-30",
+      "usd_yoy_pct": 1.9823680269265813,
+      "fx_neutral_yoy_pct": 4.196256067287212,
+      "fx_effect_pp": -2.213888040360631,
+      "usd_score": 39.01023889333703,
+      "fx_neutral_score": 24.90297557359709
+    },
+    {
+      "month": "2023-06",
+      "available_date": "2023-07-31",
+      "usd_yoy_pct": 0.9012320732249036,
+      "fx_neutral_yoy_pct": 4.063487588614029,
+      "fx_effect_pp": -3.162255515389125,
+      "usd_score": 36.13234208098472,
+      "fx_neutral_score": 24.37644754555042
+    },
+    {
+      "month": "2023-07",
+      "available_date": "2023-08-31",
+      "usd_yoy_pct": 2.1484933936208397,
+      "fx_neutral_yoy_pct": 3.6527159019186564,
+      "fx_effect_pp": -1.5042225082978167,
+      "usd_score": 39.662185153704314,
+      "fx_neutral_score": 21.96371476744033
+    },
+    {
+      "month": "2023-08",
+      "available_date": "2023-09-30",
+      "usd_yoy_pct": 1.2149501060358776,
+      "fx_neutral_yoy_pct": 3.4320235650259145,
+      "fx_effect_pp": -2.217073458990037,
+      "usd_score": 37.16443360724091,
+      "fx_neutral_score": 20.973583986018426
+    },
+    {
+      "month": "2023-09",
+      "available_date": "2023-10-31",
+      "usd_yoy_pct": 2.744970483689146,
+      "fx_neutral_yoy_pct": 3.253543907471055,
+      "fx_effect_pp": -0.5085734237819088,
+      "usd_score": 41.48100598884443,
+      "fx_neutral_score": 20.324245915021436
+    },
+    {
+      "month": "2023-10",
+      "available_date": "2023-11-30",
+      "usd_yoy_pct": 3.8712428927357285,
+      "fx_neutral_yoy_pct": 3.2718323496608464,
+      "fx_effect_pp": 0.5994105430748822,
+      "usd_score": 44.6595858700871,
+      "fx_neutral_score": 21.017926780613333
+    },
+    {
+      "month": "2023-11",
+      "available_date": "2023-12-31",
+      "usd_yoy_pct": 3.8446867305497925,
+      "fx_neutral_yoy_pct": 3.3525534335043896,
+      "fx_effect_pp": 0.4921332970454029,
+      "usd_score": 44.613002268725104,
+      "fx_neutral_score": 22.08480860066709
+    },
+    {
+      "month": "2023-12",
+      "available_date": "2024-01-31",
+      "usd_yoy_pct": 2.633195573932617,
+      "fx_neutral_yoy_pct": 3.654039554448722,
+      "fx_effect_pp": -1.020843980516105,
+      "usd_score": 41.24742468089947,
+      "fx_neutral_score": 24.548489154158805
+    },
+    {
+      "month": "2024-01",
+      "available_date": "2024-02-29",
+      "usd_yoy_pct": 0.0353190012502133,
+      "fx_neutral_yoy_pct": 3.3327382662817726,
+      "fx_effect_pp": -3.2974192650315595,
+      "usd_score": 34.03617639933432,
+      "fx_neutral_score": 22.832721493162694
+    },
+    {
+      "month": "2024-02",
+      "available_date": "2024-03-31",
+      "usd_yoy_pct": 0.4211601276611736,
+      "fx_neutral_yoy_pct": 3.612550192007003,
+      "fx_effect_pp": -3.1913900643458293,
+      "usd_score": 35.2497458715954,
+      "fx_neutral_score": 25.093543330584424
+    },
+    {
+      "month": "2024-03",
+      "available_date": "2024-04-30",
+      "usd_yoy_pct": 1.318307179387992,
+      "fx_neutral_yoy_pct": 3.9770648978213603,
+      "fx_effect_pp": -2.6587577184333684,
+      "usd_score": 37.87689261925378,
+      "fx_neutral_score": 27.81913155945062
+    },
+    {
+      "month": "2024-04",
+      "available_date": "2024-05-31",
+      "usd_yoy_pct": -0.21724913560228443,
+      "fx_neutral_yoy_pct": 3.775134112199103,
+      "fx_effect_pp": -3.992383247801387,
+      "usd_score": 33.66043422351805,
+      "fx_neutral_score": 26.78136371899559
+    },
+    {
+      "month": "2024-05",
+      "available_date": "2024-06-30",
+      "usd_yoy_pct": 0.8843739865575213,
+      "fx_neutral_yoy_pct": 3.7025620345259243,
+      "fx_effect_pp": -2.8181880479684027,
+      "usd_score": 36.88477381190315,
+      "fx_neutral_score": 26.61219638142093
+    },
+    {
+      "month": "2024-06",
+      "available_date": "2024-07-31",
+      "usd_yoy_pct": 1.7896765747651304,
+      "fx_neutral_yoy_pct": 3.551445666301298,
+      "fx_effect_pp": -1.7617690915361675,
+      "usd_score": 39.52542726361228,
+      "fx_neutral_score": 25.943740926172413
+    },
+    {
+      "month": "2024-07",
+      "available_date": "2024-08-31",
+      "usd_yoy_pct": 1.7277360178136596,
+      "fx_neutral_yoy_pct": 3.658898698634784,
+      "fx_effect_pp": -1.9311626808211244,
+      "usd_score": 39.41390399904252,
+      "fx_neutral_score": 26.94929001857863
+    },
+    {
+      "month": "2024-08",
+      "available_date": "2024-09-30",
+      "usd_yoy_pct": 4.674797321821924,
+      "fx_neutral_yoy_pct": 3.838218955930993,
+      "fx_effect_pp": 0.8365783658909307,
+      "usd_score": 47.853151194481384,
+      "fx_neutral_score": 28.380340805006064
+    },
+    {
+      "month": "2024-09",
+      "available_date": "2024-10-31",
+      "usd_yoy_pct": 7.212952884166711,
+      "fx_neutral_yoy_pct": 4.34379771913189,
+      "fx_effect_pp": 2.8691551650348206,
+      "usd_score": 55.12015054135467,
+      "fx_neutral_score": 31.859469959357774
+    },
+    {
+      "month": "2024-10",
+      "available_date": "2024-11-30",
+      "usd_yoy_pct": 7.123487734536539,
+      "fx_neutral_yoy_pct": 4.752318361925914,
+      "fx_effect_pp": 2.371169372610625,
+      "usd_score": 54.83976111256399,
+      "fx_neutral_score": 34.65127734796876
+    },
+    {
+      "month": "2024-11",
+      "available_date": "2024-12-31",
+      "usd_yoy_pct": 4.425027764251827,
+      "fx_neutral_yoy_pct": 4.818650597018329,
+      "fx_effect_pp": -0.3936228327665017,
+      "usd_score": 47.040525376170145,
+      "fx_neutral_score": 35.197631633767514
+    },
+    {
+      "month": "2024-12",
+      "available_date": "2025-01-31",
+      "usd_yoy_pct": 2.3933476233207553,
+      "fx_neutral_yoy_pct": 4.844356625217693,
+      "fx_effect_pp": -2.4510090018969377,
+      "usd_score": 41.18205700301752,
+      "fx_neutral_score": 35.473593639206264
+    },
+    {
+      "month": "2025-01",
+      "available_date": "2025-02-28",
+      "usd_yoy_pct": 2.175705706298667,
+      "fx_neutral_yoy_pct": 4.845466757009222,
+      "fx_effect_pp": -2.6697610507105547,
+      "usd_score": 40.435790001175775,
+      "fx_neutral_score": 35.596629933851055
+    },
+    {
+      "month": "2025-02",
+      "available_date": "2025-03-31",
+      "usd_yoy_pct": 3.3358001255925083,
+      "fx_neutral_yoy_pct": 4.810460977080481,
+      "fx_effect_pp": -1.474660851487973,
+      "usd_score": 43.685295946907104,
+      "fx_neutral_score": 35.52454010541869
+    },
+    {
+      "month": "2025-03",
+      "available_date": "2025-04-30",
+      "usd_yoy_pct": 4.314928438956243,
+      "fx_neutral_yoy_pct": 4.813691153642315,
+      "fx_effect_pp": -0.49876271468607225,
+      "usd_score": 46.374889829328886,
+      "fx_neutral_score": 35.6930339995462
+    },
+    {
+      "month": "2025-04",
+      "available_date": "2025-05-31",
+      "usd_yoy_pct": 6.481867157624065,
+      "fx_neutral_yoy_pct": 5.349713656692816,
+      "fx_effect_pp": 1.1321535009312491,
+      "usd_score": 52.60910739771694,
+      "fx_neutral_score": 39.246492222040075
+    },
+    {
+      "month": "2025-05",
+      "available_date": "2025-06-30",
+      "usd_yoy_pct": 7.031989594969149,
+      "fx_neutral_yoy_pct": 5.364895455029583,
+      "fx_effect_pp": 1.6670941399395662,
+      "usd_score": 54.074213934910894,
+      "fx_neutral_score": 39.42965159724075
+    },
+    {
+      "month": "2025-06",
+      "available_date": "2025-07-31",
+      "usd_yoy_pct": 8.306057596020091,
+      "fx_neutral_yoy_pct": 5.513446113249272,
+      "fx_effect_pp": 2.792611482770819,
+      "usd_score": 57.71230462482742,
+      "fx_neutral_score": 40.47828154405531
+    },
+    {
+      "month": "2025-07",
+      "available_date": "2025-08-31",
+      "usd_yoy_pct": 8.497455015579016,
+      "fx_neutral_yoy_pct": 5.80426230197428,
+      "fx_effect_pp": 2.693192713604736,
+      "usd_score": 58.09423211574249,
+      "fx_neutral_score": 42.455628182042744
+    },
+    {
+      "month": "2025-08",
+      "available_date": "2025-09-30",
+      "usd_yoy_pct": 6.685456682201434,
+      "fx_neutral_yoy_pct": 5.818406596898109,
+      "fx_effect_pp": 0.8670500853033252,
+      "usd_score": 52.407266828148245,
+      "fx_neutral_score": 42.64213042084485
+    },
+    {
+      "month": "2025-09",
+      "available_date": "2025-10-31",
+      "usd_yoy_pct": 5.992627123418298,
+      "fx_neutral_yoy_pct": 5.602366821878415,
+      "fx_effect_pp": 0.39026030153988334,
+      "usd_score": 50.14297020780174,
+      "fx_neutral_score": 41.3532414236376
+    },
+    {
+      "month": "2025-10",
+      "available_date": "2025-11-30",
+      "usd_yoy_pct": 6.534178030417803,
+      "fx_neutral_yoy_pct": 5.6104154177179355,
+      "fx_effect_pp": 0.9237626126998677,
+      "usd_score": 51.67524189322382,
+      "fx_neutral_score": 41.52062985831868
+    },
+    {
+      "month": "2025-11",
+      "available_date": "2025-12-31",
+      "usd_yoy_pct": 7.717825566201191,
+      "fx_neutral_yoy_pct": 5.472429337616807,
+      "fx_effect_pp": 2.245396228584384,
+      "usd_score": 55.1771484456975,
+      "fx_neutral_score": 40.76499942060864
+    },
+    {
+      "month": "2025-12",
+      "available_date": "2026-01-31",
+      "usd_yoy_pct": 9.775388548802619,
+      "fx_neutral_yoy_pct": 5.786276196806534,
+      "fx_effect_pp": 3.989112351996085,
+      "usd_score": 61.34294241090544,
+      "fx_neutral_score": 42.88927721123757
+    },
+    {
+      "month": "2026-01",
+      "available_date": "2026-02-28",
+      "usd_yoy_pct": 11.225145244555218,
+      "fx_neutral_yoy_pct": 5.9587380327332005,
+      "fx_effect_pp": 5.266407211822018,
+      "usd_score": 65.5831939441659,
+      "fx_neutral_score": 44.11266955849432
+    },
+    {
+      "month": "2026-02",
+      "available_date": "2026-03-31",
+      "usd_yoy_pct": 11.521541687318567,
+      "fx_neutral_yoy_pct": 6.088940458692227,
+      "fx_effect_pp": 5.43260122862634,
+      "usd_score": 66.2722620692879,
+      "fx_neutral_score": 45.04660440368588
+    },
+    {
+      "month": "2026-03",
+      "available_date": "2026-04-30",
+      "usd_yoy_pct": 9.60952459915687,
+      "fx_neutral_yoy_pct": 5.918827624254562,
+      "fx_effect_pp": 3.690696974902308,
+      "usd_score": 60.331736582248475,
+      "fx_neutral_score": 44.061164521716464
+    },
+    {
+      "month": "2026-04",
+      "available_date": "2026-05-31",
+      "usd_yoy_pct": 9.444950824406998,
+      "fx_neutral_yoy_pct": 5.903529808902652,
+      "fx_effect_pp": 3.541421015504346,
+      "usd_score": 59.77994330362494,
+      "fx_neutral_score": 44.06668566632828
+    },
+    {
+      "month": "2026-05",
+      "available_date": "2026-06-30",
+      "usd_yoy_pct": 9.298802090332895,
+      "fx_neutral_yoy_pct": 6.109566591199418,
+      "fx_effect_pp": 3.189235499133477,
+      "usd_score": 59.25261388160251,
+      "fx_neutral_score": 45.47295336254436
+    },
+    {
+      "month": "2026-06",
+      "available_date": "2026-07-31",
+      "usd_yoy_pct": 7.912498471981805,
+      "fx_neutral_yoy_pct": 5.901595742723897,
+      "fx_effect_pp": 2.010902729257908,
+      "usd_score": 54.9852741217925,
+      "fx_neutral_score": 44.229383702704276
+    },
+    {
+      "month": "2026-07",
+      "available_date": "2026-08-31",
+      "usd_yoy_pct": 7.4870028879591555,
+      "fx_neutral_yoy_pct": 5.798292976082081,
+      "fx_effect_pp": 1.6887099118770745,
+      "usd_score": 53.64284203455096,
+      "fx_neutral_score": 43.64097139607164
+    },
+    {
+      "month": "2026-08",
+      "available_date": "2026-09-30",
+      "usd_yoy_pct": 8.330885039373305,
+      "fx_neutral_yoy_pct": 5.692467938528196,
+      "fx_effect_pp": 2.6384171008451087,
+      "usd_score": 56.21052908655012,
+      "fx_neutral_score": 43.067924003598485
+    },
+    {
+      "month": "2026-09",
+      "available_date": "2026-10-31",
+      "usd_yoy_pct": 7.842642869353768,
+      "fx_neutral_yoy_pct": 5.561984513819299,
+      "fx_effect_pp": 2.2806583555344693,
+      "usd_score": 54.71501406375782,
+      "fx_neutral_score": 42.349597202408916
+    },
+    {
+      "month": "2026-10",
+      "available_date": "2026-11-30",
+      "usd_yoy_pct": 7.721679764631857,
+      "fx_neutral_yoy_pct": 5.509156322366143,
+      "fx_effect_pp": 2.2125234422657147,
+      "usd_score": 54.30536305363975,
+      "fx_neutral_score": 42.13688842759075
+    }
+  ]
+}
