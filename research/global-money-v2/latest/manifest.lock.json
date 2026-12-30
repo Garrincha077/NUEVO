@@ -2,7 +2,7 @@
   "status": "PASS_GLOBAL_MONEY_V2_HEADLINE",
   "candidate_version": "GMLI_GLOBAL_MONEY_V2_PBOC_OFFICIAL",
   "evidence_tier": "RESEARCH_PROMOTION_CANDIDATE",
-  "built_at": "2026-12-29T15:47:10Z",
+  "built_at": "2026-12-30T15:11:11Z",
   "core_modified": false,
   "legacy_exact_rerun": false,
   "methodology": {
@@ -32,9 +32,9 @@
     "checks": [
       {
         "label": "weight_US_pct",
-        "actual": 21.453652,
+        "actual": 21.453656,
         "expected": 20.99,
-        "delta": 0.463652,
+        "delta": 0.463656,
         "tolerance": 1.5,
         "pass": true
       },
@@ -56,9 +56,9 @@
       },
       {
         "label": "weight_CN_pct",
-        "actual": 44.408522,
+        "actual": 44.408531,
         "expected": 43.4,
-        "delta": 1.008522,
+        "delta": 1.008531,
         "tolerance": 1.5,
         "pass": true
       },
@@ -80,17 +80,17 @@
       },
       {
         "label": "weight_EA_pct",
-        "actual": 17.440324,
+        "actual": 17.440307,
         "expected": 18.32,
-        "delta": -0.879676,
+        "delta": -0.879693,
         "tolerance": 1.5,
         "pass": true
       },
       {
         "label": "local_EA_yoy_pct",
-        "actual": 3.009054,
+        "actual": 3.009032,
         "expected": 3.2,
-        "delta": -0.190946,
+        "delta": -0.190968,
         "tolerance": 0.65,
         "pass": true
       },
@@ -104,9 +104,9 @@
       },
       {
         "label": "weight_JP_pct",
-        "actual": 8.603247,
+        "actual": 8.603249,
         "expected": 8.41,
-        "delta": 0.193247,
+        "delta": 0.193249,
         "tolerance": 1.5,
         "pass": true
       },
@@ -128,9 +128,9 @@
       },
       {
         "label": "weight_GB_pct",
-        "actual": 4.134036,
+        "actual": 4.134037,
         "expected": 4.04,
-        "delta": 0.094036,
+        "delta": 0.094037,
         "tolerance": 1.5,
         "pass": true
       },
@@ -176,9 +176,9 @@
       },
       {
         "label": "weight_AU_pct",
-        "actual": 2.034845,
+        "actual": 2.034846,
         "expected": 2.18,
-        "delta": -0.145155,
+        "delta": -0.145154,
         "tolerance": 1.5,
         "pass": true
       },
@@ -200,17 +200,17 @@
       },
       {
         "label": "gbm_usd_yoy_pct",
-        "actual": 9.298802,
+        "actual": 9.298799,
         "expected": 9.3258,
-        "delta": -0.026998,
+        "delta": -0.027001,
         "tolerance": 1.0,
         "pass": true
       },
       {
         "label": "gbm_fxn_yoy_pct",
-        "actual": 6.109567,
+        "actual": 6.109563,
         "expected": 6.1275,
-        "delta": -0.017933,
+        "delta": -0.017937,
         "tolerance": 0.7,
         "pass": true
       }
@@ -219,13 +219,13 @@
   "latest_eligible": {
     "month": "2026-10",
     "available_date": "2026-11-30",
-    "gbm_usd_yoy_pct": 7.72168,
-    "gbm_fxn_yoy_pct": 5.509156,
-    "fx_effect_pp": 2.212523,
-    "usd_z": 0.258322,
-    "usd_score": 54.3054,
-    "fxn_z": -0.471787,
-    "fxn_score": 42.1369,
+    "gbm_usd_yoy_pct": 7.722512,
+    "gbm_fxn_yoy_pct": 5.51002,
+    "fx_effect_pp": 2.212492,
+    "usd_z": 0.258473,
+    "usd_score": 54.3079,
+    "fxn_z": -0.471457,
+    "fxn_score": 42.1424,
     "weights_pct": {
       "US": 21.2408,
       "CN": 44.9885,
@@ -238,7 +238,7 @@
     "local_yoy_pct": {
       "US": 5.8903,
       "CN": 7.1386,
-      "EA": 3.1332,
+      "EA": 3.1381,
       "JP": 1.6541,
       "GB": 3.9626,
       "CA": 4.0626,
@@ -257,13 +257,13 @@
   "latest_source_preview": {
     "month": "2026-10",
     "available_date": "2026-11-30",
-    "gbm_usd_yoy_pct": 7.72168,
-    "gbm_fxn_yoy_pct": 5.509156,
-    "fx_effect_pp": 2.212523,
-    "usd_z": 0.258322,
-    "usd_score": 54.3054,
-    "fxn_z": -0.471787,
-    "fxn_score": 42.1369,
+    "gbm_usd_yoy_pct": 7.722512,
+    "gbm_fxn_yoy_pct": 5.51002,
+    "fx_effect_pp": 2.212492,
+    "usd_z": 0.258473,
+    "usd_score": 54.3079,
+    "fxn_z": -0.471457,
+    "fxn_score": 42.1424,
     "weights_pct": {
       "US": 21.2408,
       "CN": 44.9885,
@@ -276,7 +276,7 @@
     "local_yoy_pct": {
       "US": 5.8903,
       "CN": 7.1386,
-      "EA": 3.1332,
+      "EA": 3.1381,
       "JP": 1.6541,
       "GB": 3.9626,
       "CA": 4.0626,
@@ -310,14 +310,14 @@
     },
     {
       "filename": "raw/ea-ecb-m2.csv",
-      "bytes": 80288,
-      "sha256": "0f91cce7576be8e3dbb233649f00c6ad623ef82f63749fa420d3eb7d1a766ad4",
+      "bytes": 80807,
+      "sha256": "aae98374056604794ddec17613a1c142788e54fbc088bc83615bd588674cd8db",
       "source_url": "https://data-api.ecb.europa.eu/service/data/BSI/M.U2.Y.V.M20.X.1.U2.2300.Z01.E?startPeriod=2014-01&format=csvdata"
     },
     {
       "filename": "raw/jp-boj-m2.json",
       "bytes": 2942,
-      "sha256": "3649a081e70ab4318809a23ebaf658d271c5f2b3cf57a9938b29022bac389944",
+      "sha256": "f635faac797a0c1fcfebe2ea931f3f84a797547b03eaa7b67611b6c3a8ef396e",
       "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=MD02&startDate=201401&code=MAM1NAM2M2MO"
     },
     {
