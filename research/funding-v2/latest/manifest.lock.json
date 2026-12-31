@@ -2,29 +2,29 @@
   "status": "PASS_ACTIVE_FUNDING_V2_REFRESH_GUARDS",
   "version": "GMLI_FUNDING_V2_EFFECTIVE_CONDITIONS",
   "candidate_version": "GMLI_FUNDING_V2_CANDIDATE_2",
-  "built_at": "2026-12-11T23:55:11Z",
-  "as_of": "2026-12-11",
-  "previous_available_date": "2026-10-31",
+  "built_at": "2026-12-31T14:53:07Z",
+  "as_of": "2026-12-31",
+  "previous_available_date": "2026-11-30",
   "latest_eligible": {
-    "observation_month": "2026-10",
-    "available_date": "2026-11-30",
-    "effective_score": 31.711530030055734,
+    "observation_month": "2026-11",
+    "available_date": "2026-12-31",
+    "effective_score": 34.42847647061484,
     "regime": "RESTRICTIVE",
-    "structural_support_score": 31.711530030055734,
-    "observed_conditions_score": 51.20168300618098,
-    "structural_support_z": -1.097308198196656,
-    "observed_conditions_z": 0.07210098037085887,
+    "structural_support_score": 34.42847647061484,
+    "observed_conditions_score": 51.01570312060922,
+    "structural_support_z": -0.9342914117631098,
+    "observed_conditions_z": 0.06094218723655285,
     "component_supportive_z": {
-      "ANFCI": 0.07210098037085887,
-      "DFII10": -1.836510870232055,
-      "THREEFYTP10": -2.3207368247741127,
-      "WRESBAL_3M_PCT": -0.30408607815131466
+      "ANFCI": 0.06094218723655285,
+      "DFII10": -1.7804467984872614,
+      "THREEFYTP10": -1.9941406822326098,
+      "WRESBAL_3M_PCT": -0.023520353569120845
     },
     "raw": {
-      "ANFCI": -0.466,
-      "DFII10": 2.782380952380952,
-      "THREEFYTP10": 1.008895238095238,
-      "WRESBAL_3M_PCT": -3.0423143032329625
+      "ANFCI": -0.46,
+      "DFII10": 2.7668421052631578,
+      "THREEFYTP10": 0.9081631578947368,
+      "WRESBAL_3M_PCT": 1.3241657253355354
     }
   },
   "directional_gate_pass": true,
@@ -34,58 +34,58 @@
   "methodology_modified": false,
   "sources": {
     "ANFCI": {
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ANFCI&cosd=2002-01-01&coed=2026-12-11",
-      "sha256": "f63cdd5e6f5304a4e5dd902a64f4c08687410bcb95bdfea01055ead149717c48",
-      "bytes": 23286,
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ANFCI&cosd=2002-01-01&coed=2026-12-31",
+      "sha256": "a1f6f2b95b77827829780246357f3e46324c89bb71a3ef5020fa8fd981c8b2b6",
+      "bytes": 23342,
       "first_observation": "2002-01-04",
-      "last_observation": "2026-12-04",
-      "last_value": -0.455
+      "last_observation": "2026-12-25",
+      "last_value": -0.477
     },
     "DFII10": {
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2002-01-01&coed=2026-12-11",
-      "sha256": "29e4e3690bd78118e9736aaa1e91f02304d469468aab9290b17a6d6c9481cc52",
-      "bytes": 99887,
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2002-01-01&coed=2026-12-31",
+      "sha256": "0fd782e956483ab468bf1e1e96dd30b9460b58f511a368319119cc5d1d8bea38",
+      "bytes": 100091,
       "first_observation": "2003-01-02",
-      "last_observation": "2026-12-10",
-      "last_value": 2.8
+      "last_observation": "2026-12-29",
+      "last_value": 2.89
     },
     "THREEFYTP10": {
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=THREEFYTP10&cosd=2002-01-01&coed=2026-12-11",
-      "sha256": "6e963acc69a68e205cf90424e1bae76e9e046e8b49b426eacdea53eb6b7010d9",
-      "bytes": 116635,
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=THREEFYTP10&cosd=2002-01-01&coed=2026-12-31",
+      "sha256": "f3ae8efb51479954f41b396a014c3b5776541af84b9d23b8e2a074ed70d8e57f",
+      "bytes": 116887,
       "first_observation": "2002-01-02",
-      "last_observation": "2026-12-04",
-      "last_value": 0.9048
+      "last_observation": "2026-12-24",
+      "last_value": 0.8966
     },
     "WRESBAL": {
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL&cosd=2002-01-01&coed=2026-12-11",
-      "sha256": "28ae6a33001a17f7280d5a1d07837fddfde40c219ab02cf1ff9c2ddf063b80eb",
-      "bytes": 23012,
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL&cosd=2002-01-01&coed=2026-12-31",
+      "sha256": "69976b75c1ed93242aba75ea87b6f2c8bbc3c285f0e25bc763d294922e32e660",
+      "bytes": 23050,
       "first_observation": "2002-12-18",
-      "last_observation": "2026-12-09",
-      "last_value": 2992295.0
+      "last_observation": "2026-12-23",
+      "last_value": 2950373.0
     }
   },
   "raw_archive": {
-    "ANFCI": {
-      "file": "raw/ANFCI.csv",
-      "sha256": "f63cdd5e6f5304a4e5dd902a64f4c08687410bcb95bdfea01055ead149717c48",
-      "bytes": 23286
-    },
     "WRESBAL": {
       "file": "raw/WRESBAL.csv",
-      "sha256": "28ae6a33001a17f7280d5a1d07837fddfde40c219ab02cf1ff9c2ddf063b80eb",
-      "bytes": 23012
+      "sha256": "69976b75c1ed93242aba75ea87b6f2c8bbc3c285f0e25bc763d294922e32e660",
+      "bytes": 23050
     },
-    "DFII10": {
-      "file": "raw/DFII10.csv",
-      "sha256": "29e4e3690bd78118e9736aaa1e91f02304d469468aab9290b17a6d6c9481cc52",
-      "bytes": 99887
+    "ANFCI": {
+      "file": "raw/ANFCI.csv",
+      "sha256": "a1f6f2b95b77827829780246357f3e46324c89bb71a3ef5020fa8fd981c8b2b6",
+      "bytes": 23342
     },
     "THREEFYTP10": {
       "file": "raw/THREEFYTP10.csv",
-      "sha256": "6e963acc69a68e205cf90424e1bae76e9e046e8b49b426eacdea53eb6b7010d9",
-      "bytes": 116635
+      "sha256": "f3ae8efb51479954f41b396a014c3b5776541af84b9d23b8e2a074ed70d8e57f",
+      "bytes": 116887
+    },
+    "DFII10": {
+      "file": "raw/DFII10.csv",
+      "sha256": "0fd782e956483ab468bf1e1e96dd30b9460b58f511a368319119cc5d1d8bea38",
+      "bytes": 100091
     }
   },
   "history_rows": 251,
