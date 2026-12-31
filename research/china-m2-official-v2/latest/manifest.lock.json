@@ -3,7 +3,7 @@
   "candidate_version": "PBOC_OFFICIAL_M2_V2",
   "source_contract": "PBOC_OFFICIAL_HTML_MONEY_SUPPLY_TABLES",
   "evidence_tier": "RESEARCH_SOURCE_CANDIDATE",
-  "built_at": "2026-12-30T14:43:27Z",
+  "built_at": "2026-12-31T14:54:54Z",
   "core_modified": false,
   "legacy_exact_rerun": false,
   "start_month": "2014-01",
@@ -142,7 +142,7 @@
       "last_month": "2025-12",
       "overview_url": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/5570903/5570886/index.html",
       "supply_url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/01/2026011515582640595.htm",
-      "overview_sha256": "3b9b610b6520b7e18e11d19f7c9e5647e385cbfb57eba1c6444dea1da8b9eb96",
+      "overview_sha256": "6d4186d9816be53693197fc5d7acfa191c549fde7fa7259d013aad220ff5c494",
       "supply_sha256": "c94755c94d4000b9b81f99f02d78cdcf8ee27068547f8e0ed142985667228bfa"
     },
     {
@@ -152,7 +152,7 @@
       "last_month": "2026-11",
       "overview_url": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2026ntjsj/hbtjgl/index.html",
       "supply_url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/12/2026121418015268427.htm",
-      "overview_sha256": "f23ec7c6ef269b79dde9b0336ca9afb4774dcb12ab65a1386ac515e11efbb684",
+      "overview_sha256": "b4a99fdb3a7723bb4fad78d79ea63da76629b16ec20d2a881bd56aa0be61593f",
       "supply_sha256": "c2ea14e617b58624f0b31e243642ad80ce457d387164ef7fbf1bd1a4feae03be"
     }
   ],
@@ -260,7 +260,7 @@
     {
       "filename": "raw/2025-money-banking-overview.html",
       "bytes": 31447,
-      "sha256": "3b9b610b6520b7e18e11d19f7c9e5647e385cbfb57eba1c6444dea1da8b9eb96"
+      "sha256": "6d4186d9816be53693197fc5d7acfa191c549fde7fa7259d013aad220ff5c494"
     },
     {
       "filename": "raw/2025-money-supply.html",
@@ -269,8 +269,8 @@
     },
     {
       "filename": "raw/2026-money-banking-overview.html",
-      "bytes": 31869,
-      "sha256": "f23ec7c6ef269b79dde9b0336ca9afb4774dcb12ab65a1386ac515e11efbb684"
+      "bytes": 31927,
+      "sha256": "b4a99fdb3a7723bb4fad78d79ea63da76629b16ec20d2a881bd56aa0be61593f"
     },
     {
       "filename": "raw/2026-money-supply.html",
