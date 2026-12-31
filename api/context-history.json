@@ -1,0 +1,5767 @@
+{
+  "schema_version": "gmli-pages-context-history-v1",
+  "generated_at": "2026-12-31T14:54:48.162Z",
+  "source": "VERIFIED_REPOSITORY_HISTORY_AND_ARCHIVED_MONTHLY_PRICE_INPUTS",
+  "scoring_effect": "NONE",
+  "availability_policy": "ONLY_ROWS_AVAILABLE_ON_OR_BEFORE_ACTIVE_CANONICAL_REPORT_VINTAGE",
+  "funding": {
+    "evidence_tier": "OVERLAY",
+    "version": "GMLI_FUNDING_V2_EFFECTIVE_CONDITIONS",
+    "role": "REACTIVE_CONFIRMATION",
+    "active_available_date": "2026-12-31",
+    "source_file": "research/funding-v2/latest/history.csv",
+    "excluded_future_rows": 1,
+    "rows": [
+      {
+        "observation_month": "2006-02",
+        "available_date": "2006-03-31",
+        "score": 41.2811,
+        "regime": "NEUTRAL",
+        "structural_support_score": 47.1673,
+        "observed_conditions_score": 41.2811
+      },
+      {
+        "observation_month": "2006-03",
+        "available_date": "2006-04-30",
+        "score": 43.9595,
+        "regime": "NEUTRAL",
+        "structural_support_score": 48.723,
+        "observed_conditions_score": 43.9595
+      },
+      {
+        "observation_month": "2006-04",
+        "available_date": "2006-05-31",
+        "score": 39.6026,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 40.3778,
+        "observed_conditions_score": 39.6026
+      },
+      {
+        "observation_month": "2006-05",
+        "available_date": "2006-06-30",
+        "score": 35.1006,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 41.0332,
+        "observed_conditions_score": 35.1006
+      },
+      {
+        "observation_month": "2006-06",
+        "available_date": "2006-07-31",
+        "score": 27.3391,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 33.934,
+        "observed_conditions_score": 27.3391
+      },
+      {
+        "observation_month": "2006-07",
+        "available_date": "2006-08-31",
+        "score": 29.7709,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 36.547,
+        "observed_conditions_score": 29.7709
+      },
+      {
+        "observation_month": "2006-08",
+        "available_date": "2006-09-30",
+        "score": 40.3017,
+        "regime": "NEUTRAL",
+        "structural_support_score": 49.3731,
+        "observed_conditions_score": 40.3017
+      },
+      {
+        "observation_month": "2006-09",
+        "available_date": "2006-10-31",
+        "score": 44.4838,
+        "regime": "NEUTRAL",
+        "structural_support_score": 48.5832,
+        "observed_conditions_score": 44.4838
+      },
+      {
+        "observation_month": "2006-10",
+        "available_date": "2006-11-30",
+        "score": 48.6568,
+        "regime": "NEUTRAL",
+        "structural_support_score": 48.6568,
+        "observed_conditions_score": 53.3246
+      },
+      {
+        "observation_month": "2006-11",
+        "available_date": "2006-12-31",
+        "score": 48.8581,
+        "regime": "NEUTRAL",
+        "structural_support_score": 48.8581,
+        "observed_conditions_score": 53.4692
+      },
+      {
+        "observation_month": "2006-12",
+        "available_date": "2007-01-31",
+        "score": 36.0585,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 45.3294,
+        "observed_conditions_score": 36.0585
+      },
+      {
+        "observation_month": "2007-01",
+        "available_date": "2007-02-28",
+        "score": 43.619,
+        "regime": "NEUTRAL",
+        "structural_support_score": 52.7083,
+        "observed_conditions_score": 43.619
+      },
+      {
+        "observation_month": "2007-02",
+        "available_date": "2007-03-31",
+        "score": 49.7912,
+        "regime": "NEUTRAL",
+        "structural_support_score": 49.7912,
+        "observed_conditions_score": 51.1196
+      },
+      {
+        "observation_month": "2007-03",
+        "available_date": "2007-04-30",
+        "score": 40.5065,
+        "regime": "NEUTRAL",
+        "structural_support_score": 54.1158,
+        "observed_conditions_score": 40.5065
+      },
+      {
+        "observation_month": "2007-04",
+        "available_date": "2007-05-31",
+        "score": 37.622,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 42.9444,
+        "observed_conditions_score": 37.622
+      },
+      {
+        "observation_month": "2007-05",
+        "available_date": "2007-06-30",
+        "score": 25.7497,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 39.7173,
+        "observed_conditions_score": 25.7497
+      },
+      {
+        "observation_month": "2007-06",
+        "available_date": "2007-07-31",
+        "score": 17.5259,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 30.4484,
+        "observed_conditions_score": 17.5259
+      },
+      {
+        "observation_month": "2007-07",
+        "available_date": "2007-08-31",
+        "score": 10.8668,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 31.801,
+        "observed_conditions_score": 10.8668
+      },
+      {
+        "observation_month": "2007-08",
+        "available_date": "2007-09-30",
+        "score": 0,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 35.5889,
+        "observed_conditions_score": 0
+      },
+      {
+        "observation_month": "2007-09",
+        "available_date": "2007-10-31",
+        "score": 0,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 46.6243,
+        "observed_conditions_score": 0
+      },
+      {
+        "observation_month": "2007-10",
+        "available_date": "2007-11-30",
+        "score": 0,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 42.5467,
+        "observed_conditions_score": 0
+      },
+      {
+        "observation_month": "2007-11",
+        "available_date": "2007-12-31",
+        "score": 0,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 46.6753,
+        "observed_conditions_score": 0
+      },
+      {
+        "observation_month": "2007-12",
+        "available_date": "2008-01-31",
+        "score": 0,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 38.7222,
+        "observed_conditions_score": 0
+      },
+      {
+        "observation_month": "2008-01",
+        "available_date": "2008-02-29",
+        "score": 0,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 55.1327,
+        "observed_conditions_score": 0
+      },
+      {
+        "observation_month": "2008-02",
+        "available_date": "2008-03-31",
+        "score": 0,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 48.3167,
+        "observed_conditions_score": 0
+      },
+      {
+        "observation_month": "2008-03",
+        "available_date": "2008-04-30",
+        "score": 0,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 52.958,
+        "observed_conditions_score": 0
+      },
+      {
+        "observation_month": "2008-04",
+        "available_date": "2008-05-31",
+        "score": 0,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 44.1309,
+        "observed_conditions_score": 0
+      },
+      {
+        "observation_month": "2008-05",
+        "available_date": "2008-06-30",
+        "score": 8.2726,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 52.443,
+        "observed_conditions_score": 8.2726
+      },
+      {
+        "observation_month": "2008-06",
+        "available_date": "2008-07-31",
+        "score": 5.7176,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 44.3774,
+        "observed_conditions_score": 5.7176
+      },
+      {
+        "observation_month": "2008-07",
+        "available_date": "2008-08-31",
+        "score": 3.6876,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 51.0257,
+        "observed_conditions_score": 3.6876
+      },
+      {
+        "observation_month": "2008-08",
+        "available_date": "2008-09-30",
+        "score": 8.5472,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 41.7517,
+        "observed_conditions_score": 8.5472
+      },
+      {
+        "observation_month": "2008-09",
+        "available_date": "2008-10-31",
+        "score": 0,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 53.3755,
+        "observed_conditions_score": 0
+      },
+      {
+        "observation_month": "2008-10",
+        "available_date": "2008-11-30",
+        "score": 0,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 39.3598,
+        "observed_conditions_score": 0
+      },
+      {
+        "observation_month": "2008-11",
+        "available_date": "2008-12-31",
+        "score": 0,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 38.71,
+        "observed_conditions_score": 0
+      },
+      {
+        "observation_month": "2008-12",
+        "available_date": "2009-01-31",
+        "score": 0,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 44.8941,
+        "observed_conditions_score": 0
+      },
+      {
+        "observation_month": "2009-01",
+        "available_date": "2009-02-28",
+        "score": 0,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 44.3988,
+        "observed_conditions_score": 0
+      },
+      {
+        "observation_month": "2009-02",
+        "available_date": "2009-03-31",
+        "score": 5.0216,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 44.1372,
+        "observed_conditions_score": 5.0216
+      },
+      {
+        "observation_month": "2009-03",
+        "available_date": "2009-04-30",
+        "score": 5.8005,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 45.3468,
+        "observed_conditions_score": 5.8005
+      },
+      {
+        "observation_month": "2009-04",
+        "available_date": "2009-05-31",
+        "score": 16.9825,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 49.6308,
+        "observed_conditions_score": 16.9825
+      },
+      {
+        "observation_month": "2009-05",
+        "available_date": "2009-06-30",
+        "score": 27.1064,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 47.6606,
+        "observed_conditions_score": 27.1064
+      },
+      {
+        "observation_month": "2009-06",
+        "available_date": "2009-07-31",
+        "score": 31.7188,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 42.8198,
+        "observed_conditions_score": 31.7188
+      },
+      {
+        "observation_month": "2009-07",
+        "available_date": "2009-08-31",
+        "score": 36.2285,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 46.0391,
+        "observed_conditions_score": 36.2285
+      },
+      {
+        "observation_month": "2009-08",
+        "available_date": "2009-09-30",
+        "score": 41.5407,
+        "regime": "NEUTRAL",
+        "structural_support_score": 47.5311,
+        "observed_conditions_score": 41.5407
+      },
+      {
+        "observation_month": "2009-09",
+        "available_date": "2009-10-31",
+        "score": 44.2321,
+        "regime": "NEUTRAL",
+        "structural_support_score": 51.4954,
+        "observed_conditions_score": 44.2321
+      },
+      {
+        "observation_month": "2009-10",
+        "available_date": "2009-11-30",
+        "score": 45.7208,
+        "regime": "NEUTRAL",
+        "structural_support_score": 54.0392,
+        "observed_conditions_score": 45.7208
+      },
+      {
+        "observation_month": "2009-11",
+        "available_date": "2009-12-31",
+        "score": 47.1521,
+        "regime": "NEUTRAL",
+        "structural_support_score": 56.7675,
+        "observed_conditions_score": 47.1521
+      },
+      {
+        "observation_month": "2009-12",
+        "available_date": "2010-01-31",
+        "score": 49.3313,
+        "regime": "NEUTRAL",
+        "structural_support_score": 55.0755,
+        "observed_conditions_score": 49.3313
+      },
+      {
+        "observation_month": "2010-01",
+        "available_date": "2010-02-28",
+        "score": 51.7366,
+        "regime": "NEUTRAL",
+        "structural_support_score": 54.0735,
+        "observed_conditions_score": 51.7366
+      },
+      {
+        "observation_month": "2010-02",
+        "available_date": "2010-03-31",
+        "score": 51.7638,
+        "regime": "NEUTRAL",
+        "structural_support_score": 54.1994,
+        "observed_conditions_score": 51.7638
+      },
+      {
+        "observation_month": "2010-03",
+        "available_date": "2010-04-30",
+        "score": 53.7578,
+        "regime": "NEUTRAL",
+        "structural_support_score": 53.7578,
+        "observed_conditions_score": 54.5417
+      },
+      {
+        "observation_month": "2010-04",
+        "available_date": "2010-05-31",
+        "score": 53.2487,
+        "regime": "NEUTRAL",
+        "structural_support_score": 53.2487,
+        "observed_conditions_score": 56.2898
+      },
+      {
+        "observation_month": "2010-05",
+        "available_date": "2010-06-30",
+        "score": 50.8786,
+        "regime": "NEUTRAL",
+        "structural_support_score": 57.1717,
+        "observed_conditions_score": 50.8786
+      },
+      {
+        "observation_month": "2010-06",
+        "available_date": "2010-07-31",
+        "score": 48.9748,
+        "regime": "NEUTRAL",
+        "structural_support_score": 58.7688,
+        "observed_conditions_score": 48.9748
+      },
+      {
+        "observation_month": "2010-07",
+        "available_date": "2010-08-31",
+        "score": 51.8427,
+        "regime": "NEUTRAL",
+        "structural_support_score": 61.6117,
+        "observed_conditions_score": 51.8427
+      },
+      {
+        "observation_month": "2010-08",
+        "available_date": "2010-09-30",
+        "score": 53.1261,
+        "regime": "NEUTRAL",
+        "structural_support_score": 66.737,
+        "observed_conditions_score": 53.1261
+      },
+      {
+        "observation_month": "2010-09",
+        "available_date": "2010-10-31",
+        "score": 53.7371,
+        "regime": "NEUTRAL",
+        "structural_support_score": 67.9484,
+        "observed_conditions_score": 53.7371
+      },
+      {
+        "observation_month": "2010-10",
+        "available_date": "2010-11-30",
+        "score": 55.6588,
+        "regime": "NEUTRAL",
+        "structural_support_score": 71.8468,
+        "observed_conditions_score": 55.6588
+      },
+      {
+        "observation_month": "2010-11",
+        "available_date": "2010-12-31",
+        "score": 56.6815,
+        "regime": "NEUTRAL",
+        "structural_support_score": 69.4816,
+        "observed_conditions_score": 56.6815
+      },
+      {
+        "observation_month": "2010-12",
+        "available_date": "2011-01-31",
+        "score": 57.7171,
+        "regime": "NEUTRAL",
+        "structural_support_score": 61.1998,
+        "observed_conditions_score": 57.7171
+      },
+      {
+        "observation_month": "2011-01",
+        "available_date": "2011-02-28",
+        "score": 59.4117,
+        "regime": "NEUTRAL",
+        "structural_support_score": 60.6216,
+        "observed_conditions_score": 59.4117
+      },
+      {
+        "observation_month": "2011-02",
+        "available_date": "2011-03-31",
+        "score": 57.3868,
+        "regime": "NEUTRAL",
+        "structural_support_score": 57.3868,
+        "observed_conditions_score": 60.1892
+      },
+      {
+        "observation_month": "2011-03",
+        "available_date": "2011-04-30",
+        "score": 58.4091,
+        "regime": "NEUTRAL",
+        "structural_support_score": 60.5729,
+        "observed_conditions_score": 58.4091
+      },
+      {
+        "observation_month": "2011-04",
+        "available_date": "2011-05-31",
+        "score": 59.2783,
+        "regime": "NEUTRAL",
+        "structural_support_score": 60.8396,
+        "observed_conditions_score": 59.2783
+      },
+      {
+        "observation_month": "2011-05",
+        "available_date": "2011-06-30",
+        "score": 59.5391,
+        "regime": "NEUTRAL",
+        "structural_support_score": 63.8527,
+        "observed_conditions_score": 59.5391
+      },
+      {
+        "observation_month": "2011-06",
+        "available_date": "2011-07-31",
+        "score": 58.5424,
+        "regime": "NEUTRAL",
+        "structural_support_score": 65.3473,
+        "observed_conditions_score": 58.5424
+      },
+      {
+        "observation_month": "2011-07",
+        "available_date": "2011-08-31",
+        "score": 57.6855,
+        "regime": "NEUTRAL",
+        "structural_support_score": 65.8564,
+        "observed_conditions_score": 57.6855
+      },
+      {
+        "observation_month": "2011-08",
+        "available_date": "2011-09-30",
+        "score": 52.003,
+        "regime": "NEUTRAL",
+        "structural_support_score": 72.174,
+        "observed_conditions_score": 52.003
+      },
+      {
+        "observation_month": "2011-09",
+        "available_date": "2011-10-31",
+        "score": 48.6007,
+        "regime": "NEUTRAL",
+        "structural_support_score": 72.9513,
+        "observed_conditions_score": 48.6007
+      },
+      {
+        "observation_month": "2011-10",
+        "available_date": "2011-11-30",
+        "score": 49.4836,
+        "regime": "NEUTRAL",
+        "structural_support_score": 70.6686,
+        "observed_conditions_score": 49.4836
+      },
+      {
+        "observation_month": "2011-11",
+        "available_date": "2011-12-31",
+        "score": 49.6908,
+        "regime": "NEUTRAL",
+        "structural_support_score": 72.2565,
+        "observed_conditions_score": 49.6908
+      },
+      {
+        "observation_month": "2011-12",
+        "available_date": "2012-01-31",
+        "score": 49.3693,
+        "regime": "NEUTRAL",
+        "structural_support_score": 71.8186,
+        "observed_conditions_score": 49.3693
+      },
+      {
+        "observation_month": "2012-01",
+        "available_date": "2012-02-29",
+        "score": 52.4861,
+        "regime": "NEUTRAL",
+        "structural_support_score": 72.6715,
+        "observed_conditions_score": 52.4861
+      },
+      {
+        "observation_month": "2012-02",
+        "available_date": "2012-03-31",
+        "score": 55.2385,
+        "regime": "NEUTRAL",
+        "structural_support_score": 73.8409,
+        "observed_conditions_score": 55.2385
+      },
+      {
+        "observation_month": "2012-03",
+        "available_date": "2012-04-30",
+        "score": 56.4174,
+        "regime": "NEUTRAL",
+        "structural_support_score": 71.3437,
+        "observed_conditions_score": 56.4174
+      },
+      {
+        "observation_month": "2012-04",
+        "available_date": "2012-05-31",
+        "score": 56.0099,
+        "regime": "NEUTRAL",
+        "structural_support_score": 72.0522,
+        "observed_conditions_score": 56.0099
+      },
+      {
+        "observation_month": "2012-05",
+        "available_date": "2012-06-30",
+        "score": 54.1284,
+        "regime": "NEUTRAL",
+        "structural_support_score": 73.3099,
+        "observed_conditions_score": 54.1284
+      },
+      {
+        "observation_month": "2012-06",
+        "available_date": "2012-07-31",
+        "score": 52.7068,
+        "regime": "NEUTRAL",
+        "structural_support_score": 74.0796,
+        "observed_conditions_score": 52.7068
+      },
+      {
+        "observation_month": "2012-07",
+        "available_date": "2012-08-31",
+        "score": 54.6578,
+        "regime": "NEUTRAL",
+        "structural_support_score": 74.9134,
+        "observed_conditions_score": 54.6578
+      },
+      {
+        "observation_month": "2012-08",
+        "available_date": "2012-09-30",
+        "score": 56.357,
+        "regime": "NEUTRAL",
+        "structural_support_score": 73.3782,
+        "observed_conditions_score": 56.357
+      },
+      {
+        "observation_month": "2012-09",
+        "available_date": "2012-10-31",
+        "score": 58.1783,
+        "regime": "NEUTRAL",
+        "structural_support_score": 73.6511,
+        "observed_conditions_score": 58.1783
+      },
+      {
+        "observation_month": "2012-10",
+        "available_date": "2012-11-30",
+        "score": 59.5123,
+        "regime": "NEUTRAL",
+        "structural_support_score": 73.2361,
+        "observed_conditions_score": 59.5123
+      },
+      {
+        "observation_month": "2012-11",
+        "available_date": "2012-12-31",
+        "score": 59.215,
+        "regime": "NEUTRAL",
+        "structural_support_score": 72.9898,
+        "observed_conditions_score": 59.215
+      },
+      {
+        "observation_month": "2012-12",
+        "available_date": "2013-01-31",
+        "score": 59.5571,
+        "regime": "NEUTRAL",
+        "structural_support_score": 72.0605,
+        "observed_conditions_score": 59.5571
+      },
+      {
+        "observation_month": "2013-01",
+        "available_date": "2013-02-28",
+        "score": 60.3288,
+        "regime": "SUPPORTIVE",
+        "structural_support_score": 69.9674,
+        "observed_conditions_score": 60.3288
+      },
+      {
+        "observation_month": "2013-02",
+        "available_date": "2013-03-31",
+        "score": 60.5753,
+        "regime": "SUPPORTIVE",
+        "structural_support_score": 68.9988,
+        "observed_conditions_score": 60.5753
+      },
+      {
+        "observation_month": "2013-03",
+        "available_date": "2013-04-30",
+        "score": 61.6987,
+        "regime": "SUPPORTIVE",
+        "structural_support_score": 69.0941,
+        "observed_conditions_score": 61.6987
+      },
+      {
+        "observation_month": "2013-04",
+        "available_date": "2013-05-31",
+        "score": 62.6416,
+        "regime": "SUPPORTIVE",
+        "structural_support_score": 70.1369,
+        "observed_conditions_score": 62.6416
+      },
+      {
+        "observation_month": "2013-05",
+        "available_date": "2013-06-30",
+        "score": 63.1415,
+        "regime": "SUPPORTIVE",
+        "structural_support_score": 67.6953,
+        "observed_conditions_score": 63.1415
+      },
+      {
+        "observation_month": "2013-06",
+        "available_date": "2013-07-31",
+        "score": 61.1441,
+        "regime": "SUPPORTIVE",
+        "structural_support_score": 61.9663,
+        "observed_conditions_score": 61.1441
+      },
+      {
+        "observation_month": "2013-07",
+        "available_date": "2013-08-31",
+        "score": 59.3243,
+        "regime": "NEUTRAL",
+        "structural_support_score": 59.3243,
+        "observed_conditions_score": 61.3278
+      },
+      {
+        "observation_month": "2013-08",
+        "available_date": "2013-09-30",
+        "score": 58.012,
+        "regime": "NEUTRAL",
+        "structural_support_score": 58.012,
+        "observed_conditions_score": 62.1032
+      },
+      {
+        "observation_month": "2013-09",
+        "available_date": "2013-10-31",
+        "score": 56.8577,
+        "regime": "NEUTRAL",
+        "structural_support_score": 56.8577,
+        "observed_conditions_score": 61.9847
+      },
+      {
+        "observation_month": "2013-10",
+        "available_date": "2013-11-30",
+        "score": 59.2827,
+        "regime": "NEUTRAL",
+        "structural_support_score": 59.2827,
+        "observed_conditions_score": 62.4763
+      },
+      {
+        "observation_month": "2013-11",
+        "available_date": "2013-12-31",
+        "score": 58.5912,
+        "regime": "NEUTRAL",
+        "structural_support_score": 58.5912,
+        "observed_conditions_score": 63.6322
+      },
+      {
+        "observation_month": "2013-12",
+        "available_date": "2014-01-31",
+        "score": 56.5728,
+        "regime": "NEUTRAL",
+        "structural_support_score": 56.5728,
+        "observed_conditions_score": 64.2535
+      },
+      {
+        "observation_month": "2014-01",
+        "available_date": "2014-02-28",
+        "score": 56.7636,
+        "regime": "NEUTRAL",
+        "structural_support_score": 56.7636,
+        "observed_conditions_score": 64.3015
+      },
+      {
+        "observation_month": "2014-02",
+        "available_date": "2014-03-31",
+        "score": 57.9557,
+        "regime": "NEUTRAL",
+        "structural_support_score": 57.9557,
+        "observed_conditions_score": 64.1427
+      },
+      {
+        "observation_month": "2014-03",
+        "available_date": "2014-04-30",
+        "score": 57.4441,
+        "regime": "NEUTRAL",
+        "structural_support_score": 57.4441,
+        "observed_conditions_score": 63.8158
+      },
+      {
+        "observation_month": "2014-04",
+        "available_date": "2014-05-31",
+        "score": 57.0331,
+        "regime": "NEUTRAL",
+        "structural_support_score": 57.0331,
+        "observed_conditions_score": 63.2056
+      },
+      {
+        "observation_month": "2014-05",
+        "available_date": "2014-06-30",
+        "score": 58.5309,
+        "regime": "NEUTRAL",
+        "structural_support_score": 58.5309,
+        "observed_conditions_score": 63.0479
+      },
+      {
+        "observation_month": "2014-06",
+        "available_date": "2014-07-31",
+        "score": 58.2181,
+        "regime": "NEUTRAL",
+        "structural_support_score": 58.2181,
+        "observed_conditions_score": 63.6594
+      },
+      {
+        "observation_month": "2014-07",
+        "available_date": "2014-08-31",
+        "score": 58.49,
+        "regime": "NEUTRAL",
+        "structural_support_score": 58.49,
+        "observed_conditions_score": 62.8712
+      },
+      {
+        "observation_month": "2014-08",
+        "available_date": "2014-09-30",
+        "score": 59.0789,
+        "regime": "NEUTRAL",
+        "structural_support_score": 59.0789,
+        "observed_conditions_score": 62.4428
+      },
+      {
+        "observation_month": "2014-09",
+        "available_date": "2014-10-31",
+        "score": 57.0761,
+        "regime": "NEUTRAL",
+        "structural_support_score": 57.0761,
+        "observed_conditions_score": 62.426
+      },
+      {
+        "observation_month": "2014-10",
+        "available_date": "2014-11-30",
+        "score": 58.5117,
+        "regime": "NEUTRAL",
+        "structural_support_score": 58.5117,
+        "observed_conditions_score": 61.4075
+      },
+      {
+        "observation_month": "2014-11",
+        "available_date": "2014-12-31",
+        "score": 57.9595,
+        "regime": "NEUTRAL",
+        "structural_support_score": 57.9595,
+        "observed_conditions_score": 61.7993
+      },
+      {
+        "observation_month": "2014-12",
+        "available_date": "2015-01-31",
+        "score": 57.9432,
+        "regime": "NEUTRAL",
+        "structural_support_score": 57.9432,
+        "observed_conditions_score": 60.622
+      },
+      {
+        "observation_month": "2015-01",
+        "available_date": "2015-02-28",
+        "score": 59.0847,
+        "regime": "NEUTRAL",
+        "structural_support_score": 60.5133,
+        "observed_conditions_score": 59.0847
+      },
+      {
+        "observation_month": "2015-02",
+        "available_date": "2015-03-31",
+        "score": 58.9023,
+        "regime": "NEUTRAL",
+        "structural_support_score": 59.687,
+        "observed_conditions_score": 58.9023
+      },
+      {
+        "observation_month": "2015-03",
+        "available_date": "2015-04-30",
+        "score": 59.2357,
+        "regime": "NEUTRAL",
+        "structural_support_score": 59.2911,
+        "observed_conditions_score": 59.2357
+      },
+      {
+        "observation_month": "2015-04",
+        "available_date": "2015-05-31",
+        "score": 59.3511,
+        "regime": "NEUTRAL",
+        "structural_support_score": 60.9379,
+        "observed_conditions_score": 59.3511
+      },
+      {
+        "observation_month": "2015-05",
+        "available_date": "2015-06-30",
+        "score": 58.0187,
+        "regime": "NEUTRAL",
+        "structural_support_score": 58.0187,
+        "observed_conditions_score": 59.0516
+      },
+      {
+        "observation_month": "2015-06",
+        "available_date": "2015-07-31",
+        "score": 56.0438,
+        "regime": "NEUTRAL",
+        "structural_support_score": 56.0438,
+        "observed_conditions_score": 58.9295
+      },
+      {
+        "observation_month": "2015-07",
+        "available_date": "2015-08-31",
+        "score": 56.2312,
+        "regime": "NEUTRAL",
+        "structural_support_score": 56.2312,
+        "observed_conditions_score": 58.2942
+      },
+      {
+        "observation_month": "2015-08",
+        "available_date": "2015-09-30",
+        "score": 56.7762,
+        "regime": "NEUTRAL",
+        "structural_support_score": 56.7762,
+        "observed_conditions_score": 57.0413
+      },
+      {
+        "observation_month": "2015-09",
+        "available_date": "2015-10-31",
+        "score": 55.949,
+        "regime": "NEUTRAL",
+        "structural_support_score": 55.949,
+        "observed_conditions_score": 55.986
+      },
+      {
+        "observation_month": "2015-10",
+        "available_date": "2015-11-30",
+        "score": 56.7819,
+        "regime": "NEUTRAL",
+        "structural_support_score": 57.0597,
+        "observed_conditions_score": 56.7819
+      },
+      {
+        "observation_month": "2015-11",
+        "available_date": "2015-12-31",
+        "score": 55.253,
+        "regime": "NEUTRAL",
+        "structural_support_score": 55.253,
+        "observed_conditions_score": 57.1648
+      },
+      {
+        "observation_month": "2015-12",
+        "available_date": "2016-01-31",
+        "score": 54.9738,
+        "regime": "NEUTRAL",
+        "structural_support_score": 54.9738,
+        "observed_conditions_score": 55.3432
+      },
+      {
+        "observation_month": "2016-01",
+        "available_date": "2016-02-29",
+        "score": 53.9908,
+        "regime": "NEUTRAL",
+        "structural_support_score": 55.9192,
+        "observed_conditions_score": 53.9908
+      },
+      {
+        "observation_month": "2016-02",
+        "available_date": "2016-03-31",
+        "score": 53.5094,
+        "regime": "NEUTRAL",
+        "structural_support_score": 58.6503,
+        "observed_conditions_score": 53.5094
+      },
+      {
+        "observation_month": "2016-03",
+        "available_date": "2016-04-30",
+        "score": 54.7016,
+        "regime": "NEUTRAL",
+        "structural_support_score": 58.6463,
+        "observed_conditions_score": 54.7016
+      },
+      {
+        "observation_month": "2016-04",
+        "available_date": "2016-05-31",
+        "score": 54.7797,
+        "regime": "NEUTRAL",
+        "structural_support_score": 59.668,
+        "observed_conditions_score": 54.7797
+      },
+      {
+        "observation_month": "2016-05",
+        "available_date": "2016-06-30",
+        "score": 54.5867,
+        "regime": "NEUTRAL",
+        "structural_support_score": 59.3032,
+        "observed_conditions_score": 54.5867
+      },
+      {
+        "observation_month": "2016-06",
+        "available_date": "2016-07-31",
+        "score": 54.0075,
+        "regime": "NEUTRAL",
+        "structural_support_score": 60.1532,
+        "observed_conditions_score": 54.0075
+      },
+      {
+        "observation_month": "2016-07",
+        "available_date": "2016-08-31",
+        "score": 53.8603,
+        "regime": "NEUTRAL",
+        "structural_support_score": 61.4613,
+        "observed_conditions_score": 53.8603
+      },
+      {
+        "observation_month": "2016-08",
+        "available_date": "2016-09-30",
+        "score": 53.9161,
+        "regime": "NEUTRAL",
+        "structural_support_score": 60.7203,
+        "observed_conditions_score": 53.9161
+      },
+      {
+        "observation_month": "2016-09",
+        "available_date": "2016-10-31",
+        "score": 53.0243,
+        "regime": "NEUTRAL",
+        "structural_support_score": 59.7318,
+        "observed_conditions_score": 53.0243
+      },
+      {
+        "observation_month": "2016-10",
+        "available_date": "2016-11-30",
+        "score": 53.7702,
+        "regime": "NEUTRAL",
+        "structural_support_score": 59.127,
+        "observed_conditions_score": 53.7702
+      },
+      {
+        "observation_month": "2016-11",
+        "available_date": "2016-12-31",
+        "score": 55.7397,
+        "regime": "NEUTRAL",
+        "structural_support_score": 56.3677,
+        "observed_conditions_score": 55.7397
+      },
+      {
+        "observation_month": "2016-12",
+        "available_date": "2017-01-31",
+        "score": 53.1609,
+        "regime": "NEUTRAL",
+        "structural_support_score": 53.1609,
+        "observed_conditions_score": 56.5886
+      },
+      {
+        "observation_month": "2017-01",
+        "available_date": "2017-02-28",
+        "score": 54.2014,
+        "regime": "NEUTRAL",
+        "structural_support_score": 54.2014,
+        "observed_conditions_score": 56.591
+      },
+      {
+        "observation_month": "2017-02",
+        "available_date": "2017-03-31",
+        "score": 54.4274,
+        "regime": "NEUTRAL",
+        "structural_support_score": 54.4274,
+        "observed_conditions_score": 56.8266
+      },
+      {
+        "observation_month": "2017-03",
+        "available_date": "2017-04-30",
+        "score": 54.2175,
+        "regime": "NEUTRAL",
+        "structural_support_score": 54.2175,
+        "observed_conditions_score": 57.1767
+      },
+      {
+        "observation_month": "2017-04",
+        "available_date": "2017-05-31",
+        "score": 55.9825,
+        "regime": "NEUTRAL",
+        "structural_support_score": 55.9825,
+        "observed_conditions_score": 57.4317
+      },
+      {
+        "observation_month": "2017-05",
+        "available_date": "2017-06-30",
+        "score": 55.7806,
+        "regime": "NEUTRAL",
+        "structural_support_score": 55.7806,
+        "observed_conditions_score": 57.9888
+      },
+      {
+        "observation_month": "2017-06",
+        "available_date": "2017-07-31",
+        "score": 56.7788,
+        "regime": "NEUTRAL",
+        "structural_support_score": 56.7788,
+        "observed_conditions_score": 58.6031
+      },
+      {
+        "observation_month": "2017-07",
+        "available_date": "2017-08-31",
+        "score": 55.8046,
+        "regime": "NEUTRAL",
+        "structural_support_score": 55.8046,
+        "observed_conditions_score": 59.2573
+      },
+      {
+        "observation_month": "2017-08",
+        "available_date": "2017-09-30",
+        "score": 56.7465,
+        "regime": "NEUTRAL",
+        "structural_support_score": 56.7465,
+        "observed_conditions_score": 58.704
+      },
+      {
+        "observation_month": "2017-09",
+        "available_date": "2017-10-31",
+        "score": 56.8962,
+        "regime": "NEUTRAL",
+        "structural_support_score": 56.8962,
+        "observed_conditions_score": 57.9895
+      },
+      {
+        "observation_month": "2017-10",
+        "available_date": "2017-11-30",
+        "score": 55.3186,
+        "regime": "NEUTRAL",
+        "structural_support_score": 55.3186,
+        "observed_conditions_score": 58.5772
+      },
+      {
+        "observation_month": "2017-11",
+        "available_date": "2017-12-31",
+        "score": 55.5564,
+        "regime": "NEUTRAL",
+        "structural_support_score": 55.5564,
+        "observed_conditions_score": 59.0348
+      },
+      {
+        "observation_month": "2017-12",
+        "available_date": "2018-01-31",
+        "score": 55.1753,
+        "regime": "NEUTRAL",
+        "structural_support_score": 55.1753,
+        "observed_conditions_score": 58.9087
+      },
+      {
+        "observation_month": "2018-01",
+        "available_date": "2018-02-28",
+        "score": 54.0884,
+        "regime": "NEUTRAL",
+        "structural_support_score": 54.0884,
+        "observed_conditions_score": 59.0562
+      },
+      {
+        "observation_month": "2018-02",
+        "available_date": "2018-03-31",
+        "score": 51.1135,
+        "regime": "NEUTRAL",
+        "structural_support_score": 51.1135,
+        "observed_conditions_score": 57.8171
+      },
+      {
+        "observation_month": "2018-03",
+        "available_date": "2018-04-30",
+        "score": 51.104,
+        "regime": "NEUTRAL",
+        "structural_support_score": 51.104,
+        "observed_conditions_score": 56.4132
+      },
+      {
+        "observation_month": "2018-04",
+        "available_date": "2018-05-31",
+        "score": 50.9841,
+        "regime": "NEUTRAL",
+        "structural_support_score": 50.9841,
+        "observed_conditions_score": 56.0894
+      },
+      {
+        "observation_month": "2018-05",
+        "available_date": "2018-06-30",
+        "score": 50.0205,
+        "regime": "NEUTRAL",
+        "structural_support_score": 50.0205,
+        "observed_conditions_score": 56.9081
+      },
+      {
+        "observation_month": "2018-06",
+        "available_date": "2018-07-31",
+        "score": 50.5505,
+        "regime": "NEUTRAL",
+        "structural_support_score": 50.5505,
+        "observed_conditions_score": 56.4638
+      },
+      {
+        "observation_month": "2018-07",
+        "available_date": "2018-08-31",
+        "score": 50.8884,
+        "regime": "NEUTRAL",
+        "structural_support_score": 50.8884,
+        "observed_conditions_score": 56.5144
+      },
+      {
+        "observation_month": "2018-08",
+        "available_date": "2018-09-30",
+        "score": 51.126,
+        "regime": "NEUTRAL",
+        "structural_support_score": 51.126,
+        "observed_conditions_score": 57.3411
+      },
+      {
+        "observation_month": "2018-09",
+        "available_date": "2018-10-31",
+        "score": 50.138,
+        "regime": "NEUTRAL",
+        "structural_support_score": 50.138,
+        "observed_conditions_score": 57.514
+      },
+      {
+        "observation_month": "2018-10",
+        "available_date": "2018-11-30",
+        "score": 48.1939,
+        "regime": "NEUTRAL",
+        "structural_support_score": 48.1939,
+        "observed_conditions_score": 56.7982
+      },
+      {
+        "observation_month": "2018-11",
+        "available_date": "2018-12-31",
+        "score": 46.9667,
+        "regime": "NEUTRAL",
+        "structural_support_score": 46.9667,
+        "observed_conditions_score": 55.496
+      },
+      {
+        "observation_month": "2018-12",
+        "available_date": "2019-01-31",
+        "score": 47.259,
+        "regime": "NEUTRAL",
+        "structural_support_score": 47.259,
+        "observed_conditions_score": 52.9543
+      },
+      {
+        "observation_month": "2019-01",
+        "available_date": "2019-02-28",
+        "score": 46.787,
+        "regime": "NEUTRAL",
+        "structural_support_score": 46.787,
+        "observed_conditions_score": 53.979
+      },
+      {
+        "observation_month": "2019-02",
+        "available_date": "2019-03-31",
+        "score": 50.1209,
+        "regime": "NEUTRAL",
+        "structural_support_score": 50.1209,
+        "observed_conditions_score": 56.4537
+      },
+      {
+        "observation_month": "2019-03",
+        "available_date": "2019-04-30",
+        "score": 53.4699,
+        "regime": "NEUTRAL",
+        "structural_support_score": 53.4699,
+        "observed_conditions_score": 58.7208
+      },
+      {
+        "observation_month": "2019-04",
+        "available_date": "2019-05-31",
+        "score": 52.7017,
+        "regime": "NEUTRAL",
+        "structural_support_score": 52.7017,
+        "observed_conditions_score": 60.3187
+      },
+      {
+        "observation_month": "2019-05",
+        "available_date": "2019-06-30",
+        "score": 53.9739,
+        "regime": "NEUTRAL",
+        "structural_support_score": 53.9739,
+        "observed_conditions_score": 60.2072
+      },
+      {
+        "observation_month": "2019-06",
+        "available_date": "2019-07-31",
+        "score": 56.2291,
+        "regime": "NEUTRAL",
+        "structural_support_score": 56.2291,
+        "observed_conditions_score": 59.1685
+      },
+      {
+        "observation_month": "2019-07",
+        "available_date": "2019-08-31",
+        "score": 58.9494,
+        "regime": "NEUTRAL",
+        "structural_support_score": 59.9537,
+        "observed_conditions_score": 58.9494
+      },
+      {
+        "observation_month": "2019-08",
+        "available_date": "2019-09-30",
+        "score": 55.5087,
+        "regime": "NEUTRAL",
+        "structural_support_score": 61.4095,
+        "observed_conditions_score": 55.5087
+      },
+      {
+        "observation_month": "2019-09",
+        "available_date": "2019-10-31",
+        "score": 54.2659,
+        "regime": "NEUTRAL",
+        "structural_support_score": 58.2338,
+        "observed_conditions_score": 54.2659
+      },
+      {
+        "observation_month": "2019-10",
+        "available_date": "2019-11-30",
+        "score": 53.5722,
+        "regime": "NEUTRAL",
+        "structural_support_score": 58.5219,
+        "observed_conditions_score": 53.5722
+      },
+      {
+        "observation_month": "2019-11",
+        "available_date": "2019-12-31",
+        "score": 57.0891,
+        "regime": "NEUTRAL",
+        "structural_support_score": 60.262,
+        "observed_conditions_score": 57.0891
+      },
+      {
+        "observation_month": "2019-12",
+        "available_date": "2020-01-31",
+        "score": 53.3906,
+        "regime": "NEUTRAL",
+        "structural_support_score": 66.3631,
+        "observed_conditions_score": 53.3906
+      },
+      {
+        "observation_month": "2020-01",
+        "available_date": "2020-02-29",
+        "score": 57.1726,
+        "regime": "NEUTRAL",
+        "structural_support_score": 64.783,
+        "observed_conditions_score": 57.1726
+      },
+      {
+        "observation_month": "2020-02",
+        "available_date": "2020-03-31",
+        "score": 56.0142,
+        "regime": "NEUTRAL",
+        "structural_support_score": 66.4307,
+        "observed_conditions_score": 56.0142
+      },
+      {
+        "observation_month": "2020-03",
+        "available_date": "2020-04-30",
+        "score": 2.248,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 64.0235,
+        "observed_conditions_score": 2.248
+      },
+      {
+        "observation_month": "2020-04",
+        "available_date": "2020-05-31",
+        "score": 0,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 67.4022,
+        "observed_conditions_score": 0
+      },
+      {
+        "observation_month": "2020-05",
+        "available_date": "2020-06-30",
+        "score": 23.6285,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 73.1868,
+        "observed_conditions_score": 23.6285
+      },
+      {
+        "observation_month": "2020-06",
+        "available_date": "2020-07-31",
+        "score": 47.7455,
+        "regime": "NEUTRAL",
+        "structural_support_score": 75.0244,
+        "observed_conditions_score": 47.7455
+      },
+      {
+        "observation_month": "2020-07",
+        "available_date": "2020-08-31",
+        "score": 51.0239,
+        "regime": "NEUTRAL",
+        "structural_support_score": 65.2393,
+        "observed_conditions_score": 51.0239
+      },
+      {
+        "observation_month": "2020-08",
+        "available_date": "2020-09-30",
+        "score": 54.6336,
+        "regime": "NEUTRAL",
+        "structural_support_score": 67.8169,
+        "observed_conditions_score": 54.6336
+      },
+      {
+        "observation_month": "2020-09",
+        "available_date": "2020-10-31",
+        "score": 61.215,
+        "regime": "SUPPORTIVE",
+        "structural_support_score": 71.2642,
+        "observed_conditions_score": 61.215
+      },
+      {
+        "observation_month": "2020-10",
+        "available_date": "2020-11-30",
+        "score": 53.8779,
+        "regime": "NEUTRAL",
+        "structural_support_score": 71.0142,
+        "observed_conditions_score": 53.8779
+      },
+      {
+        "observation_month": "2020-11",
+        "available_date": "2020-12-31",
+        "score": 52.3955,
+        "regime": "NEUTRAL",
+        "structural_support_score": 68.7737,
+        "observed_conditions_score": 52.3955
+      },
+      {
+        "observation_month": "2020-12",
+        "available_date": "2021-01-31",
+        "score": 53.3358,
+        "regime": "NEUTRAL",
+        "structural_support_score": 69.5969,
+        "observed_conditions_score": 53.3358
+      },
+      {
+        "observation_month": "2021-01",
+        "available_date": "2021-02-28",
+        "score": 54.8732,
+        "regime": "NEUTRAL",
+        "structural_support_score": 68.9304,
+        "observed_conditions_score": 54.8732
+      },
+      {
+        "observation_month": "2021-02",
+        "available_date": "2021-03-31",
+        "score": 58.8842,
+        "regime": "NEUTRAL",
+        "structural_support_score": 67.808,
+        "observed_conditions_score": 58.8842
+      },
+      {
+        "observation_month": "2021-03",
+        "available_date": "2021-04-30",
+        "score": 59.3044,
+        "regime": "NEUTRAL",
+        "structural_support_score": 66.9527,
+        "observed_conditions_score": 59.3044
+      },
+      {
+        "observation_month": "2021-04",
+        "available_date": "2021-05-31",
+        "score": 60.3703,
+        "regime": "SUPPORTIVE",
+        "structural_support_score": 66.3613,
+        "observed_conditions_score": 60.3703
+      },
+      {
+        "observation_month": "2021-05",
+        "available_date": "2021-06-30",
+        "score": 60.6477,
+        "regime": "SUPPORTIVE",
+        "structural_support_score": 65.2687,
+        "observed_conditions_score": 60.6477
+      },
+      {
+        "observation_month": "2021-06",
+        "available_date": "2021-07-31",
+        "score": 61.7373,
+        "regime": "SUPPORTIVE",
+        "structural_support_score": 61.7373,
+        "observed_conditions_score": 62.8084
+      },
+      {
+        "observation_month": "2021-07",
+        "available_date": "2021-08-31",
+        "score": 62.8663,
+        "regime": "SUPPORTIVE",
+        "structural_support_score": 66.018,
+        "observed_conditions_score": 62.8663
+      },
+      {
+        "observation_month": "2021-08",
+        "available_date": "2021-09-30",
+        "score": 61.7472,
+        "regime": "SUPPORTIVE",
+        "structural_support_score": 67.5714,
+        "observed_conditions_score": 61.7472
+      },
+      {
+        "observation_month": "2021-09",
+        "available_date": "2021-10-31",
+        "score": 64.6821,
+        "regime": "SUPPORTIVE",
+        "structural_support_score": 66.4967,
+        "observed_conditions_score": 64.6821
+      },
+      {
+        "observation_month": "2021-10",
+        "available_date": "2021-11-30",
+        "score": 61.6585,
+        "regime": "SUPPORTIVE",
+        "structural_support_score": 61.6585,
+        "observed_conditions_score": 61.7528
+      },
+      {
+        "observation_month": "2021-11",
+        "available_date": "2021-12-31",
+        "score": 53.3679,
+        "regime": "NEUTRAL",
+        "structural_support_score": 59.1453,
+        "observed_conditions_score": 53.3679
+      },
+      {
+        "observation_month": "2021-12",
+        "available_date": "2022-01-31",
+        "score": 48.823,
+        "regime": "NEUTRAL",
+        "structural_support_score": 57.8639,
+        "observed_conditions_score": 48.823
+      },
+      {
+        "observation_month": "2022-01",
+        "available_date": "2022-02-28",
+        "score": 50.5585,
+        "regime": "NEUTRAL",
+        "structural_support_score": 52.2348,
+        "observed_conditions_score": 50.5585
+      },
+      {
+        "observation_month": "2022-02",
+        "available_date": "2022-03-31",
+        "score": 42.8474,
+        "regime": "NEUTRAL",
+        "structural_support_score": 47.6854,
+        "observed_conditions_score": 42.8474
+      },
+      {
+        "observation_month": "2022-03",
+        "available_date": "2022-04-30",
+        "score": 27.6193,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 44.647,
+        "observed_conditions_score": 27.6193
+      },
+      {
+        "observation_month": "2022-04",
+        "available_date": "2022-05-31",
+        "score": 27.8226,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 35.5566,
+        "observed_conditions_score": 27.8226
+      },
+      {
+        "observation_month": "2022-05",
+        "available_date": "2022-06-30",
+        "score": 17.4042,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 30.3285,
+        "observed_conditions_score": 17.4042
+      },
+      {
+        "observation_month": "2022-06",
+        "available_date": "2022-07-31",
+        "score": 9.6909,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 24.594,
+        "observed_conditions_score": 9.6909
+      },
+      {
+        "observation_month": "2022-07",
+        "available_date": "2022-08-31",
+        "score": 12.8706,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 33.982,
+        "observed_conditions_score": 12.8706
+      },
+      {
+        "observation_month": "2022-08",
+        "available_date": "2022-09-30",
+        "score": 22.2611,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 38.7371,
+        "observed_conditions_score": 22.2611
+      },
+      {
+        "observation_month": "2022-09",
+        "available_date": "2022-10-31",
+        "score": 16.9942,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 28.1711,
+        "observed_conditions_score": 16.9942
+      },
+      {
+        "observation_month": "2022-10",
+        "available_date": "2022-11-30",
+        "score": 11.2267,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 21.7919,
+        "observed_conditions_score": 11.2267
+      },
+      {
+        "observation_month": "2022-11",
+        "available_date": "2022-12-31",
+        "score": 20.1528,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 27.9591,
+        "observed_conditions_score": 20.1528
+      },
+      {
+        "observation_month": "2022-12",
+        "available_date": "2023-01-31",
+        "score": 23.626,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 34.271,
+        "observed_conditions_score": 23.626
+      },
+      {
+        "observation_month": "2023-01",
+        "available_date": "2023-02-28",
+        "score": 31.4874,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 37.6574,
+        "observed_conditions_score": 31.4874
+      },
+      {
+        "observation_month": "2023-02",
+        "available_date": "2023-03-31",
+        "score": 33.8485,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 35.1511,
+        "observed_conditions_score": 33.8485
+      },
+      {
+        "observation_month": "2023-03",
+        "available_date": "2023-04-30",
+        "score": 21.3528,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 37.9453,
+        "observed_conditions_score": 21.3528
+      },
+      {
+        "observation_month": "2023-04",
+        "available_date": "2023-05-31",
+        "score": 26.106,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 39.8631,
+        "observed_conditions_score": 26.106
+      },
+      {
+        "observation_month": "2023-05",
+        "available_date": "2023-06-30",
+        "score": 30.7996,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 41.8608,
+        "observed_conditions_score": 30.7996
+      },
+      {
+        "observation_month": "2023-06",
+        "available_date": "2023-07-31",
+        "score": 31.1263,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 34.9018,
+        "observed_conditions_score": 31.1263
+      },
+      {
+        "observation_month": "2023-07",
+        "available_date": "2023-08-31",
+        "score": 33.0288,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 36.6945,
+        "observed_conditions_score": 33.0288
+      },
+      {
+        "observation_month": "2023-08",
+        "available_date": "2023-09-30",
+        "score": 33.449,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 33.449,
+        "observed_conditions_score": 35.2203
+      },
+      {
+        "observation_month": "2023-09",
+        "available_date": "2023-10-31",
+        "score": 31.2371,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 31.2371,
+        "observed_conditions_score": 34.2012
+      },
+      {
+        "observation_month": "2023-10",
+        "available_date": "2023-11-30",
+        "score": 26.6838,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 26.6838,
+        "observed_conditions_score": 31.9583
+      },
+      {
+        "observation_month": "2023-11",
+        "available_date": "2023-12-31",
+        "score": 32.2745,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 32.2745,
+        "observed_conditions_score": 36.3559
+      },
+      {
+        "observation_month": "2023-12",
+        "available_date": "2024-01-31",
+        "score": 39.9057,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 39.9057,
+        "observed_conditions_score": 41.0941
+      },
+      {
+        "observation_month": "2024-01",
+        "available_date": "2024-02-29",
+        "score": 41.1186,
+        "regime": "NEUTRAL",
+        "structural_support_score": 41.1186,
+        "observed_conditions_score": 45.8691
+      },
+      {
+        "observation_month": "2024-02",
+        "available_date": "2024-03-31",
+        "score": 38.5844,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 38.5844,
+        "observed_conditions_score": 47.8424
+      },
+      {
+        "observation_month": "2024-03",
+        "available_date": "2024-04-30",
+        "score": 39.1862,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 39.1862,
+        "observed_conditions_score": 51.123
+      },
+      {
+        "observation_month": "2024-04",
+        "available_date": "2024-05-31",
+        "score": 33.5077,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 33.5077,
+        "observed_conditions_score": 50.3827
+      },
+      {
+        "observation_month": "2024-05",
+        "available_date": "2024-06-30",
+        "score": 34.6159,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 34.6159,
+        "observed_conditions_score": 50.6046
+      },
+      {
+        "observation_month": "2024-06",
+        "available_date": "2024-07-31",
+        "score": 35.4961,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 35.4961,
+        "observed_conditions_score": 46.8334
+      },
+      {
+        "observation_month": "2024-07",
+        "available_date": "2024-08-31",
+        "score": 37.0574,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 37.0574,
+        "observed_conditions_score": 44.2909
+      },
+      {
+        "observation_month": "2024-08",
+        "available_date": "2024-09-30",
+        "score": 40.4936,
+        "regime": "NEUTRAL",
+        "structural_support_score": 40.4936,
+        "observed_conditions_score": 45.6071
+      },
+      {
+        "observation_month": "2024-09",
+        "available_date": "2024-10-31",
+        "score": 42.9841,
+        "regime": "NEUTRAL",
+        "structural_support_score": 42.9841,
+        "observed_conditions_score": 52.7177
+      },
+      {
+        "observation_month": "2024-10",
+        "available_date": "2024-11-30",
+        "score": 39.836,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 39.836,
+        "observed_conditions_score": 56.1552
+      },
+      {
+        "observation_month": "2024-11",
+        "available_date": "2024-12-31",
+        "score": 37.0053,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 37.0053,
+        "observed_conditions_score": 59.513
+      },
+      {
+        "observation_month": "2024-12",
+        "available_date": "2025-01-31",
+        "score": 37.6568,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 37.6568,
+        "observed_conditions_score": 58.8998
+      },
+      {
+        "observation_month": "2025-01",
+        "available_date": "2025-02-28",
+        "score": 34.6627,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 34.6627,
+        "observed_conditions_score": 59.2611
+      },
+      {
+        "observation_month": "2025-02",
+        "available_date": "2025-03-31",
+        "score": 37.3217,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 37.3217,
+        "observed_conditions_score": 55.5527
+      },
+      {
+        "observation_month": "2025-03",
+        "available_date": "2025-04-30",
+        "score": 38.8825,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 38.8825,
+        "observed_conditions_score": 50.6417
+      },
+      {
+        "observation_month": "2025-04",
+        "available_date": "2025-05-31",
+        "score": 36.2026,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 36.2026,
+        "observed_conditions_score": 46.7959
+      },
+      {
+        "observation_month": "2025-05",
+        "available_date": "2025-06-30",
+        "score": 36.5522,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 36.5522,
+        "observed_conditions_score": 53.3828
+      },
+      {
+        "observation_month": "2025-06",
+        "available_date": "2025-07-31",
+        "score": 38.1432,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 38.1432,
+        "observed_conditions_score": 57.7131
+      },
+      {
+        "observation_month": "2025-07",
+        "available_date": "2025-08-31",
+        "score": 41.3215,
+        "regime": "NEUTRAL",
+        "structural_support_score": 41.3215,
+        "observed_conditions_score": 61.1652
+      },
+      {
+        "observation_month": "2025-08",
+        "available_date": "2025-09-30",
+        "score": 41.3977,
+        "regime": "NEUTRAL",
+        "structural_support_score": 41.3977,
+        "observed_conditions_score": 62.1741
+      },
+      {
+        "observation_month": "2025-09",
+        "available_date": "2025-10-31",
+        "score": 39.8076,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 39.8076,
+        "observed_conditions_score": 61.8578
+      },
+      {
+        "observation_month": "2025-10",
+        "available_date": "2025-11-30",
+        "score": 38.9611,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 38.9611,
+        "observed_conditions_score": 62.3966
+      },
+      {
+        "observation_month": "2025-11",
+        "available_date": "2025-12-31",
+        "score": 39.3216,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 39.3216,
+        "observed_conditions_score": 60.4405
+      },
+      {
+        "observation_month": "2025-12",
+        "available_date": "2026-01-31",
+        "score": 40.3578,
+        "regime": "NEUTRAL",
+        "structural_support_score": 40.3578,
+        "observed_conditions_score": 59.1976
+      },
+      {
+        "observation_month": "2026-01",
+        "available_date": "2026-02-28",
+        "score": 41.2778,
+        "regime": "NEUTRAL",
+        "structural_support_score": 41.2778,
+        "observed_conditions_score": 61.3439
+      },
+      {
+        "observation_month": "2026-02",
+        "available_date": "2026-03-31",
+        "score": 41.5336,
+        "regime": "NEUTRAL",
+        "structural_support_score": 41.5336,
+        "observed_conditions_score": 57.155
+      },
+      {
+        "observation_month": "2026-03",
+        "available_date": "2026-04-30",
+        "score": 38.4022,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 38.4022,
+        "observed_conditions_score": 49.498
+      },
+      {
+        "observation_month": "2026-04",
+        "available_date": "2026-05-31",
+        "score": 38.2158,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 38.2158,
+        "observed_conditions_score": 51.146
+      },
+      {
+        "observation_month": "2026-05",
+        "available_date": "2026-06-30",
+        "score": 38.0323,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 38.0323,
+        "observed_conditions_score": 53.5731
+      },
+      {
+        "observation_month": "2026-06",
+        "available_date": "2026-07-31",
+        "score": 37.5655,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 37.5655,
+        "observed_conditions_score": 57.4876
+      },
+      {
+        "observation_month": "2026-07",
+        "available_date": "2026-08-31",
+        "score": 38.1681,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 38.1681,
+        "observed_conditions_score": 59.3496
+      },
+      {
+        "observation_month": "2026-08",
+        "available_date": "2026-09-30",
+        "score": 35.6803,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 35.6803,
+        "observed_conditions_score": 58.7037
+      },
+      {
+        "observation_month": "2026-09",
+        "available_date": "2026-10-31",
+        "score": 33.9473,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 33.9473,
+        "observed_conditions_score": 54.3266
+      },
+      {
+        "observation_month": "2026-10",
+        "available_date": "2026-11-30",
+        "score": 31.5349,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 31.5349,
+        "observed_conditions_score": 50.4953
+      },
+      {
+        "observation_month": "2026-11",
+        "available_date": "2026-12-31",
+        "score": 34.4285,
+        "regime": "RESTRICTIVE",
+        "structural_support_score": 34.4285,
+        "observed_conditions_score": 51.0157
+      }
+    ]
+  },
+  "fiscal": {
+    "evidence_tier": "OVERLAY",
+    "version": "GMLI_FISCAL_V2_DEFICIT_IMPULSE",
+    "role": "MIXED",
+    "active_available_date": "2026-12-31",
+    "source_file": "research/fiscal-v2/latest/history.csv",
+    "excluded_future_rows": 0,
+    "historical_caveat": "Revised FRED history with frozen conservative publication lags; not exact historical release-time vintages.",
+    "rows": [
+      {
+        "observation_month": "2017-11",
+        "available_date": "2017-12-31",
+        "score": 63.1661,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 3.4793,
+        "fiscal_impulse_pp": 0.4773
+      },
+      {
+        "observation_month": "2017-12",
+        "available_date": "2018-01-31",
+        "score": 58.7325,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 3.3979,
+        "fiscal_impulse_pp": 0.3584
+      },
+      {
+        "observation_month": "2018-01",
+        "available_date": "2018-02-28",
+        "score": 58.3678,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 3.408,
+        "fiscal_impulse_pp": 0.348
+      },
+      {
+        "observation_month": "2018-02",
+        "available_date": "2018-03-31",
+        "score": 62.5942,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 3.5238,
+        "fiscal_impulse_pp": 0.4668
+      },
+      {
+        "observation_month": "2018-03",
+        "available_date": "2018-04-30",
+        "score": 59.7604,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 3.6332,
+        "fiscal_impulse_pp": 0.2527
+      },
+      {
+        "observation_month": "2018-04",
+        "available_date": "2018-05-31",
+        "score": 61.1837,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 3.4766,
+        "fiscal_impulse_pp": 0.4902
+      },
+      {
+        "observation_month": "2018-05",
+        "available_date": "2018-06-30",
+        "score": 68.1056,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 3.7637,
+        "fiscal_impulse_pp": 0.5911
+      },
+      {
+        "observation_month": "2018-06",
+        "available_date": "2018-07-31",
+        "score": 52.7994,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 3.6429,
+        "fiscal_impulse_pp": -0.0003
+      },
+      {
+        "observation_month": "2018-07",
+        "available_date": "2018-08-31",
+        "score": 66.4276,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 3.8077,
+        "fiscal_impulse_pp": 0.5241
+      },
+      {
+        "observation_month": "2018-08",
+        "available_date": "2018-09-30",
+        "score": 83.9982,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 4.325,
+        "fiscal_impulse_pp": 1.0384
+      },
+      {
+        "observation_month": "2018-09",
+        "available_date": "2018-10-31",
+        "score": 59.5212,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 3.7455,
+        "fiscal_impulse_pp": 0.3724
+      },
+      {
+        "observation_month": "2018-10",
+        "available_date": "2018-11-30",
+        "score": 63.7378,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 3.9247,
+        "fiscal_impulse_pp": 0.4551
+      },
+      {
+        "observation_month": "2018-11",
+        "available_date": "2018-12-31",
+        "score": 74.3753,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 4.2437,
+        "fiscal_impulse_pp": 0.7645
+      },
+      {
+        "observation_month": "2018-12",
+        "available_date": "2019-01-31",
+        "score": 72.4149,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 4.1734,
+        "fiscal_impulse_pp": 0.7755
+      },
+      {
+        "observation_month": "2019-01",
+        "available_date": "2019-02-28",
+        "score": 77.8319,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 4.3673,
+        "fiscal_impulse_pp": 0.9593
+      },
+      {
+        "observation_month": "2019-02",
+        "available_date": "2019-03-31",
+        "score": 77.0744,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 4.4568,
+        "fiscal_impulse_pp": 0.933
+      },
+      {
+        "observation_month": "2019-03",
+        "available_date": "2019-04-30",
+        "score": 62.3717,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 4.1232,
+        "fiscal_impulse_pp": 0.49
+      },
+      {
+        "observation_month": "2019-04",
+        "available_date": "2019-05-31",
+        "score": 73.9,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 4.3787,
+        "fiscal_impulse_pp": 0.9021
+      },
+      {
+        "observation_month": "2019-05",
+        "available_date": "2019-06-30",
+        "score": 76.4956,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 4.6675,
+        "fiscal_impulse_pp": 0.9038
+      },
+      {
+        "observation_month": "2019-06",
+        "available_date": "2019-07-31",
+        "score": 65.6658,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 4.2948,
+        "fiscal_impulse_pp": 0.652
+      },
+      {
+        "observation_month": "2019-07",
+        "available_date": "2019-08-31",
+        "score": 68.3644,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 4.495,
+        "fiscal_impulse_pp": 0.6873
+      },
+      {
+        "observation_month": "2019-08",
+        "available_date": "2019-09-30",
+        "score": 54.5315,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 4.4305,
+        "fiscal_impulse_pp": 0.1055
+      },
+      {
+        "observation_month": "2019-09",
+        "available_date": "2019-10-31",
+        "score": 70.0706,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 4.5327,
+        "fiscal_impulse_pp": 0.7873
+      },
+      {
+        "observation_month": "2019-10",
+        "available_date": "2019-11-30",
+        "score": 70.7465,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 4.6892,
+        "fiscal_impulse_pp": 0.7645
+      },
+      {
+        "observation_month": "2019-11",
+        "available_date": "2019-12-31",
+        "score": 63.738,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 4.7073,
+        "fiscal_impulse_pp": 0.4636
+      },
+      {
+        "observation_month": "2019-12",
+        "available_date": "2020-01-31",
+        "score": 63.1949,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 4.6597,
+        "fiscal_impulse_pp": 0.4863
+      },
+      {
+        "observation_month": "2020-01",
+        "available_date": "2020-02-29",
+        "score": 64.6356,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 4.8479,
+        "fiscal_impulse_pp": 0.4807
+      },
+      {
+        "observation_month": "2020-02",
+        "available_date": "2020-03-31",
+        "score": 62.2655,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 4.8541,
+        "fiscal_impulse_pp": 0.3973
+      },
+      {
+        "observation_month": "2020-03",
+        "available_date": "2020-04-30",
+        "score": 66.4689,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 4.7668,
+        "fiscal_impulse_pp": 0.6437
+      },
+      {
+        "observation_month": "2020-04",
+        "available_date": "2020-05-31",
+        "score": 100,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 8.896,
+        "fiscal_impulse_pp": 4.5173
+      },
+      {
+        "observation_month": "2020-05",
+        "available_date": "2020-06-30",
+        "score": 100,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 9.7744,
+        "fiscal_impulse_pp": 5.1069
+      },
+      {
+        "observation_month": "2020-06",
+        "available_date": "2020-07-31",
+        "score": 100,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 14.9394,
+        "fiscal_impulse_pp": 10.6446
+      },
+      {
+        "observation_month": "2020-07",
+        "available_date": "2020-08-31",
+        "score": 100,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 14.6553,
+        "fiscal_impulse_pp": 10.1603
+      },
+      {
+        "observation_month": "2020-08",
+        "available_date": "2020-09-30",
+        "score": 100,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 14.654,
+        "fiscal_impulse_pp": 10.2235
+      },
+      {
+        "observation_month": "2020-09",
+        "available_date": "2020-10-31",
+        "score": 100,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 14.4306,
+        "fiscal_impulse_pp": 9.8978
+      },
+      {
+        "observation_month": "2020-10",
+        "available_date": "2020-11-30",
+        "score": 100,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 15.1199,
+        "fiscal_impulse_pp": 10.4307
+      },
+      {
+        "observation_month": "2020-11",
+        "available_date": "2020-12-31",
+        "score": 97.1325,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 14.827,
+        "fiscal_impulse_pp": 10.1196
+      },
+      {
+        "observation_month": "2020-12",
+        "available_date": "2021-01-31",
+        "score": 95.4632,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 15.1599,
+        "fiscal_impulse_pp": 10.5002
+      },
+      {
+        "observation_month": "2021-01",
+        "available_date": "2021-02-28",
+        "score": 94.5788,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 15.7496,
+        "fiscal_impulse_pp": 10.9017
+      },
+      {
+        "observation_month": "2021-02",
+        "available_date": "2021-03-31",
+        "score": 93.2172,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 16.0918,
+        "fiscal_impulse_pp": 11.2377
+      },
+      {
+        "observation_month": "2021-03",
+        "available_date": "2021-04-30",
+        "score": 98.0074,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 18.0346,
+        "fiscal_impulse_pp": 13.2678
+      },
+      {
+        "observation_month": "2021-04",
+        "available_date": "2021-05-31",
+        "score": 78.5211,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 15.7783,
+        "fiscal_impulse_pp": 6.8823
+      },
+      {
+        "observation_month": "2021-05",
+        "available_date": "2021-06-30",
+        "score": 71.2062,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 14.603,
+        "fiscal_impulse_pp": 4.8286
+      },
+      {
+        "observation_month": "2021-06",
+        "available_date": "2021-07-31",
+        "score": 46.2969,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 11.1935,
+        "fiscal_impulse_pp": -3.7459
+      },
+      {
+        "observation_month": "2021-07",
+        "available_date": "2021-08-31",
+        "score": 50.9385,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 12.2127,
+        "fiscal_impulse_pp": -2.4426
+      },
+      {
+        "observation_month": "2021-08",
+        "available_date": "2021-09-30",
+        "score": 50.4248,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 12.0871,
+        "fiscal_impulse_pp": -2.567
+      },
+      {
+        "observation_month": "2021-09",
+        "available_date": "2021-10-31",
+        "score": 48.8374,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 11.5513,
+        "fiscal_impulse_pp": -2.8793
+      },
+      {
+        "observation_month": "2021-10",
+        "available_date": "2021-11-30",
+        "score": 45.5904,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 11.0553,
+        "fiscal_impulse_pp": -4.0645
+      },
+      {
+        "observation_month": "2021-11",
+        "available_date": "2021-12-31",
+        "score": 47.0825,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 11.2473,
+        "fiscal_impulse_pp": -3.5797
+      },
+      {
+        "observation_month": "2021-12",
+        "available_date": "2022-01-31",
+        "score": 43.2779,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 10.3813,
+        "fiscal_impulse_pp": -4.7787
+      },
+      {
+        "observation_month": "2022-01",
+        "available_date": "2022-02-28",
+        "score": 38.1987,
+        "regime": "RESTRICTIVE",
+        "deficit_pct_gdp": 9.2471,
+        "fiscal_impulse_pp": -6.5025
+      },
+      {
+        "observation_month": "2022-02",
+        "available_date": "2022-03-31",
+        "score": 36.6744,
+        "regime": "RESTRICTIVE",
+        "deficit_pct_gdp": 8.8671,
+        "fiscal_impulse_pp": -7.2247
+      },
+      {
+        "observation_month": "2022-03",
+        "available_date": "2022-04-30",
+        "score": 26.7621,
+        "regime": "RESTRICTIVE",
+        "deficit_pct_gdp": 6.8654,
+        "fiscal_impulse_pp": -11.1692
+      },
+      {
+        "observation_month": "2022-04",
+        "available_date": "2022-05-31",
+        "score": 24.5153,
+        "regime": "RESTRICTIVE",
+        "deficit_pct_gdp": 4.7522,
+        "fiscal_impulse_pp": -11.0262
+      },
+      {
+        "observation_month": "2022-05",
+        "available_date": "2022-06-30",
+        "score": 26.6304,
+        "regime": "RESTRICTIVE",
+        "deficit_pct_gdp": 4.4919,
+        "fiscal_impulse_pp": -10.111
+      },
+      {
+        "observation_month": "2022-06",
+        "available_date": "2022-07-31",
+        "score": 31.4784,
+        "regime": "RESTRICTIVE",
+        "deficit_pct_gdp": 4.0563,
+        "fiscal_impulse_pp": -7.1372
+      },
+      {
+        "observation_month": "2022-07",
+        "available_date": "2022-08-31",
+        "score": 28.9767,
+        "regime": "RESTRICTIVE",
+        "deficit_pct_gdp": 3.7046,
+        "fiscal_impulse_pp": -8.5081
+      },
+      {
+        "observation_month": "2022-08",
+        "available_date": "2022-09-30",
+        "score": 30.3173,
+        "regime": "RESTRICTIVE",
+        "deficit_pct_gdp": 3.8938,
+        "fiscal_impulse_pp": -8.1933
+      },
+      {
+        "observation_month": "2022-09",
+        "available_date": "2022-10-31",
+        "score": 36.1625,
+        "regime": "RESTRICTIVE",
+        "deficit_pct_gdp": 5.2228,
+        "fiscal_impulse_pp": -6.3285
+      },
+      {
+        "observation_month": "2022-10",
+        "available_date": "2022-11-30",
+        "score": 36.1662,
+        "regime": "RESTRICTIVE",
+        "deficit_pct_gdp": 4.9294,
+        "fiscal_impulse_pp": -6.1259
+      },
+      {
+        "observation_month": "2022-11",
+        "available_date": "2022-12-31",
+        "score": 36.8124,
+        "regime": "RESTRICTIVE",
+        "deficit_pct_gdp": 5.1466,
+        "fiscal_impulse_pp": -6.1007
+      },
+      {
+        "observation_month": "2022-12",
+        "available_date": "2023-01-31",
+        "score": 38.9291,
+        "regime": "RESTRICTIVE",
+        "deficit_pct_gdp": 5.3002,
+        "fiscal_impulse_pp": -5.0811
+      },
+      {
+        "observation_month": "2023-01",
+        "available_date": "2023-02-28",
+        "score": 42.965,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 5.8884,
+        "fiscal_impulse_pp": -3.3587
+      },
+      {
+        "observation_month": "2023-02",
+        "available_date": "2023-03-31",
+        "score": 44.2544,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 6.0596,
+        "fiscal_impulse_pp": -2.8075
+      },
+      {
+        "observation_month": "2023-03",
+        "available_date": "2023-04-30",
+        "score": 49.6675,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 6.6362,
+        "fiscal_impulse_pp": -0.2291
+      },
+      {
+        "observation_month": "2023-04",
+        "available_date": "2023-05-31",
+        "score": 54.9332,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 7.1209,
+        "fiscal_impulse_pp": 2.3688
+      },
+      {
+        "observation_month": "2023-05",
+        "available_date": "2023-06-30",
+        "score": 57.6367,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 7.7601,
+        "fiscal_impulse_pp": 3.2682
+      },
+      {
+        "observation_month": "2023-06",
+        "available_date": "2023-07-31",
+        "score": 59.8339,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 8.1822,
+        "fiscal_impulse_pp": 4.1259
+      },
+      {
+        "observation_month": "2023-07",
+        "available_date": "2023-08-31",
+        "score": 60.4731,
+        "regime": "SUPPORTIVE",
+        "deficit_pct_gdp": 8.2176,
+        "fiscal_impulse_pp": 4.513
+      },
+      {
+        "observation_month": "2023-08",
+        "available_date": "2023-09-30",
+        "score": 55.997,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 7.0958,
+        "fiscal_impulse_pp": 3.202
+      },
+      {
+        "observation_month": "2023-09",
+        "available_date": "2023-10-31",
+        "score": 49.8402,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 6.04,
+        "fiscal_impulse_pp": 0.8172
+      },
+      {
+        "observation_month": "2023-10",
+        "available_date": "2023-11-30",
+        "score": 50.0629,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 5.9644,
+        "fiscal_impulse_pp": 1.0349
+      },
+      {
+        "observation_month": "2023-11",
+        "available_date": "2023-12-31",
+        "score": 50.5541,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 6.1977,
+        "fiscal_impulse_pp": 1.0511
+      },
+      {
+        "observation_month": "2023-12",
+        "available_date": "2024-01-31",
+        "score": 50.5422,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 6.2664,
+        "fiscal_impulse_pp": 0.9662
+      },
+      {
+        "observation_month": "2024-01",
+        "available_date": "2024-02-29",
+        "score": 49.2982,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 6.2072,
+        "fiscal_impulse_pp": 0.3188
+      },
+      {
+        "observation_month": "2024-02",
+        "available_date": "2024-03-31",
+        "score": 49.4507,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 6.3261,
+        "fiscal_impulse_pp": 0.2665
+      },
+      {
+        "observation_month": "2024-03",
+        "available_date": "2024-04-30",
+        "score": 46.3114,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 5.7619,
+        "fiscal_impulse_pp": -0.8743
+      },
+      {
+        "observation_month": "2024-04",
+        "available_date": "2024-05-31",
+        "score": 45.0401,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 5.6461,
+        "fiscal_impulse_pp": -1.4748
+      },
+      {
+        "observation_month": "2024-05",
+        "available_date": "2024-06-30",
+        "score": 45.3551,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 6.017,
+        "fiscal_impulse_pp": -1.7431
+      },
+      {
+        "observation_month": "2024-06",
+        "available_date": "2024-07-31",
+        "score": 42.1742,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 5.373,
+        "fiscal_impulse_pp": -2.8092
+      },
+      {
+        "observation_month": "2024-07",
+        "available_date": "2024-08-31",
+        "score": 42.4646,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 5.4515,
+        "fiscal_impulse_pp": -2.766
+      },
+      {
+        "observation_month": "2024-08",
+        "available_date": "2024-09-30",
+        "score": 50.7015,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 7.057,
+        "fiscal_impulse_pp": -0.0388
+      },
+      {
+        "observation_month": "2024-09",
+        "available_date": "2024-10-31",
+        "score": 49.1915,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 6.1814,
+        "fiscal_impulse_pp": 0.1414
+      },
+      {
+        "observation_month": "2024-10",
+        "available_date": "2024-11-30",
+        "score": 51.8488,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 6.827,
+        "fiscal_impulse_pp": 0.8626
+      },
+      {
+        "observation_month": "2024-11",
+        "available_date": "2024-12-31",
+        "score": 52.117,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 7.0054,
+        "fiscal_impulse_pp": 0.8077
+      },
+      {
+        "observation_month": "2024-12",
+        "available_date": "2025-01-31",
+        "score": 51.0889,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 6.7784,
+        "fiscal_impulse_pp": 0.512
+      },
+      {
+        "observation_month": "2025-01",
+        "available_date": "2025-02-28",
+        "score": 52.6014,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 7.1349,
+        "fiscal_impulse_pp": 0.9277
+      },
+      {
+        "observation_month": "2025-02",
+        "available_date": "2025-03-31",
+        "score": 52.5138,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 7.1708,
+        "fiscal_impulse_pp": 0.8447
+      },
+      {
+        "observation_month": "2025-03",
+        "available_date": "2025-04-30",
+        "score": 52.3077,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 6.8615,
+        "fiscal_impulse_pp": 1.0996
+      },
+      {
+        "observation_month": "2025-04",
+        "available_date": "2025-05-31",
+        "score": 51.8626,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 6.6996,
+        "fiscal_impulse_pp": 1.0534
+      },
+      {
+        "observation_month": "2025-05",
+        "available_date": "2025-06-30",
+        "score": 50.75,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 6.5964,
+        "fiscal_impulse_pp": 0.5794
+      },
+      {
+        "observation_month": "2025-06",
+        "available_date": "2025-07-31",
+        "score": 50.3227,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 6.1942,
+        "fiscal_impulse_pp": 0.8212
+      },
+      {
+        "observation_month": "2025-07",
+        "available_date": "2025-08-31",
+        "score": 50.8024,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 6.3489,
+        "fiscal_impulse_pp": 0.8974
+      },
+      {
+        "observation_month": "2025-08",
+        "available_date": "2025-09-30",
+        "score": 47.307,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 6.2337,
+        "fiscal_impulse_pp": -0.8233
+      },
+      {
+        "observation_month": "2025-09",
+        "available_date": "2025-10-31",
+        "score": 46.7678,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 5.6949,
+        "fiscal_impulse_pp": -0.4864
+      },
+      {
+        "observation_month": "2025-10",
+        "available_date": "2025-11-30",
+        "score": 45.9122,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 5.7812,
+        "fiscal_impulse_pp": -1.0458
+      },
+      {
+        "observation_month": "2025-11",
+        "available_date": "2025-12-31",
+        "score": 43.0333,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 5.1607,
+        "fiscal_impulse_pp": -1.8447
+      },
+      {
+        "observation_month": "2025-12",
+        "available_date": "2026-01-31",
+        "score": 44.0063,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 5.2988,
+        "fiscal_impulse_pp": -1.4795
+      },
+      {
+        "observation_month": "2026-01",
+        "available_date": "2026-02-28",
+        "score": 42.828,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 5.1907,
+        "fiscal_impulse_pp": -1.9442
+      },
+      {
+        "observation_month": "2026-02",
+        "available_date": "2026-03-31",
+        "score": 42.7219,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 5.1922,
+        "fiscal_impulse_pp": -1.9786
+      },
+      {
+        "observation_month": "2026-03",
+        "available_date": "2026-04-30",
+        "score": 43.0203,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 5.1312,
+        "fiscal_impulse_pp": -1.7303
+      },
+      {
+        "observation_month": "2026-04",
+        "available_date": "2026-05-31",
+        "score": 43.87,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 5.2671,
+        "fiscal_impulse_pp": -1.4324
+      },
+      {
+        "observation_month": "2026-05",
+        "available_date": "2026-06-30",
+        "score": 43.7262,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 5.1939,
+        "fiscal_impulse_pp": -1.4024
+      },
+      {
+        "observation_month": "2026-06",
+        "available_date": "2026-07-31",
+        "score": 45.9146,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 5.5416,
+        "fiscal_impulse_pp": -0.6526
+      },
+      {
+        "observation_month": "2026-07",
+        "available_date": "2026-08-31",
+        "score": 47.3827,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 5.9751,
+        "fiscal_impulse_pp": -0.3738
+      },
+      {
+        "observation_month": "2026-08",
+        "available_date": "2026-09-30",
+        "score": 45.2504,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 5.4285,
+        "fiscal_impulse_pp": -0.8052
+      },
+      {
+        "observation_month": "2026-09",
+        "available_date": "2026-10-31",
+        "score": 48.756,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 6.0256,
+        "fiscal_impulse_pp": 0.3306
+      },
+      {
+        "observation_month": "2026-10",
+        "available_date": "2026-11-30",
+        "score": 50.0467,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 6.3876,
+        "fiscal_impulse_pp": 0.6064
+      },
+      {
+        "observation_month": "2026-11",
+        "available_date": "2026-12-31",
+        "score": 51.2698,
+        "regime": "NEUTRAL",
+        "deficit_pct_gdp": 6.4157,
+        "fiscal_impulse_pp": 1.2551
+      }
+    ]
+  },
+  "market_confirmation": {
+    "evidence_tier": "RESEARCH",
+    "role": "REACTIVE_CONFIRMATION",
+    "source": "VERIFIED_REPOSITORY_YAHOO_ADJUSTED_CLOSE",
+    "input_sha256": "769aace9693ffcf5f5c1f90bf72509b9d6fbdb974875ba385f9a7380534f7413",
+    "source_files": [
+      "research/global-money-v2/transfer/latest/raw/SPY-yahoo-monthly.json",
+      "research/global-money-v2/transfer/latest/raw/QQQ-yahoo-monthly.json",
+      "research/global-money-v2/transfer/latest/raw/GLD-yahoo-monthly.json",
+      "research/global-money-v2/transfer/latest/raw/DBC-yahoo-monthly.json"
+    ],
+    "methodology": "Completed-month positive turn per asset = adjusted close above 10M average OR positive 3M return; score 2 for 3-4 positive assets, 1 for 2, else 0. Same fixed definition used by the Funding/Market overlap diagnostic.",
+    "cutoff_month": "2026-11",
+    "rows": [
+      {
+        "month": "2007-03",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2007-04",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2007-05",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2007-06",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2007-07",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2007-08",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2007-09",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2007-10",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2007-11",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2007-12",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2008-01",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2008-02",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2008-03",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2008-04",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2008-05",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2008-06",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2008-07",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2008-08",
+        "positive": 1,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2008-09",
+        "positive": 0,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2008-10",
+        "positive": 0,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2008-11",
+        "positive": 0,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2008-12",
+        "positive": 1,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2009-01",
+        "positive": 1,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2009-02",
+        "positive": 1,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2009-03",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2009-04",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2009-05",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2009-06",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2009-07",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2009-08",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2009-09",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2009-10",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2009-11",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2009-12",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2010-01",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2010-02",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2010-03",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2010-04",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2010-05",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2010-06",
+        "positive": 1,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2010-07",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2010-08",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2010-09",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2010-10",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2010-11",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2010-12",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2011-01",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2011-02",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2011-03",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2011-04",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2011-05",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2011-06",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2011-07",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2011-08",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2011-09",
+        "positive": 1,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2011-10",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2011-11",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2011-12",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2012-01",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2012-02",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2012-03",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2012-04",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2012-05",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2012-06",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2012-07",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2012-08",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2012-09",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2012-10",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2012-11",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2012-12",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2013-01",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2013-02",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2013-03",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2013-04",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2013-05",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2013-06",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2013-07",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2013-08",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2013-09",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2013-10",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2013-11",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2013-12",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2014-01",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2014-02",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2014-03",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2014-04",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2014-05",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2014-06",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2014-07",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2014-08",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2014-09",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2014-10",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2014-11",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2014-12",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2015-01",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2015-02",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2015-03",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2015-04",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2015-05",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2015-06",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2015-07",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2015-08",
+        "positive": 0,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2015-09",
+        "positive": 0,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2015-10",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2015-11",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2015-12",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2016-01",
+        "positive": 0,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2016-02",
+        "positive": 1,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2016-03",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2016-04",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2016-05",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2016-06",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2016-07",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2016-08",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2016-09",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2016-10",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2016-11",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2016-12",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2017-01",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2017-02",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2017-03",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2017-04",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2017-05",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2017-06",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2017-07",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2017-08",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2017-09",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2017-10",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2017-11",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2017-12",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2018-01",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2018-02",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2018-03",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2018-04",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2018-05",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2018-06",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2018-07",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2018-08",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2018-09",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2018-10",
+        "positive": 0,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2018-11",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2018-12",
+        "positive": 1,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2019-01",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2019-02",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2019-03",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2019-04",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2019-05",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2019-06",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2019-07",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2019-08",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2019-09",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2019-10",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2019-11",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2019-12",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2020-01",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2020-02",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2020-03",
+        "positive": 1,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2020-04",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2020-05",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2020-06",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2020-07",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2020-08",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2020-09",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2020-10",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2020-11",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2020-12",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2021-01",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2021-02",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2021-03",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2021-04",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2021-05",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2021-06",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2021-07",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2021-08",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2021-09",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2021-10",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2021-11",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2021-12",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2022-01",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2022-02",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2022-03",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2022-04",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2022-05",
+        "positive": 1,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2022-06",
+        "positive": 1,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2022-07",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2022-08",
+        "positive": 1,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2022-09",
+        "positive": 0,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2022-10",
+        "positive": 0,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": false,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2022-11",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2022-12",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2023-01",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2023-02",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2023-03",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2023-04",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2023-05",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2023-06",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2023-07",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2023-08",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2023-09",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2023-10",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2023-11",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2023-12",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2024-01",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2024-02",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2024-03",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2024-04",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2024-05",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2024-06",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2024-07",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2024-08",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2024-09",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2024-10",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2024-11",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2024-12",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2025-01",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2025-02",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2025-03",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2025-04",
+        "positive": 1,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2025-05",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": false
+        }
+      },
+      {
+        "month": "2025-06",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2025-07",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2025-08",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2025-09",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2025-10",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2025-11",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2025-12",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2026-01",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2026-02",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2026-03",
+        "positive": 2,
+        "total": 4,
+        "score_0_2": 1,
+        "assets_positive": {
+          "SPY": false,
+          "QQQ": false,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2026-04",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2026-05",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2026-06",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2026-07",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2026-08",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2026-09",
+        "positive": 4,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": true,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2026-10",
+        "positive": 3,
+        "total": 4,
+        "score_0_2": 2,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": true,
+          "GLD": false,
+          "DBC": true
+        }
+      },
+      {
+        "month": "2026-11",
+        "positive": 1,
+        "total": 4,
+        "score_0_2": 0,
+        "assets_positive": {
+          "SPY": true,
+          "QQQ": false,
+          "GLD": false,
+          "DBC": false
+        }
+      }
+    ]
+  },
+  "signal_role_chain": {
+    "evidence_tier": "RESEARCH",
+    "version": "GMLI_SIGNAL_ROLE_TAXONOMY_V1",
+    "scoring_effect": "NONE",
+    "historical_series": false,
+    "note": "Role taxonomy is categorical interpretation metadata, not a numeric historical signal. No synthetic history is created."
+  }
+}

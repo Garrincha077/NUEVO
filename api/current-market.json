@@ -1,0 +1,64 @@
+{
+  "schema_version": "gmli-current-market-v1",
+  "status": "OK",
+  "evidence_tier": "RESEARCH",
+  "role": "CURRENT_MARKET_CONFIRMATION_ONLY",
+  "generated_at": "2026-12-31T14:54:51.234Z",
+  "coverage": "4/4",
+  "positive": 0,
+  "negative": 4,
+  "summary": "BROADLY_NEGATIVE",
+  "divergences": [],
+  "assets": {
+    "SPY": {
+      "latest_completed_session": "2026-12-30",
+      "price": 729.61,
+      "return_1m_pct": -0.13,
+      "ma50": 734.6559,
+      "ma200": 733.9947,
+      "trend": "NEGATIVE_MIXED",
+      "structural_monthly_stage": "EARLY_DOWN",
+      "divergence_vs_structural": "CONFIRMS",
+      "evidence_tier": "RESEARCH",
+      "role": "CURRENT_MARKET_CONFIRMATION_ONLY"
+    },
+    "QQQ": {
+      "latest_completed_session": "2026-12-30",
+      "price": 669.63,
+      "return_1m_pct": 1.92,
+      "ma50": 669.1764,
+      "ma200": 687.8331,
+      "trend": "NEGATIVE_MIXED",
+      "structural_monthly_stage": "EARLY_DOWN",
+      "divergence_vs_structural": "CONFIRMS",
+      "evidence_tier": "RESEARCH",
+      "role": "CURRENT_MARKET_CONFIRMATION_ONLY"
+    },
+    "GLD": {
+      "latest_completed_session": "2026-12-30",
+      "price": 322.23,
+      "return_1m_pct": -2.99,
+      "ma50": 348.2892,
+      "ma200": 388.5175,
+      "trend": "BEARISH",
+      "structural_monthly_stage": "CONFIRMED_DOWN",
+      "divergence_vs_structural": "CONFIRMS",
+      "evidence_tier": "RESEARCH",
+      "role": "CURRENT_MARKET_CONFIRMATION_ONLY"
+    },
+    "DBC": {
+      "latest_completed_session": "2026-12-30",
+      "price": 27.51,
+      "return_1m_pct": -6.33,
+      "ma50": 30.3924,
+      "ma200": 30.1813,
+      "trend": "NEGATIVE_MIXED",
+      "structural_monthly_stage": "EARLY_DOWN",
+      "divergence_vs_structural": "CONFIRMS",
+      "evidence_tier": "RESEARCH",
+      "role": "CURRENT_MARKET_CONFIRMATION_ONLY"
+    }
+  },
+  "errors": [],
+  "note": "Current daily market confirmation can raise/lower conviction or highlight divergence; it never rewrites frozen Money Core or completed-month structural signals."
+}
