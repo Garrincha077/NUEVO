@@ -2,7 +2,7 @@
   "status": "PASS_GLOBAL_MONEY_V2_HEADLINE",
   "candidate_version": "GMLI_GLOBAL_MONEY_V2_PBOC_OFFICIAL",
   "evidence_tier": "RESEARCH_PROMOTION_CANDIDATE",
-  "built_at": "2026-12-31T15:17:37Z",
+  "built_at": "2027-01-01T15:49:52Z",
   "core_modified": false,
   "legacy_exact_rerun": false,
   "methodology": {
@@ -317,7 +317,7 @@
     {
       "filename": "raw/jp-boj-m2.json",
       "bytes": 2942,
-      "sha256": "e4d388dfe7fb1f9ae91dc24caf023839b276a97eb80dc3f90d1591617f2014f0",
+      "sha256": "a11559148464f1750dda9859ab2fb810e4d429fc67a69f79e6d28f44332f9a20",
       "source_url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=json&lang=en&db=MD02&startDate=201401&code=MAM1NAM2M2MO"
     },
     {
