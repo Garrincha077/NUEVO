@@ -2,7 +2,7 @@
   "status": "PASS_FIXED_TRANSMISSION_DIRECTION_TRANSFER",
   "candidate_version": "GMLI_GLOBAL_MONEY_V2_PBOC_OFFICIAL",
   "evidence_tier": "RESEARCH_PROMOTION_CANDIDATE",
-  "built_at": "2027-01-01T15:49:53Z",
+  "built_at": "2027-01-02T14:29:08Z",
   "core_modified": false,
   "parameter_search": false,
   "lag_search": false,
@@ -30,8 +30,8 @@
     "DBC": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/DBC?range=max&interval=1mo&events=history&includeAdjustedClose=true",
       "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/DBC?range=max&interval=1mo&events=history&includeAdjustedClose=true",
-      "sha256": "61b24e7d9a74400005e7a9774c4fa494358f95a4c67eb1ff5edefc1452f2ec04",
-      "bytes": 28752,
+      "sha256": "328f3f4702f7f4a7e68638a5d37c3969da46635ef2d1004261566e7a3dc7f64c",
+      "bytes": 28746,
       "months": 250,
       "first_month": "2006-03",
       "last_month": "2026-12"
@@ -39,8 +39,8 @@
     "GLD": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=max&interval=1mo&events=history&includeAdjustedClose=true",
       "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=max&interval=1mo&events=history&includeAdjustedClose=true",
-      "sha256": "4e50251adc235a16a7e856898ca13f7c1dbab63d68f6ca09869adc41be6e3567",
-      "bytes": 30548,
+      "sha256": "be3390b85d79a55054b78d8dcfbdddbe0f97b86971ae6b8c5fb7f077bd089fd0",
+      "bytes": 30554,
       "months": 265,
       "first_month": "2004-12",
       "last_month": "2026-12"
@@ -48,8 +48,8 @@
     "QQQ": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=max&interval=1mo&events=history&includeAdjustedClose=true",
       "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=max&interval=1mo&events=history&includeAdjustedClose=true",
-      "sha256": "5963367e0c126ec6f4440fdf232246549ae43f8da8fed640128ee1147fbee49e",
-      "bytes": 37122,
+      "sha256": "53d41e96fad2f6c639b13b263693adcbb3e7fb8cd5e9425fec58f6698906f38c",
+      "bytes": 37153,
       "months": 333,
       "first_month": "1999-04",
       "last_month": "2026-12"
@@ -57,8 +57,8 @@
     "SPY": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=max&interval=1mo&events=history&includeAdjustedClose=true",
       "final_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=max&interval=1mo&events=history&includeAdjustedClose=true",
-      "sha256": "2b1a515440cb42fa5c1080a71fbab84e5a1b73c3cfb93b80faeba7de1d9649d7",
-      "bytes": 42795,
+      "sha256": "0711959867d4c5050395b74a9e1fb63627d61899e504499a1339165f49520893",
+      "bytes": 42778,
       "months": 407,
       "first_month": "1993-02",
       "last_month": "2026-12"
